@@ -13,8 +13,8 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Endless Hunger",
@@ -25,12 +25,12 @@
  "fifth": [
   "Titanic Hydra",
   "Unending Despair",
-  "Sterak's Gage",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Sterak's Gage"
  ],
  "sixth": [
-  "Unending Despair",
   "Sterak's Gage",
+  "Unending Despair",
   "Endless Hunger",
   "Titanic Hydra"
  ],
@@ -39,8 +39,8 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
   "Overlord's Bloodmail",
+  "Warmog's Armor",
   "Endless Hunger",
   "Unending Despair",
   "Titanic Hydra",

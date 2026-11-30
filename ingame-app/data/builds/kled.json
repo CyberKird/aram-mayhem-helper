@@ -13,20 +13,20 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
-  "Titanic Hydra"
+  "Titanic Hydra",
+  "Overlord's Bloodmail"
  ],
  "fourth": [
   "Warmog's Armor",
-  "Lord Dominik's Regards",
   "Endless Hunger",
+  "Lord Dominik's Regards",
   "Black Cleaver"
  ],
  "fifth": [
   "Warmog's Armor",
   "Endless Hunger",
   "Sterak's Gage",
-  "Jak'Sho, The Protean"
+  "Sundered Sky"
  ],
  "sixth": [
   "Warmog's Armor",
@@ -39,14 +39,14 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
   "Titanic Hydra",
+  "Overlord's Bloodmail",
   "Warmog's Armor",
-  "Lord Dominik's Regards",
   "Endless Hunger",
+  "Lord Dominik's Regards",
   "Black Cleaver",
   "Sterak's Gage",
-  "Jak'Sho, The Protean",
+  "Sundered Sky",
   "Death's Dance"
  ]
 }

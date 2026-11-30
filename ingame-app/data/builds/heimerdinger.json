@@ -16,21 +16,21 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Shadowflame",
   "Archangel's Staff",
-  "Void Staff",
-  "Rylai's Crystal Scepter"
+  "Shadowflame",
+  "Rylai's Crystal Scepter",
+  "Void Staff"
  ],
  "fifth": [
   "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
-  "Bloodletter's Curse"
+  "Bloodletter's Curse",
+  "Void Staff"
  ],
  "sixth": [
-  "Shadowflame",
-  "Archangel's Staff",
   "Banshee's Veil",
+  "Archangel's Staff",
+  "Shadowflame",
   "Void Staff"
  ],
  "pool": [
@@ -39,10 +39,10 @@
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Archangel's Staff",
-  "Void Staff",
+  "Shadowflame",
   "Rylai's Crystal Scepter",
+  "Void Staff",
   "Bloodletter's Curse",
   "Banshee's Veil"
  ]

@@ -8,19 +8,17 @@
  ],
  "starting": [
   "Giant's Belt",
-  "Ruby Crystal",
-  "Health Potion",
-  "Health Potion"
+  "Ruby Crystal"
  ],
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Jak'Sho, The Protean",
   "Hollow Radiance",
+  "Jak'Sho, The Protean",
   "Spirit Visage",
   "Winter's Approach"
  ],
@@ -28,29 +26,28 @@
   "Jak'Sho, The Protean",
   "Spirit Visage",
   "Frozen Heart",
-  "Force of Nature"
+  "Hollow Radiance"
  ],
  "sixth": [
   "Riftmaker",
-  "Jak'Sho, The Protean",
   "Force of Nature",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
-  "Health Potion",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
   "Unending Despair",
-  "Jak'Sho, The Protean",
+  "Warmog's Armor",
   "Hollow Radiance",
+  "Jak'Sho, The Protean",
   "Spirit Visage",
   "Winter's Approach",
   "Frozen Heart",
-  "Force of Nature",
   "Riftmaker",
+  "Force of Nature",
   "Overlord's Bloodmail"
  ]
 }

@@ -7,6 +7,7 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -30,10 +31,11 @@
  "sixth": [
   "Bloodletter's Curse",
   "Archangel's Staff",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Cryptbloom",
+  "Rabadon's Deathcap"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
@@ -42,6 +44,7 @@
   "Rabadon's Deathcap",
   "Bloodletter's Curse",
   "Archangel's Staff",
-  "Shadowflame"
+  "Shadowflame",
+  "Cryptbloom"
  ]
 }

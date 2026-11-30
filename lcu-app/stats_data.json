@@ -1,13 +1,13 @@
 {
  "version": "16.23",
- "revision": "20261127",
+ "revision": "20261129",
  "source": "aramkit.com (ARAM Mayhem)",
  "champions": {
   "Annie": {
    "wr": 50.0,
    "pr": 2.4,
    "tier": "B",
-   "games": 513966,
+   "games": 767144,
    "balance": {
     "modifiers": [
      {
@@ -20,10 +20,10 @@
    }
   },
   "Olaf": {
-   "wr": 47.6,
+   "wr": 47.7,
    "pr": 1.9,
    "tier": "C",
-   "games": 407108,
+   "games": 609333,
    "balance": {
     "modifiers": [
      {
@@ -39,7 +39,7 @@
    "wr": 53.1,
    "pr": 5.7,
    "tier": "A",
-   "games": 1208608,
+   "games": 1816533,
    "balance": {
     "modifiers": [
      {
@@ -58,30 +58,30 @@
   },
   "Twisted Fate": {
    "wr": 56.7,
-   "pr": 12.4,
+   "pr": 12.2,
    "tier": "S",
-   "games": 2657688,
+   "games": 3922428,
    "balance": {}
   },
   "Xin Zhao": {
    "wr": 55.2,
    "pr": 9.6,
    "tier": "S",
-   "games": 2053072,
+   "games": 3084200,
    "balance": {}
   },
   "Urgot": {
-   "wr": 45.6,
-   "pr": 3.2,
+   "wr": 45.7,
+   "pr": 3.1,
    "tier": "C",
-   "games": 690350,
+   "games": 1000471,
    "balance": {}
   },
   "LeBlanc": {
    "wr": 43.6,
-   "pr": 3.4,
+   "pr": 3.3,
    "tier": "D",
-   "games": 717696,
+   "games": 1069785,
    "balance": {
     "modifiers": [
      {
@@ -107,21 +107,21 @@
    "wr": 48.3,
    "pr": 7.0,
    "tier": "B",
-   "games": 1506659,
+   "games": 2259342,
    "balance": {}
   },
   "Fiddlesticks": {
    "wr": 47.2,
    "pr": 3.7,
    "tier": "C",
-   "games": 789957,
+   "games": 1186996,
    "balance": {}
   },
   "Kayle": {
-   "wr": 55.6,
-   "pr": 6.3,
+   "wr": 55.7,
+   "pr": 6.4,
    "tier": "S",
-   "games": 1352863,
+   "games": 2049525,
    "balance": {
     "modifiers": [
      {
@@ -139,17 +139,17 @@
    }
   },
   "Master Yi": {
-   "wr": 53.5,
+   "wr": 53.6,
    "pr": 10.9,
    "tier": "S",
-   "games": 2332480,
+   "games": 3506055,
    "balance": {}
   },
   "Alistar": {
    "wr": 52.6,
    "pr": 5.5,
    "tier": "A",
-   "games": 1183282,
+   "games": 1780039,
    "balance": {
     "modifiers": [
      {
@@ -162,17 +162,17 @@
    }
   },
   "Ryze": {
-   "wr": 52.6,
-   "pr": 10.2,
+   "wr": 52.5,
+   "pr": 10.1,
    "tier": "A",
-   "games": 2171522,
+   "games": 3248673,
    "balance": {}
   },
   "Sion": {
    "wr": 50.1,
    "pr": 4.8,
    "tier": "B",
-   "games": 1028952,
+   "games": 1540207,
    "balance": {
     "modifiers": [
      {
@@ -209,10 +209,10 @@
    }
   },
   "Sivir": {
-   "wr": 48.3,
-   "pr": 4.8,
+   "wr": 48.4,
+   "pr": 5.0,
    "tier": "B",
-   "games": 1034366,
+   "games": 1593627,
    "balance": {
     "modifiers": [
      {
@@ -237,7 +237,7 @@
    "wr": 51.2,
    "pr": 3.6,
    "tier": "A",
-   "games": 761834,
+   "games": 1154866,
    "balance": {
     "modifiers": [
      {
@@ -271,7 +271,7 @@
    "wr": 53.9,
    "pr": 13.5,
    "tier": "S",
-   "games": 2892663,
+   "games": 4347070,
    "balance": {
     "modifiers": [
      {
@@ -301,17 +301,17 @@
    }
   },
   "Tristana": {
-   "wr": 46.9,
+   "wr": 47.0,
    "pr": 6.7,
    "tier": "C",
-   "games": 1431947,
+   "games": 2166097,
    "balance": {}
   },
   "Warwick": {
-   "wr": 48.6,
+   "wr": 48.7,
    "pr": 2.3,
    "tier": "B",
-   "games": 486693,
+   "games": 740169,
    "balance": {
     "modifiers": [
      {
@@ -338,10 +338,10 @@
    }
   },
   "Nunu & Willump": {
-   "wr": 45.8,
+   "wr": 45.7,
    "pr": 2.4,
    "tier": "C",
-   "games": 511932,
+   "games": 773662,
    "balance": {
     "modifiers": [
      {
@@ -391,10 +391,10 @@
    }
   },
   "Miss Fortune": {
-   "wr": 50.7,
+   "wr": 50.6,
    "pr": 13.5,
    "tier": "B",
-   "games": 2888632,
+   "games": 4341346,
    "balance": {
     "modifiers": [
      {
@@ -410,7 +410,7 @@
    "wr": 44.0,
    "pr": 14.5,
    "tier": "D",
-   "games": 3103080,
+   "games": 4661859,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -427,9 +427,9 @@
   },
   "Tryndamere": {
    "wr": 50.9,
-   "pr": 7.5,
+   "pr": 7.6,
    "tier": "A",
-   "games": 1611732,
+   "games": 2433195,
    "balance": {
     "modifiers": [
      {
@@ -453,16 +453,16 @@
   },
   "Jax": {
    "wr": 49.8,
-   "pr": 6.1,
+   "pr": 6.0,
    "tier": "B",
-   "games": 1294628,
+   "games": 1926218,
    "balance": {}
   },
   "Morgana": {
    "wr": 54.2,
    "pr": 10.1,
    "tier": "S",
-   "games": 2166467,
+   "games": 3256368,
    "balance": {
     "modifiers": [
      {
@@ -478,7 +478,7 @@
    "wr": 52.6,
    "pr": 4.5,
    "tier": "A",
-   "games": 950957,
+   "games": 1439321,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -518,10 +518,10 @@
    }
   },
   "Singed": {
-   "wr": 50.4,
-   "pr": 6.1,
+   "wr": 50.3,
+   "pr": 6.2,
    "tier": "B",
-   "games": 1311692,
+   "games": 1979950,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -538,10 +538,10 @@
    }
   },
   "Evelynn": {
-   "wr": 46.6,
-   "pr": 1.2,
+   "wr": 46.8,
+   "pr": 1.1,
    "tier": "C",
-   "games": 250266,
+   "games": 359050,
    "balance": {
     "modifiers": [
      {
@@ -574,16 +574,16 @@
   },
   "Twitch": {
    "wr": 47.4,
-   "pr": 7.8,
+   "pr": 8.0,
    "tier": "C",
-   "games": 1667725,
+   "games": 2583385,
    "balance": {}
   },
   "Karthus": {
    "wr": 46.0,
-   "pr": 11.8,
+   "pr": 11.7,
    "tier": "C",
-   "games": 2513238,
+   "games": 3749647,
    "balance": {
     "modifiers": [
      {
@@ -613,7 +613,7 @@
    "wr": 47.3,
    "pr": 7.1,
    "tier": "C",
-   "games": 1521551,
+   "games": 2289750,
    "balance": {
     "modifiers": [
      {
@@ -629,21 +629,21 @@
    "wr": 48.3,
    "pr": 4.1,
    "tier": "B",
-   "games": 879963,
+   "games": 1323496,
    "balance": {}
   },
   "Rammus": {
-   "wr": 46.3,
+   "wr": 46.4,
    "pr": 1.7,
    "tier": "C",
-   "games": 363661,
+   "games": 544248,
    "balance": {}
   },
   "Anivia": {
    "wr": 44.8,
    "pr": 2.2,
    "tier": "D",
-   "games": 476164,
+   "games": 720628,
    "balance": {
     "modifiers": [
      {
@@ -659,7 +659,7 @@
    "wr": 48.0,
    "pr": 10.1,
    "tier": "B",
-   "games": 2167109,
+   "games": 3250279,
    "balance": {
     "modifiers": [
      {
@@ -706,10 +706,10 @@
    }
   },
   "Dr. Mundo": {
-   "wr": 51.5,
+   "wr": 51.6,
    "pr": 8.6,
    "tier": "A",
-   "games": 1842707,
+   "games": 2744921,
    "balance": {
     "modifiers": [
      {
@@ -733,9 +733,9 @@
   },
   "Sona": {
    "wr": 54.4,
-   "pr": 4.5,
+   "pr": 4.6,
    "tier": "S",
-   "games": 971491,
+   "games": 1491571,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -773,7 +773,7 @@
    "wr": 50.7,
    "pr": 3.3,
    "tier": "B",
-   "games": 714168,
+   "games": 1073070,
    "balance": {
     "modifiers": [
      {
@@ -799,7 +799,7 @@
    "wr": 49.8,
    "pr": 3.9,
    "tier": "B",
-   "games": 833873,
+   "games": 1246551,
    "balance": {
     "modifiers": [
      {
@@ -820,7 +820,7 @@
    "wr": 54.2,
    "pr": 2.1,
    "tier": "S",
-   "games": 451382,
+   "games": 683080,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -837,9 +837,9 @@
   },
   "Gangplank": {
    "wr": 48.8,
-   "pr": 10.5,
+   "pr": 10.6,
    "tier": "B",
-   "games": 2244347,
+   "games": 3405076,
    "balance": {
     "modifiers": [
      {
@@ -852,10 +852,10 @@
    }
   },
   "Corki": {
-   "wr": 52.3,
-   "pr": 8.5,
+   "wr": 52.2,
+   "pr": 8.6,
    "tier": "A",
-   "games": 1809832,
+   "games": 2772734,
    "balance": {
     "modifiers": [
      {
@@ -873,10 +873,10 @@
    }
   },
   "Karma": {
-   "wr": 49.1,
+   "wr": 49.0,
    "pr": 3.6,
    "tier": "B",
-   "games": 767459,
+   "games": 1154840,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -892,10 +892,10 @@
    }
   },
   "Taric": {
-   "wr": 52.7,
+   "wr": 52.8,
    "pr": 1.0,
    "tier": "A",
-   "games": 217473,
+   "games": 330803,
    "balance": {
     "modifiers": [
      {
@@ -908,10 +908,10 @@
    }
   },
   "Veigar": {
-   "wr": 49.9,
-   "pr": 6.6,
+   "wr": 49.8,
+   "pr": 6.7,
    "tier": "B",
-   "games": 1402418,
+   "games": 2155173,
    "balance": {
     "modifiers": [
      {
@@ -946,24 +946,24 @@
    }
   },
   "Trundle": {
-   "wr": 51.0,
+   "wr": 51.1,
    "pr": 9.5,
    "tier": "A",
-   "games": 2030690,
+   "games": 3046201,
    "balance": {}
   },
   "Swain": {
-   "wr": 49.2,
-   "pr": 9.0,
+   "wr": 49.3,
+   "pr": 9.1,
    "tier": "B",
-   "games": 1932712,
+   "games": 2935191,
    "balance": {}
   },
   "Caitlyn": {
    "wr": 49.8,
    "pr": 13.6,
    "tier": "B",
-   "games": 2899150,
+   "games": 4364668,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -980,23 +980,23 @@
   },
   "Blitzcrank": {
    "wr": 46.9,
-   "pr": 7.1,
+   "pr": 7.2,
    "tier": "C",
-   "games": 1527768,
+   "games": 2306847,
    "balance": {}
   },
   "Malphite": {
    "wr": 48.2,
-   "pr": 10.1,
+   "pr": 10.2,
    "tier": "B",
-   "games": 2167124,
+   "games": 3268905,
    "balance": {}
   },
   "Katarina": {
    "wr": 49.7,
    "pr": 7.9,
    "tier": "B",
-   "games": 1690389,
+   "games": 2544005,
    "balance": {
     "modifiers": [
      {
@@ -1017,7 +1017,7 @@
    "wr": 48.7,
    "pr": 3.7,
    "tier": "B",
-   "games": 787641,
+   "games": 1182715,
    "balance": {
     "modifiers": [
      {
@@ -1040,10 +1040,10 @@
    }
   },
   "Maokai": {
-   "wr": 50.0,
-   "pr": 7.3,
+   "wr": 49.9,
+   "pr": 7.5,
    "tier": "B",
-   "games": 1561836,
+   "games": 2409494,
    "balance": {
     "modifiers": [
      {
@@ -1083,9 +1083,9 @@
   },
   "Renekton": {
    "wr": 45.8,
-   "pr": 3.8,
+   "pr": 4.0,
    "tier": "C",
-   "games": 819817,
+   "games": 1281377,
    "balance": {
     "modifiers": [
      {
@@ -1101,14 +1101,14 @@
    "wr": 45.7,
    "pr": 9.0,
    "tier": "C",
-   "games": 1922164,
+   "games": 2877174,
    "balance": {}
   },
   "Elise": {
    "wr": 47.7,
    "pr": 1.2,
    "tier": "C",
-   "games": 265058,
+   "games": 401552,
    "balance": {
     "modifiers": [
      {
@@ -1131,17 +1131,17 @@
    }
   },
   "Orianna": {
-   "wr": 49.0,
+   "wr": 48.9,
    "pr": 3.9,
    "tier": "B",
-   "games": 838503,
+   "games": 1253765,
    "balance": {}
   },
   "Wukong": {
    "wr": 49.8,
    "pr": 5.7,
    "tier": "B",
-   "games": 1222512,
+   "games": 1823805,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -1168,7 +1168,7 @@
    "wr": 49.6,
    "pr": 11.1,
    "tier": "B",
-   "games": 2365982,
+   "games": 3561394,
    "balance": {
     "modifiers": [
      {
@@ -1194,7 +1194,7 @@
    "wr": 45.4,
    "pr": 7.4,
    "tier": "C",
-   "games": 1587470,
+   "games": 2384149,
    "balance": {
     "modifiers": [
      {
@@ -1230,28 +1230,28 @@
    "wr": 50.7,
    "pr": 9.6,
    "tier": "A",
-   "games": 2047335,
+   "games": 3079858,
    "balance": {}
   },
   "Rumble": {
-   "wr": 49.2,
-   "pr": 5.9,
+   "wr": 49.3,
+   "pr": 5.8,
    "tier": "B",
-   "games": 1250004,
+   "games": 1874270,
    "balance": {}
   },
   "Cassiopeia": {
    "wr": 45.7,
-   "pr": 2.2,
+   "pr": 2.1,
    "tier": "C",
-   "games": 462481,
+   "games": 691526,
    "balance": {}
   },
   "Skarner": {
-   "wr": 48.0,
-   "pr": 2.2,
+   "wr": 47.6,
+   "pr": 2.3,
    "tier": "C",
-   "games": 471319,
+   "games": 749521,
    "balance": {
     "modifiers": [
      {
@@ -1272,7 +1272,7 @@
    "wr": 50.2,
    "pr": 3.2,
    "tier": "B",
-   "games": 683391,
+   "games": 1031039,
    "balance": {
     "modifiers": [
      {
@@ -1291,9 +1291,9 @@
   },
   "Nasus": {
    "wr": 50.0,
-   "pr": 5.2,
+   "pr": 5.1,
    "tier": "B",
-   "games": 1112509,
+   "games": 1652629,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -1313,7 +1313,7 @@
    "wr": 47.3,
    "pr": 7.3,
    "tier": "C",
-   "games": 1556960,
+   "games": 2342882,
    "balance": {
     "modifiers": [
      {
@@ -1329,21 +1329,21 @@
    "wr": 47.6,
    "pr": 4.9,
    "tier": "C",
-   "games": 1046993,
+   "games": 1562202,
    "balance": {}
   },
   "Poppy": {
    "wr": 54.3,
-   "pr": 3.3,
+   "pr": 3.4,
    "tier": "S",
-   "games": 706362,
+   "games": 1081093,
    "balance": {}
   },
   "Gragas": {
-   "wr": 48.9,
+   "wr": 48.8,
    "pr": 5.4,
    "tier": "B",
-   "games": 1148430,
+   "games": 1734293,
    "balance": {
     "modifiers": [
      {
@@ -1359,28 +1359,28 @@
    "wr": 50.8,
    "pr": 6.6,
    "tier": "A",
-   "games": 1405762,
+   "games": 2104407,
    "balance": {}
   },
   "Ezreal": {
-   "wr": 47.3,
-   "pr": 13.5,
+   "wr": 47.2,
+   "pr": 13.6,
    "tier": "C",
-   "games": 2882161,
+   "games": 4362696,
    "balance": {}
   },
   "Mordekaiser": {
    "wr": 45.6,
-   "pr": 6.8,
+   "pr": 6.7,
    "tier": "C",
-   "games": 1446077,
+   "games": 2163804,
    "balance": {}
   },
   "Yorick": {
    "wr": 45.3,
    "pr": 0.7,
-   "tier": "C",
-   "games": 149608,
+   "tier": "D",
+   "games": 225143,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -1398,9 +1398,9 @@
   },
   "Akali": {
    "wr": 43.8,
-   "pr": 3.9,
+   "pr": 3.8,
    "tier": "D",
-   "games": 830765,
+   "games": 1211602,
    "balance": {
     "modifiers": [
      {
@@ -1453,7 +1453,7 @@
    "wr": 44.8,
    "pr": 2.2,
    "tier": "D",
-   "games": 475830,
+   "games": 720728,
    "balance": {
     "modifiers": [
      {
@@ -1469,7 +1469,7 @@
    "wr": 45.4,
    "pr": 6.3,
    "tier": "C",
-   "games": 1348530,
+   "games": 2026243,
    "balance": {
     "modifiers": [
      {
@@ -1494,7 +1494,7 @@
    "wr": 51.0,
    "pr": 4.5,
    "tier": "A",
-   "games": 961765,
+   "games": 1439852,
    "balance": {
     "modifiers": [
      {
@@ -1515,7 +1515,7 @@
    "wr": 51.3,
    "pr": 5.8,
    "tier": "A",
-   "games": 1236463,
+   "games": 1851090,
    "balance": {
     "modifiers": [
      {
@@ -1536,7 +1536,7 @@
    "wr": 49.2,
    "pr": 5.1,
    "tier": "B",
-   "games": 1092767,
+   "games": 1637735,
    "balance": {
     "modifiers": [
      {
@@ -1596,7 +1596,7 @@
    "wr": 48.5,
    "pr": 3.0,
    "tier": "B",
-   "games": 643840,
+   "games": 961114,
    "balance": {
     "modifiers": [
      {
@@ -1614,10 +1614,10 @@
    }
   },
   "Kog'Maw": {
-   "wr": 48.1,
+   "wr": 48.2,
    "pr": 4.3,
    "tier": "B",
-   "games": 927864,
+   "games": 1397707,
    "balance": {
     "modifiers": [
      {
@@ -1652,10 +1652,10 @@
    }
   },
   "Shen": {
-   "wr": 51.5,
-   "pr": 4.3,
+   "wr": 51.6,
+   "pr": 4.2,
    "tier": "A",
-   "games": 923256,
+   "games": 1333448,
    "balance": {
     "modifiers": [
      {
@@ -1674,9 +1674,9 @@
   },
   "Lux": {
    "wr": 48.8,
-   "pr": 6.4,
+   "pr": 6.3,
    "tier": "B",
-   "games": 1375238,
+   "games": 2040191,
    "balance": {
     "modifiers": [
      {
@@ -1706,7 +1706,7 @@
    "wr": 49.5,
    "pr": 6.9,
    "tier": "B",
-   "games": 1470257,
+   "games": 2213969,
    "balance": {
     "modifiers": [
      {
@@ -1725,37 +1725,37 @@
   },
   "Shyvana": {
    "wr": 52.6,
-   "pr": 3.8,
+   "pr": 3.9,
    "tier": "A",
-   "games": 821380,
+   "games": 1238589,
    "balance": {}
   },
   "Ahri": {
    "wr": 52.2,
-   "pr": 6.1,
+   "pr": 6.0,
    "tier": "A",
-   "games": 1301166,
+   "games": 1938934,
    "balance": {}
   },
   "Graves": {
-   "wr": 51.1,
+   "wr": 51.2,
    "pr": 11.7,
    "tier": "A",
-   "games": 2491424,
+   "games": 3746420,
    "balance": {}
   },
   "Fizz": {
-   "wr": 49.8,
-   "pr": 8.2,
+   "wr": 49.7,
+   "pr": 8.3,
    "tier": "B",
-   "games": 1749471,
+   "games": 2667003,
    "balance": {}
   },
   "Volibear": {
-   "wr": 51.7,
-   "pr": 6.6,
+   "wr": 51.6,
+   "pr": 6.8,
    "tier": "A",
-   "games": 1411251,
+   "games": 2177777,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -1774,7 +1774,7 @@
    "wr": 50.1,
    "pr": 6.0,
    "tier": "B",
-   "games": 1285723,
+   "games": 1934904,
    "balance": {
     "modifiers": [
      {
@@ -1824,24 +1824,24 @@
    }
   },
   "Varus": {
-   "wr": 47.8,
+   "wr": 47.9,
    "pr": 9.0,
    "tier": "C",
-   "games": 1921867,
+   "games": 2902413,
    "balance": {}
   },
   "Nautilus": {
-   "wr": 50.1,
+   "wr": 50.2,
    "pr": 5.4,
    "tier": "B",
-   "games": 1155468,
+   "games": 1743082,
    "balance": {}
   },
   "Viktor": {
    "wr": 52.5,
-   "pr": 5.9,
+   "pr": 5.8,
    "tier": "A",
-   "games": 1254812,
+   "games": 1857288,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -1867,17 +1867,17 @@
    }
   },
   "Sejuani": {
-   "wr": 48.4,
+   "wr": 48.5,
    "pr": 2.8,
    "tier": "B",
-   "games": 605974,
+   "games": 913599,
    "balance": {}
   },
   "Fiora": {
    "wr": 56.0,
    "pr": 7.6,
    "tier": "S",
-   "games": 1625051,
+   "games": 2453950,
    "balance": {
     "modifiers": [
      {
@@ -1890,10 +1890,10 @@
    }
   },
   "Ziggs": {
-   "wr": 49.6,
-   "pr": 6.2,
+   "wr": 49.7,
+   "pr": 6.1,
    "tier": "B",
-   "games": 1325398,
+   "games": 1964289,
    "balance": {
     "modifiers": [
      {
@@ -1950,17 +1950,17 @@
    }
   },
   "Lulu": {
-   "wr": 49.2,
+   "wr": 49.3,
    "pr": 1.7,
    "tier": "B",
-   "games": 371434,
+   "games": 550579,
    "balance": {}
   },
   "Draven": {
    "wr": 51.4,
-   "pr": 9.0,
+   "pr": 9.1,
    "tier": "A",
-   "games": 1930868,
+   "games": 2930917,
    "balance": {
     "modifiers": [
      {
@@ -1989,9 +1989,9 @@
   },
   "Hecarim": {
    "wr": 48.1,
-   "pr": 9.3,
+   "pr": 9.2,
    "tier": "B",
-   "games": 1994846,
+   "games": 2971880,
    "balance": {
     "modifiers": [
      {
@@ -2023,10 +2023,10 @@
    }
   },
   "Kha'Zix": {
-   "wr": 48.8,
-   "pr": 6.2,
+   "wr": 48.7,
+   "pr": 6.3,
    "tier": "B",
-   "games": 1336450,
+   "games": 2009159,
    "balance": {
     "modifiers": [
      {
@@ -2054,10 +2054,10 @@
    }
   },
   "Darius": {
-   "wr": 50.0,
-   "pr": 7.0,
+   "wr": 49.9,
+   "pr": 7.1,
    "tier": "B",
-   "games": 1502753,
+   "games": 2278925,
    "balance": {
     "modifiers": [
      {
@@ -2070,10 +2070,10 @@
    }
   },
   "Jayce": {
-   "wr": 47.9,
-   "pr": 10.3,
+   "wr": 48.0,
+   "pr": 10.1,
    "tier": "C",
-   "games": 2200708,
+   "games": 3236961,
    "balance": {
     "modifiers": [
      {
@@ -2089,7 +2089,7 @@
    "wr": 48.5,
    "pr": 2.8,
    "tier": "B",
-   "games": 591144,
+   "games": 889713,
    "balance": {
     "modifiers": [
      {
@@ -2107,17 +2107,17 @@
    }
   },
   "Diana": {
-   "wr": 46.8,
+   "wr": 46.7,
    "pr": 3.4,
    "tier": "C",
-   "games": 728915,
+   "games": 1095974,
    "balance": {}
   },
   "Quinn": {
-   "wr": 46.7,
+   "wr": 46.6,
    "pr": 2.0,
    "tier": "C",
-   "games": 419291,
+   "games": 633855,
    "balance": {
     "modifiers": [
      {
@@ -2145,10 +2145,10 @@
    }
   },
   "Syndra": {
-   "wr": 50.5,
-   "pr": 6.1,
+   "wr": 50.6,
+   "pr": 5.9,
    "tier": "B",
-   "games": 1296053,
+   "games": 1883361,
    "balance": {
     "modifiers": [
      {
@@ -2184,9 +2184,9 @@
   },
   "Aurelion Sol": {
    "wr": 51.0,
-   "pr": 11.1,
+   "pr": 10.8,
    "tier": "A",
-   "games": 2373640,
+   "games": 3461142,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -2202,10 +2202,10 @@
    }
   },
   "Kayn": {
-   "wr": 52.4,
+   "wr": 52.3,
    "pr": 7.9,
    "tier": "A",
-   "games": 1693324,
+   "games": 2537584,
    "balance": {
     "modifiers": [
      {
@@ -2255,7 +2255,7 @@
    "wr": 47.4,
    "pr": 2.8,
    "tier": "C",
-   "games": 600674,
+   "games": 910024,
    "balance": {
     "modifiers": [
      {
@@ -2273,10 +2273,10 @@
    }
   },
   "Zyra": {
-   "wr": 50.1,
-   "pr": 4.6,
+   "wr": 50.0,
+   "pr": 4.7,
    "tier": "B",
-   "games": 989188,
+   "games": 1502674,
    "balance": {
     "modifiers": [
      {
@@ -2300,9 +2300,9 @@
   },
   "Kai'Sa": {
    "wr": 48.8,
-   "pr": 13.6,
+   "pr": 13.5,
    "tier": "B",
-   "games": 2895610,
+   "games": 4346981,
    "balance": {
     "modifiers": [
      {
@@ -2325,9 +2325,9 @@
   },
   "Seraphine": {
    "wr": 51.7,
-   "pr": 6.9,
+   "pr": 7.1,
    "tier": "A",
-   "games": 1479035,
+   "games": 2287434,
    "balance": {
     "modifiers": [
      {
@@ -2353,7 +2353,7 @@
    "wr": 46.3,
    "pr": 3.8,
    "tier": "C",
-   "games": 806161,
+   "games": 1219046,
    "balance": {
     "modifiers": [
      {
@@ -2379,7 +2379,7 @@
    "wr": 45.8,
    "pr": 1.7,
    "tier": "C",
-   "games": 358452,
+   "games": 540158,
    "balance": {
     "modifiers": [
      {
@@ -2397,10 +2397,10 @@
    }
   },
   "Yasuo": {
-   "wr": 58.8,
+   "wr": 58.9,
    "pr": 11.8,
    "tier": "S",
-   "games": 2515637,
+   "games": 3775785,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -2419,7 +2419,7 @@
    "wr": 50.5,
    "pr": 5.0,
    "tier": "B",
-   "games": 1064055,
+   "games": 1606526,
    "balance": {
     "modifiers": [
      {
@@ -2437,17 +2437,17 @@
    }
   },
   "Taliyah": {
-   "wr": 49.7,
-   "pr": 3.2,
+   "wr": 49.6,
+   "pr": 3.3,
    "tier": "B",
-   "games": 685446,
+   "games": 1046075,
    "balance": {}
   },
   "Camille": {
-   "wr": 48.5,
-   "pr": 2.5,
+   "wr": 48.4,
+   "pr": 2.6,
    "tier": "B",
-   "games": 535225,
+   "games": 836419,
    "balance": {
     "modifiers": [
      {
@@ -2483,7 +2483,7 @@
    "wr": 44.8,
    "pr": 2.9,
    "tier": "D",
-   "games": 630055,
+   "games": 948584,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -2502,7 +2502,7 @@
    "wr": 55.5,
    "pr": 4.9,
    "tier": "S",
-   "games": 1037545,
+   "games": 1560815,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -2518,17 +2518,17 @@
    }
   },
   "Braum": {
-   "wr": 48.0,
+   "wr": 47.9,
    "pr": 1.9,
-   "tier": "B",
-   "games": 403601,
+   "tier": "C",
+   "games": 621254,
    "balance": {}
   },
   "Jhin": {
-   "wr": 48.9,
-   "pr": 12.7,
+   "wr": 49.0,
+   "pr": 12.5,
    "tier": "B",
-   "games": 2708852,
+   "games": 4009293,
    "balance": {
     "modifiers": [
      {
@@ -2544,7 +2544,7 @@
    "wr": 46.5,
    "pr": 3.5,
    "tier": "C",
-   "games": 740127,
+   "games": 1126687,
    "balance": {
     "modifiers": [
      {
@@ -2562,10 +2562,10 @@
    }
   },
   "Zeri": {
-   "wr": 46.9,
+   "wr": 46.8,
    "pr": 2.0,
    "tier": "C",
-   "games": 420580,
+   "games": 630504,
    "balance": {
     "modifiers": [
      {
@@ -2593,9 +2593,9 @@
   },
   "Jinx": {
    "wr": 47.6,
-   "pr": 9.1,
+   "pr": 8.9,
    "tier": "C",
-   "games": 1941674,
+   "games": 2865966,
    "balance": {
     "modifiers": [
      {
@@ -2614,16 +2614,16 @@
   },
   "Tahm Kench": {
    "wr": 55.3,
-   "pr": 13.8,
+   "pr": 13.5,
    "tier": "S",
-   "games": 2939083,
+   "games": 4345351,
    "balance": {}
   },
   "Briar": {
-   "wr": 49.4,
+   "wr": 49.3,
    "pr": 2.5,
    "tier": "B",
-   "games": 544136,
+   "games": 810727,
    "balance": {
     "modifiers": [
      {
@@ -2650,10 +2650,10 @@
    }
   },
   "Viego": {
-   "wr": 52.7,
+   "wr": 52.8,
    "pr": 5.3,
    "tier": "A",
-   "games": 1133741,
+   "games": 1703554,
    "balance": {
     "modifiers": [
      {
@@ -2669,7 +2669,7 @@
    "wr": 47.1,
    "pr": 8.2,
    "tier": "C",
-   "games": 1752315,
+   "games": 2636714,
    "balance": {
     "modifiers": [
      {
@@ -2685,7 +2685,7 @@
    "wr": 52.4,
    "pr": 13.9,
    "tier": "A",
-   "games": 2974370,
+   "games": 4473572,
    "balance": {
     "modifiers": [
      {
@@ -2711,7 +2711,7 @@
    "wr": 49.2,
    "pr": 8.7,
    "tier": "B",
-   "games": 1858861,
+   "games": 2787813,
    "balance": {
     "modifiers": [
      {
@@ -2739,10 +2739,10 @@
    }
   },
   "Kled": {
-   "wr": 50.1,
+   "wr": 50.2,
    "pr": 0.9,
    "tier": "B",
-   "games": 190788,
+   "games": 278564,
    "balance": {
     "modifiers": [
      {
@@ -2755,10 +2755,10 @@
    }
   },
   "Ekko": {
-   "wr": 54.1,
+   "wr": 54.0,
    "pr": 8.7,
    "tier": "S",
-   "games": 1854614,
+   "games": 2807005,
    "balance": {
     "modifiers": [
      {
@@ -2779,7 +2779,7 @@
    "wr": 47.2,
    "pr": 3.4,
    "tier": "C",
-   "games": 728759,
+   "games": 1089799,
    "balance": {
     "modifiers": [
      {
@@ -2807,10 +2807,10 @@
    }
   },
   "Vi": {
-   "wr": 47.0,
+   "wr": 47.1,
    "pr": 3.5,
    "tier": "C",
-   "games": 742621,
+   "games": 1129705,
    "balance": {
     "modifiers": [
      {
@@ -2831,7 +2831,7 @@
    "wr": 47.3,
    "pr": 6.4,
    "tier": "C",
-   "games": 1372800,
+   "games": 2068626,
    "balance": {
     "modifiers": [
      {
@@ -2844,17 +2844,17 @@
    }
   },
   "Nami": {
-   "wr": 50.7,
+   "wr": 50.6,
    "pr": 1.7,
    "tier": "B",
-   "games": 367842,
+   "games": 553783,
    "balance": {}
   },
   "Azir": {
    "wr": 47.8,
    "pr": 2.6,
    "tier": "C",
-   "games": 549238,
+   "games": 847602,
    "balance": {
     "modifiers": [
      {
@@ -2878,23 +2878,23 @@
   },
   "Yuumi": {
    "wr": 53.0,
-   "pr": 3.1,
+   "pr": 3.2,
    "tier": "A",
-   "games": 673676,
+   "games": 1016019,
    "balance": {}
   },
   "Samira": {
    "wr": 48.0,
    "pr": 4.6,
-   "tier": "B",
-   "games": 988252,
+   "tier": "C",
+   "games": 1485054,
    "balance": {}
   },
   "Thresh": {
    "wr": 51.7,
-   "pr": 7.4,
+   "pr": 7.5,
    "tier": "A",
-   "games": 1593347,
+   "games": 2415739,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -2910,10 +2910,10 @@
    }
   },
   "Illaoi": {
-   "wr": 47.0,
-   "pr": 3.5,
+   "wr": 47.1,
+   "pr": 3.4,
    "tier": "C",
-   "games": 746365,
+   "games": 1079707,
    "balance": {
     "modifiers": [
      {
@@ -2931,10 +2931,10 @@
    }
   },
   "Rek'Sai": {
-   "wr": 49.8,
-   "pr": 0.7,
+   "wr": 49.6,
+   "pr": 0.8,
    "tier": "B",
-   "games": 150150,
+   "games": 247311,
    "balance": {
     "modifiers": [
      {
@@ -2955,14 +2955,14 @@
    "wr": 53.0,
    "pr": 0.8,
    "tier": "A",
-   "games": 164150,
+   "games": 250000,
    "balance": {}
   },
   "Kalista": {
-   "wr": 48.6,
+   "wr": 48.7,
    "pr": 2.4,
    "tier": "B",
-   "games": 510094,
+   "games": 764288,
    "balance": {
     "modifiers": [
      {
@@ -2983,7 +2983,7 @@
    "wr": 47.7,
    "pr": 1.0,
    "tier": "C",
-   "games": 218927,
+   "games": 333790,
    "balance": {
     "modifiers": [
      {
@@ -3036,10 +3036,10 @@
    }
   },
   "Rakan": {
-   "wr": 48.0,
-   "pr": 1.2,
-   "tier": "C",
-   "games": 246879,
+   "wr": 48.1,
+   "pr": 1.1,
+   "tier": "B",
+   "games": 360421,
    "balance": {
     "modifiers": [
      {
@@ -3057,17 +3057,17 @@
    }
   },
   "Xayah": {
-   "wr": 48.3,
-   "pr": 4.5,
+   "wr": 48.4,
+   "pr": 4.4,
    "tier": "B",
-   "games": 967037,
+   "games": 1426238,
    "balance": {}
   },
   "Ornn": {
    "wr": 47.7,
-   "pr": 3.8,
+   "pr": 3.7,
    "tier": "C",
-   "games": 802678,
+   "games": 1200061,
    "balance": {
     "modifiers": [
      {
@@ -3088,7 +3088,7 @@
    "wr": 49.1,
    "pr": 8.7,
    "tier": "B",
-   "games": 1853360,
+   "games": 2803872,
    "balance": {
     "modifiers": [
      {
@@ -3104,21 +3104,21 @@
    "wr": 45.8,
    "pr": 2.6,
    "tier": "C",
-   "games": 562309,
+   "games": 844696,
    "balance": {}
   },
   "Aphelios": {
    "wr": 49.2,
    "pr": 3.8,
    "tier": "B",
-   "games": 821039,
+   "games": 1233084,
    "balance": {}
   },
   "Rell": {
    "wr": 54.4,
    "pr": 3.3,
    "tier": "S",
-   "games": 706128,
+   "games": 1056691,
    "balance": {
     "modifiers": [
      {
@@ -3136,10 +3136,10 @@
    }
   },
   "Pyke": {
-   "wr": 47.8,
-   "pr": 5.7,
+   "wr": 47.7,
+   "pr": 5.6,
    "tier": "C",
-   "games": 1210767,
+   "games": 1808206,
    "balance": {
     "modifiers": [
      {
@@ -3162,10 +3162,10 @@
    }
   },
   "Vex": {
-   "wr": 49.3,
-   "pr": 2.4,
+   "wr": 49.4,
+   "pr": 2.3,
    "tier": "B",
-   "games": 516846,
+   "games": 734853,
    "balance": {
     "modifiers": [
      {
@@ -3178,10 +3178,10 @@
    }
   },
   "Yone": {
-   "wr": 53.2,
-   "pr": 9.9,
+   "wr": 53.3,
+   "pr": 9.8,
    "tier": "A",
-   "games": 2115878,
+   "games": 3163734,
    "balance": {
     "modifiers": [
      {
@@ -3197,14 +3197,14 @@
    "wr": 53.5,
    "pr": 4.7,
    "tier": "S",
-   "games": 1005076,
+   "games": 1503270,
    "balance": {}
   },
   "Mel": {
    "wr": 49.4,
    "pr": 6.1,
    "tier": "B",
-   "games": 1298057,
+   "games": 1972018,
    "balance": {
     "modifiers": [
      {
@@ -3227,9 +3227,9 @@
   },
   "Yunara": {
    "wr": 49.4,
-   "pr": 5.8,
+   "pr": 5.7,
    "tier": "B",
-   "games": 1237388,
+   "games": 1823687,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -3256,7 +3256,7 @@
    "wr": 45.9,
    "pr": 4.3,
    "tier": "C",
-   "games": 928587,
+   "games": 1388098,
    "balance": {
     "modifiers": [
      {
@@ -3280,9 +3280,9 @@
   },
   "Sett": {
    "wr": 51.1,
-   "pr": 10.5,
+   "pr": 10.4,
    "tier": "A",
-   "games": 2234749,
+   "games": 3353034,
    "balance": {
     "modifiers": [],
     "abilityChanges": [
@@ -3308,10 +3308,10 @@
    }
   },
   "Lillia": {
-   "wr": 53.8,
-   "pr": 7.9,
+   "wr": 53.7,
+   "pr": 7.8,
    "tier": "S",
-   "games": 1678898,
+   "games": 2506212,
    "balance": {
     "modifiers": [
      {
@@ -3339,9 +3339,9 @@
   },
   "Gwen": {
    "wr": 54.7,
-   "pr": 4.8,
+   "pr": 4.7,
    "tier": "S",
-   "games": 1020454,
+   "games": 1513077,
    "balance": {
     "modifiers": [
      {
@@ -3371,10 +3371,10 @@
    }
   },
   "Renata Glasc": {
-   "wr": 51.1,
-   "pr": 1.7,
+   "wr": 51.0,
+   "pr": 1.8,
    "tier": "A",
-   "games": 370475,
+   "games": 594824,
    "balance": {
     "modifiers": [
      {
@@ -3387,10 +3387,10 @@
    }
   },
   "Aurora": {
-   "wr": 50.7,
+   "wr": 50.6,
    "pr": 6.0,
    "tier": "B",
-   "games": 1286837,
+   "games": 1927393,
    "balance": {
     "modifiers": [
      {
@@ -3403,17 +3403,17 @@
    }
   },
   "Nilah": {
-   "wr": 51.2,
+   "wr": 51.3,
    "pr": 1.2,
    "tier": "A",
-   "games": 254660,
+   "games": 385343,
    "balance": {}
   },
   "K'Sante": {
    "wr": 44.8,
-   "pr": 2.3,
+   "pr": 2.2,
    "tier": "D",
-   "games": 494260,
+   "games": 722518,
    "balance": {
     "modifiers": [
      {
@@ -3429,21 +3429,21 @@
    "wr": 49.8,
    "pr": 11.9,
    "tier": "B",
-   "games": 2535209,
+   "games": 3813287,
    "balance": {}
   },
   "Milio": {
-   "wr": 51.3,
+   "wr": 51.2,
    "pr": 2.0,
    "tier": "A",
-   "games": 419627,
+   "games": 636713,
    "balance": {}
   },
   "Zaahen": {
-   "wr": 52.8,
-   "pr": 3.6,
+   "wr": 52.9,
+   "pr": 3.5,
    "tier": "A",
-   "games": 768514,
+   "games": 1110248,
    "balance": {
     "modifiers": [
      {
@@ -3456,10 +3456,10 @@
    }
   },
   "Hwei": {
-   "wr": 52.9,
-   "pr": 4.4,
+   "wr": 52.8,
+   "pr": 4.5,
    "tier": "A",
-   "games": 948215,
+   "games": 1457525,
    "balance": {
     "modifiers": [
      {
@@ -3472,10 +3472,10 @@
    }
   },
   "Naafiri": {
-   "wr": 45.2,
-   "pr": 3.6,
+   "wr": 45.1,
+   "pr": 3.7,
    "tier": "D",
-   "games": 760720,
+   "games": 1177836,
    "balance": {
     "modifiers": [
      {

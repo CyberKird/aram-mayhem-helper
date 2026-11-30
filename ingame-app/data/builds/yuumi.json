@@ -7,10 +7,9 @@
   "Ignite"
  ],
  "starting": [
-  "Health Potion",
-  "Health Potion",
+  "Ruby Crystal",
   "Tear of the Goddess",
-  "Bandleglass Mirror"
+  "Forbidden Idol"
  ],
  "core": [
   "Whispering Circlet",
@@ -33,12 +32,12 @@
   "Staff of Flowing Water",
   "Ardent Censer",
   "Mikael's Blessing",
-  "Rabadon's Deathcap"
+  "Redemption"
  ],
  "pool": [
-  "Health Potion",
+  "Ruby Crystal",
   "Tear of the Goddess",
-  "Bandleglass Mirror",
+  "Forbidden Idol",
   "Whispering Circlet",
   "Moonstone Renewer",
   "Dawncore",
@@ -47,6 +46,6 @@
   "Knight's Vow",
   "Mikael's Blessing",
   "Shurelya's Battlesong",
-  "Rabadon's Deathcap"
+  "Redemption"
  ]
 }

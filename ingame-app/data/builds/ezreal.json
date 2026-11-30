@@ -24,15 +24,15 @@
  ],
  "fifth": [
   "Archangel's Staff",
-  "Serylda's Grudge",
   "Spear of Shojin",
+  "Serylda's Grudge",
   "Lord Dominik's Regards"
  ],
  "sixth": [
   "Archangel's Staff",
   "Axiom Arc",
-  "Horizon Focus",
-  "Serylda's Grudge"
+  "Stormsurge",
+  "Horizon Focus"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -46,6 +46,7 @@
   "Lord Dominik's Regards",
   "Serylda's Grudge",
   "Axiom Arc",
+  "Stormsurge",
   "Horizon Focus"
  ]
 }

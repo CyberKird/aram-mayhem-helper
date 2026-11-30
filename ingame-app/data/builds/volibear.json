@@ -24,8 +24,8 @@
  ],
  "fifth": [
   "Nashor's Tooth",
-  "Death's Dance",
   "Rabadon's Deathcap",
+  "Spirit Visage",
   "Hextech Gunblade"
  ],
  "sixth": [
@@ -45,8 +45,7 @@
   "Hextech Gunblade",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Death's Dance",
-  "Overlord's Bloodmail",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Overlord's Bloodmail"
  ]
 }

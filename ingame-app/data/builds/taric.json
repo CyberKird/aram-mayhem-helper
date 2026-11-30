@@ -8,6 +8,8 @@
  ],
  "starting": [
   "Giant's Belt",
+  "Health Potion",
+  "Health Potion",
   "Tear of the Goddess"
  ],
  "core": [
@@ -26,7 +28,7 @@
   "Jak'Sho, The Protean",
   "Unending Despair",
   "Frozen Heart",
-  "Warmog's Armor"
+  "Spirit Visage"
  ],
  "sixth": [
   "Iceborn Gauntlet",
@@ -36,6 +38,7 @@
  ],
  "pool": [
   "Giant's Belt",
+  "Health Potion",
   "Tear of the Goddess",
   "Heartsteel",
   "Mercury's Treads",
@@ -45,8 +48,8 @@
   "Jak'Sho, The Protean",
   "Unending Despair",
   "Warmog's Armor",
-  "Iceborn Gauntlet",
   "Spirit Visage",
+  "Iceborn Gauntlet",
   "Winter's Approach"
  ]
 }

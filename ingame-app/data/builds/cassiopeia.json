@@ -17,22 +17,22 @@
   "Archangel's Staff"
  ],
  "fourth": [
-  "Bloodletter's Curse",
   "Rabadon's Deathcap",
+  "Bloodletter's Curse",
   "Blackfire Torch",
   "Shadowflame"
  ],
  "fifth": [
   "Rabadon's Deathcap",
-  "Riftmaker",
+  "Blackfire Torch",
   "Bloodletter's Curse",
-  "Blackfire Torch"
+  "Riftmaker"
  ],
  "sixth": [
-  "Rabadon's Deathcap",
-  "Rylai's Crystal Scepter",
   "Shadowflame",
-  "Riftmaker"
+  "Riftmaker",
+  "Rabadon's Deathcap",
+  "Bloodletter's Curse"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -41,11 +41,10 @@
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Archangel's Staff",
-  "Bloodletter's Curse",
   "Rabadon's Deathcap",
+  "Bloodletter's Curse",
   "Blackfire Torch",
   "Shadowflame",
-  "Riftmaker",
-  "Rylai's Crystal Scepter"
+  "Riftmaker"
  ]
 }

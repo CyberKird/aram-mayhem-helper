@@ -17,19 +17,19 @@
  ],
  "fourth": [
   "Cryptbloom",
-  "Stormsurge",
   "Archangel's Staff",
-  "Void Staff"
+  "Void Staff",
+  "Stormsurge"
  ],
  "fifth": [
+  "Stormsurge",
   "Archangel's Staff",
   "Cryptbloom",
-  "Stormsurge",
-  "Banshee's Veil"
+  "Void Staff"
  ],
  "sixth": [
-  "Cryptbloom",
   "Banshee's Veil",
+  "Cryptbloom",
   "Void Staff",
   "Stormsurge"
  ],
@@ -40,9 +40,9 @@
   "Shadowflame",
   "Rabadon's Deathcap",
   "Cryptbloom",
-  "Stormsurge",
   "Archangel's Staff",
   "Void Staff",
+  "Stormsurge",
   "Banshee's Veil"
  ]
 }

@@ -13,36 +13,36 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Titanic Hydra"
  ],
  "fourth": [
+  "Warmog's Armor",
   "Sterak's Gage",
-  "Titanic Hydra",
   "Unending Despair",
   "Black Cleaver"
  ],
  "fifth": [
+  "Warmog's Armor",
   "Sterak's Gage",
   "Spirit Visage",
-  "Unending Despair",
   "Endless Hunger"
  ],
  "sixth": [
+  "Warmog's Armor",
   "Sterak's Gage",
   "Spirit Visage",
-  "Unending Despair",
-  "Titanic Hydra"
+  "Unending Despair"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
   "Overlord's Bloodmail",
-  "Sterak's Gage",
   "Titanic Hydra",
+  "Warmog's Armor",
+  "Sterak's Gage",
   "Unending Despair",
   "Black Cleaver",
   "Spirit Visage",

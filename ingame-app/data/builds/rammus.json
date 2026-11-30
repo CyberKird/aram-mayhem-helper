@@ -19,20 +19,20 @@
  "fourth": [
   "Frozen Heart",
   "Unending Despair",
-  "Randuin's Omen",
+  "Force of Nature",
   "Warmog's Armor"
  ],
  "fifth": [
   "Frozen Heart",
-  "Warmog's Armor",
   "Force of Nature",
+  "Warmog's Armor",
   "Unending Despair"
  ],
  "sixth": [
   "Warmog's Armor",
   "Unending Despair",
-  "Force of Nature",
-  "Frozen Heart"
+  "Frozen Heart",
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,8 +43,7 @@
   "Jak'Sho, The Protean",
   "Frozen Heart",
   "Unending Despair",
-  "Randuin's Omen",
-  "Warmog's Armor",
-  "Force of Nature"
+  "Force of Nature",
+  "Warmog's Armor"
  ]
 }

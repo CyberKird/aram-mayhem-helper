@@ -29,9 +29,9 @@
   "Zhonya's Hourglass"
  ],
  "sixth": [
-  "Void Staff",
   "Lich Bane",
-  "Archangel's Staff",
+  "Void Staff",
+  "Stormsurge",
   "Zhonya's Hourglass"
  ],
  "pool": [
@@ -44,7 +44,6 @@
   "Lich Bane",
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass",
-  "Archangel's Staff"
+  "Zhonya's Hourglass"
  ]
 }

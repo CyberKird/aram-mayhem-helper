@@ -12,21 +12,21 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor"
  ],
  "fourth": [
   "Overlord's Bloodmail",
   "Hollow Radiance",
-  "Titanic Hydra",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Titanic Hydra"
  ],
  "fifth": [
   "Overlord's Bloodmail",
   "Spirit Visage",
-  "Titanic Hydra",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Titanic Hydra"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -38,13 +38,13 @@
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor",
   "Overlord's Bloodmail",
   "Hollow Radiance",
-  "Titanic Hydra",
   "Spirit Visage",
+  "Titanic Hydra",
   "Jak'Sho, The Protean"
  ]
 }

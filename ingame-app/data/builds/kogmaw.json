@@ -18,19 +18,19 @@
  "fourth": [
   "Void Staff",
   "Archangel's Staff",
-  "Terminus",
-  "Liandry's Torment"
+  "Guinsoo's Rageblade",
+  "Terminus"
  ],
  "fifth": [
   "Archangel's Staff",
-  "Void Staff",
   "Terminus",
+  "Void Staff",
   "Kraken Slayer"
  ],
  "sixth": [
   "Terminus",
-  "Archangel's Staff",
   "Void Staff",
+  "Archangel's Staff",
   "Wit's End"
  ],
  "pool": [
@@ -41,8 +41,8 @@
   "Rabadon's Deathcap",
   "Void Staff",
   "Archangel's Staff",
+  "Guinsoo's Rageblade",
   "Terminus",
-  "Liandry's Torment",
   "Kraken Slayer",
   "Wit's End"
  ]

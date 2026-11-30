@@ -7,6 +7,8 @@
   "Cleanse"
  ],
  "starting": [
+  "Pickaxe",
+  "Dagger",
   "Dagger"
  ],
  "core": [
@@ -25,7 +27,7 @@
   "Wit's End",
   "Jak'Sho, The Protean",
   "Bloodthirster",
-  "Lord Dominik's Regards"
+  "Runaan's Hurricane"
  ],
  "sixth": [
   "Jak'Sho, The Protean",
@@ -34,6 +36,7 @@
   "Kraken Slayer"
  ],
  "pool": [
+  "Pickaxe",
   "Dagger",
   "Statikk Shiv",
   "Berserker's Greaves",
@@ -45,7 +48,6 @@
   "Infinity Edge",
   "Jak'Sho, The Protean",
   "Bloodthirster",
-  "Lord Dominik's Regards",
   "Kraken Slayer"
  ]
 }

@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Barrier"
+  "Ghost"
  ],
  "starting": [
   "Amplifying Tome",
@@ -18,8 +18,8 @@
  ],
  "fourth": [
   "Void Staff",
-  "Zhonya's Hourglass",
   "Dusk and Dawn",
+  "Zhonya's Hourglass",
   "Liandry's Torment"
  ],
  "fifth": [
@@ -42,8 +42,8 @@
   "Shadowflame",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Zhonya's Hourglass",
   "Dusk and Dawn",
+  "Zhonya's Hourglass",
   "Liandry's Torment",
   "Riftmaker",
   "Banshee's Veil"

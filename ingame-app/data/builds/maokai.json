@@ -19,20 +19,20 @@
  "fourth": [
   "Jak'Sho, The Protean",
   "Spirit Visage",
-  "Winter's Approach",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Winter's Approach"
  ],
  "fifth": [
   "Jak'Sho, The Protean",
   "Riftmaker",
-  "Void Staff",
+  "Winter's Approach",
   "Spirit Visage"
  ],
  "sixth": [
   "Riftmaker",
   "Shadowflame",
-  "Jak'Sho, The Protean",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,10 +43,9 @@
   "Warmog's Armor",
   "Jak'Sho, The Protean",
   "Spirit Visage",
-  "Winter's Approach",
   "Rabadon's Deathcap",
+  "Winter's Approach",
   "Riftmaker",
-  "Void Staff",
   "Shadowflame",
   "Cryptbloom"
  ]

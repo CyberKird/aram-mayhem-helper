@@ -18,13 +18,13 @@
  ],
  "fourth": [
   "Shadowflame",
-  "Stormsurge",
   "Void Staff",
-  "Luden's Echo"
+  "Stormsurge",
+  "Warmog's Armor"
  ],
  "fifth": [
-  "Stormsurge",
   "Shadowflame",
+  "Stormsurge",
   "Banshee's Veil",
   "Void Staff"
  ],
@@ -42,9 +42,9 @@
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
-  "Stormsurge",
   "Void Staff",
-  "Luden's Echo",
+  "Stormsurge",
+  "Warmog's Armor",
   "Banshee's Veil"
  ]
 }

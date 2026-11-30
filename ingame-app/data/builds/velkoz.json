@@ -7,25 +7,26 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Shadowflame"
  ],
  "fourth": [
+  "Rabadon's Deathcap",
   "Archangel's Staff",
   "Stormsurge",
-  "Void Staff",
-  "Liandry's Torment"
+  "Void Staff"
  ],
  "fifth": [
   "Stormsurge",
   "Archangel's Staff",
   "Horizon Focus",
-  "Cryptbloom"
+  "Rabadon's Deathcap"
  ],
  "sixth": [
   "Horizon Focus",
@@ -34,17 +35,17 @@
   "Archangel's Staff"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Shadowflame",
+  "Rabadon's Deathcap",
   "Archangel's Staff",
   "Stormsurge",
   "Void Staff",
-  "Liandry's Torment",
   "Horizon Focus",
-  "Cryptbloom",
   "Banshee's Veil"
  ]
 }

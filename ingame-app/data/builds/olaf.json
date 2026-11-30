@@ -7,13 +7,12 @@
   "Mark"
  ],
  "starting": [
-  "Dagger",
-  "Tunneler"
+  "Tiamat"
  ],
  "core": [
-  "Experimental Hexplate",
-  "Boots of Swiftness",
   "Stridebreaker",
+  "Mercury's Treads",
+  "Experimental Hexplate",
   "Death's Dance"
  ],
  "fourth": [
@@ -24,22 +23,21 @@
  ],
  "fifth": [
   "Endless Hunger",
-  "Sterak's Gage",
   "Maw of Malmortius",
+  "Sterak's Gage",
   "Overlord's Bloodmail"
  ],
  "sixth": [
   "Endless Hunger",
   "Overlord's Bloodmail",
-  "Sterak's Gage",
-  "Maw of Malmortius"
+  "Maw of Malmortius",
+  "Sterak's Gage"
  ],
  "pool": [
-  "Dagger",
-  "Tunneler",
-  "Experimental Hexplate",
-  "Boots of Swiftness",
+  "Tiamat",
   "Stridebreaker",
+  "Mercury's Treads",
+  "Experimental Hexplate",
   "Death's Dance",
   "Endless Hunger",
   "Sterak's Gage",

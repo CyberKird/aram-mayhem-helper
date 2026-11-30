@@ -22,15 +22,15 @@
  ],
  "fifth": [
   "Banshee's Veil",
-  "Cryptbloom",
   "Shadowflame",
+  "Cryptbloom",
   "Void Staff"
  ],
  "sixth": [
   "Banshee's Veil",
+  "Malignance",
   "Cryptbloom",
-  "Zhonya's Hourglass",
-  "Void Staff"
+  "Zhonya's Hourglass"
  ],
  "pool": [
   "Lost Chapter",
@@ -42,6 +42,7 @@
   "Void Staff",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Malignance"
  ]
 }

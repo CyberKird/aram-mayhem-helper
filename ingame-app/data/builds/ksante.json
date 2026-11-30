@@ -17,22 +17,22 @@
   "Jak'Sho, The Protean"
  ],
  "fourth": [
-  "Iceborn Gauntlet",
   "Spirit Visage",
+  "Iceborn Gauntlet",
   "Warmog's Armor",
-  "Randuin's Omen"
+  "Force of Nature"
  ],
  "fifth": [
   "Frozen Heart",
   "Iceborn Gauntlet",
   "Spirit Visage",
-  "Force of Nature"
+  "Warmog's Armor"
  ],
  "sixth": [
   "Frozen Heart",
   "Spirit Visage",
-  "Warmog's Armor",
-  "Iceborn Gauntlet"
+  "Iceborn Gauntlet",
+  "Warmog's Armor"
  ],
  "pool": [
   "Giant's Belt",
@@ -41,11 +41,10 @@
   "Plated Steelcaps",
   "Unending Despair",
   "Jak'Sho, The Protean",
-  "Iceborn Gauntlet",
   "Spirit Visage",
+  "Iceborn Gauntlet",
   "Warmog's Armor",
-  "Randuin's Omen",
-  "Frozen Heart",
-  "Force of Nature"
+  "Force of Nature",
+  "Frozen Heart"
  ]
 }

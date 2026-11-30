@@ -16,21 +16,21 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Archangel's Staff",
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Liandry's Torment"
  ],
  "fifth": [
-  "Stormsurge",
   "Cryptbloom",
+  "Stormsurge",
   "Void Staff",
   "Archangel's Staff"
  ],
  "sixth": [
   "Cryptbloom",
-  "Banshee's Veil",
   "Stormsurge",
+  "Banshee's Veil",
   "Zhonya's Hourglass"
  ],
  "pool": [
@@ -39,11 +39,12 @@
   "Sorcerer's Shoes",
   "Shadowflame",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
   "Stormsurge",
   "Void Staff",
   "Zhonya's Hourglass",
+  "Liandry's Torment",
   "Cryptbloom",
+  "Archangel's Staff",
   "Banshee's Veil"
  ]
 }

@@ -23,16 +23,16 @@
   "Hollow Radiance"
  ],
  "fifth": [
-  "Jak'Sho, The Protean",
   "Overlord's Bloodmail",
+  "Jak'Sho, The Protean",
   "Spirit Visage",
-  "Force of Nature"
+  "Frozen Heart"
  ],
  "sixth": [
   "Overlord's Bloodmail",
   "Force of Nature",
-  "Jak'Sho, The Protean",
-  "Hollow Radiance"
+  "Hollow Radiance",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
@@ -46,6 +46,7 @@
   "Jak'Sho, The Protean",
   "Hollow Radiance",
   "Overlord's Bloodmail",
+  "Frozen Heart",
   "Force of Nature"
  ]
 }

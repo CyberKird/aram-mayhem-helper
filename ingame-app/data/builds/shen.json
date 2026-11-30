@@ -19,20 +19,20 @@
  "fourth": [
   "Overlord's Bloodmail",
   "Titanic Hydra",
-  "Spirit Visage",
-  "Hollow Radiance"
+  "Hollow Radiance",
+  "Spirit Visage"
  ],
  "fifth": [
   "Overlord's Bloodmail",
+  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Titanic Hydra",
-  "Spirit Visage"
+  "Titanic Hydra"
  ],
  "sixth": [
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
-  "Titanic Hydra",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Titanic Hydra"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,8 +43,8 @@
   "Unending Despair",
   "Overlord's Bloodmail",
   "Titanic Hydra",
-  "Spirit Visage",
   "Hollow Radiance",
+  "Spirit Visage",
   "Jak'Sho, The Protean"
  ]
 }

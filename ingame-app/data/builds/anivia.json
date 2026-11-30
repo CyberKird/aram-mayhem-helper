@@ -8,6 +8,7 @@
  ],
  "starting": [
   "Blasting Wand",
+  "Refillable Potion",
   "Tear of the Goddess"
  ],
  "core": [
@@ -24,18 +25,19 @@
  ],
  "fifth": [
   "Bloodletter's Curse",
-  "Zhonya's Hourglass",
   "Rabadon's Deathcap",
-  "Blackfire Torch"
+  "Blackfire Torch",
+  "Shadowflame"
  ],
  "sixth": [
-  "Zhonya's Hourglass",
   "Bloodletter's Curse",
+  "Zhonya's Hourglass",
   "Rabadon's Deathcap",
-  "Void Staff"
+  "Shadowflame"
  ],
  "pool": [
   "Blasting Wand",
+  "Refillable Potion",
   "Tear of the Goddess",
   "Rod of Ages",
   "Sorcerer's Shoes",
@@ -46,7 +48,6 @@
   "Blackfire Torch",
   "Shadowflame",
   "Bloodletter's Curse",
-  "Zhonya's Hourglass",
-  "Void Staff"
+  "Zhonya's Hourglass"
  ]
 }

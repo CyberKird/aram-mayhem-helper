@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Shadowflame",
-  "Void Staff",
   "Bloodletter's Curse",
-  "Riftmaker"
+  "Void Staff",
+  "Archangel's Staff"
  ],
  "pool": [
   "Lost Chapter",
@@ -43,6 +43,7 @@
   "Bloodletter's Curse",
   "Riftmaker",
   "Rylai's Crystal Scepter",
-  "Void Staff"
+  "Void Staff",
+  "Archangel's Staff"
  ]
 }

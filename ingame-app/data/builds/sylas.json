@@ -19,20 +19,20 @@
  "fourth": [
   "Rabadon's Deathcap",
   "Void Staff",
-  "Lich Bane",
-  "Stormsurge"
+  "Stormsurge",
+  "Lich Bane"
  ],
  "fifth": [
-  "Lich Bane",
-  "Rabadon's Deathcap",
   "Void Staff",
+  "Rabadon's Deathcap",
+  "Lich Bane",
   "Stormsurge"
  ],
  "sixth": [
   "Void Staff",
   "Lich Bane",
-  "Stormsurge",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,7 +43,7 @@
   "Riftmaker",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Lich Bane",
-  "Stormsurge"
+  "Stormsurge",
+  "Lich Bane"
  ]
 }

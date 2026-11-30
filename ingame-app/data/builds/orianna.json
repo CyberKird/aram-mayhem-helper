@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -19,8 +18,8 @@
  "fourth": [
   "Archangel's Staff",
   "Stormsurge",
-  "Cryptbloom",
-  "Void Staff"
+  "Void Staff",
+  "Cryptbloom"
  ],
  "fifth": [
   "Archangel's Staff",
@@ -30,12 +29,11 @@
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Banshee's Veil",
+  "Void Staff",
   "Cryptbloom"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
@@ -43,8 +41,8 @@
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Stormsurge",
-  "Cryptbloom",
   "Void Staff",
+  "Cryptbloom",
   "Banshee's Veil"
  ]
 }

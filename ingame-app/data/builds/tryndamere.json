@@ -7,9 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Dagger",
-  "Dagger",
-  "Vampiric Scepter"
+  "Long Sword",
+  "Pickaxe"
  ],
  "core": [
   "Blade of The Ruined King",
@@ -36,8 +35,8 @@
   "Experimental Hexplate"
  ],
  "pool": [
-  "Dagger",
-  "Vampiric Scepter",
+  "Long Sword",
+  "Pickaxe",
   "Blade of The Ruined King",
   "Berserker's Greaves",
   "Phantom Dancer",

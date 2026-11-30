@@ -7,8 +7,7 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
-  "Recurve Bow",
+  "Blasting Wand",
   "Amplifying Tome"
  ],
  "core": [
@@ -31,13 +30,12 @@
  ],
  "sixth": [
   "Void Staff",
-  "Hextech Gunblade",
   "Statikk Shiv",
+  "Hextech Gunblade",
   "Shadowflame"
  ],
  "pool": [
-  "Boots",
-  "Recurve Bow",
+  "Blasting Wand",
   "Amplifying Tome",
   "Nashor's Tooth",
   "Berserker's Greaves",
