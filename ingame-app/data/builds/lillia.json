@@ -7,7 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Lost Chapter"
+  "Amplifying Tome",
+  "Fated Ashes"
  ],
  "core": [
   "Blackfire Torch",
@@ -16,8 +17,8 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Shadowflame",
   "Bloodletter's Curse",
+  "Shadowflame",
   "Riftmaker",
   "Rylai's Crystal Scepter"
  ],
@@ -29,18 +30,19 @@
  ],
  "sixth": [
   "Shadowflame",
-  "Bloodletter's Curse",
   "Void Staff",
+  "Bloodletter's Curse",
   "Archangel's Staff"
  ],
  "pool": [
-  "Lost Chapter",
+  "Amplifying Tome",
+  "Fated Ashes",
   "Blackfire Torch",
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Bloodletter's Curse",
+  "Shadowflame",
   "Riftmaker",
   "Rylai's Crystal Scepter",
   "Void Staff",

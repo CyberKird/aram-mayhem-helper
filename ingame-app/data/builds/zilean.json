@@ -7,8 +7,8 @@
   "Clarity"
  ],
  "starting": [
-  "Refillable Potion",
-  "Lost Chapter"
+  "Tear of the Goddess",
+  "Guardian's Orb"
  ],
  "core": [
   "Luden's Echo",
@@ -32,11 +32,11 @@
   "Winter's Approach",
   "Rod of Ages",
   "Blackfire Torch",
-  "Cosmic Drive"
+  "Banshee's Veil"
  ],
  "pool": [
-  "Refillable Potion",
-  "Lost Chapter",
+  "Tear of the Goddess",
+  "Guardian's Orb",
   "Luden's Echo",
   "Ionian Boots of Lucidity",
   "Rabadon's Deathcap",
@@ -47,6 +47,7 @@
   "Horizon Focus",
   "Winter's Approach",
   "Rod of Ages",
-  "Malignance"
+  "Malignance",
+  "Banshee's Veil"
  ]
 }

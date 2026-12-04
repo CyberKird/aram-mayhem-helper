@@ -11,40 +11,40 @@
   "Ruby Crystal"
  ],
  "core": [
-  "Malignance",
+  "Heartsteel",
   "Ionian Boots of Lucidity",
-  "Winter's Approach",
-  "Shadowflame"
- ],
- "fourth": [
   "Warmog's Armor",
-  "Frozen Heart",
-  "Jak'Sho, The Protean",
   "Unending Despair"
  ],
+ "fourth": [
+  "Frozen Heart",
+  "Winter's Approach",
+  "Jak'Sho, The Protean",
+  "Spirit Visage"
+ ],
  "fifth": [
-  "Warmog's Armor",
   "Archangel's Staff",
   "Frozen Heart",
+  "Winter's Approach",
   "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Warmog's Armor",
   "Cryptbloom",
-  "Unending Despair"
+  "Winter's Approach",
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
-  "Malignance",
+  "Heartsteel",
   "Ionian Boots of Lucidity",
-  "Winter's Approach",
-  "Shadowflame",
   "Warmog's Armor",
-  "Frozen Heart",
-  "Jak'Sho, The Protean",
   "Unending Despair",
+  "Frozen Heart",
+  "Winter's Approach",
+  "Jak'Sho, The Protean",
+  "Spirit Visage",
   "Archangel's Staff",
   "Cryptbloom"
  ]

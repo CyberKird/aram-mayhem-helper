@@ -19,8 +19,8 @@
  "fourth": [
   "Bloodthirster",
   "Runaan's Hurricane",
-  "Blade of The Ruined King",
-  "Yun Tal Wildarrows"
+  "Yun Tal Wildarrows",
+  "Blade of The Ruined King"
  ],
  "fifth": [
   "Bloodthirster",
@@ -32,7 +32,7 @@
   "Hexoptics C44",
   "Bloodthirster",
   "Blade of The Ruined King",
-  "Runaan's Hurricane"
+  "Wit's End"
  ],
  "pool": [
   "Long Sword",
@@ -43,9 +43,10 @@
   "Infinity Edge",
   "Bloodthirster",
   "Runaan's Hurricane",
-  "Blade of The Ruined King",
   "Yun Tal Wildarrows",
+  "Blade of The Ruined King",
   "Kraken Slayer",
-  "Hexoptics C44"
+  "Hexoptics C44",
+  "Wit's End"
  ]
 }

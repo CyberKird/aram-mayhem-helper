@@ -17,10 +17,10 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
+  "Cryptbloom",
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass",
-  "Malignance"
+  "Zhonya's Hourglass"
  ],
  "fifth": [
   "Cryptbloom",
@@ -41,11 +41,10 @@
   "Sorcerer's Shoes",
   "Shadowflame",
   "Rabadon's Deathcap",
+  "Cryptbloom",
   "Stormsurge",
   "Void Staff",
   "Zhonya's Hourglass",
-  "Malignance",
-  "Cryptbloom",
   "Banshee's Veil"
  ]
 }

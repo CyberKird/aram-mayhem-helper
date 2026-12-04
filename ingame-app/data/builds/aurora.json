@@ -22,16 +22,16 @@
   "Zhonya's Hourglass"
  ],
  "fifth": [
-  "Stormsurge",
   "Banshee's Veil",
+  "Stormsurge",
   "Void Staff",
   "Cryptbloom"
  ],
  "sixth": [
   "Banshee's Veil",
+  "Archangel's Staff",
   "Void Staff",
-  "Stormsurge",
-  "Cryptbloom"
+  "Stormsurge"
  ],
  "pool": [
   "Amplifying Tome",
@@ -44,6 +44,7 @@
   "Stormsurge",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Archangel's Staff"
  ]
 }

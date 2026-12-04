@@ -7,9 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
   "Long Sword",
-  "Recurve Bow"
+  "Pickaxe"
  ],
  "core": [
   "Blade of The Ruined King",
@@ -20,8 +19,8 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Kraken Slayer",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Kraken Slayer"
  ],
  "fifth": [
   "Lord Dominik's Regards",
@@ -33,21 +32,21 @@
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Phantom Dancer",
-  "Fiendhunter Bolts"
+  "Kaenic Rookern"
  ],
  "pool": [
-  "Boots",
   "Long Sword",
-  "Recurve Bow",
+  "Pickaxe",
   "Blade of The Ruined King",
   "Berserker's Greaves",
   "Guinsoo's Rageblade",
   "Terminus",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Kraken Slayer",
   "Infinity Edge",
+  "Kraken Slayer",
   "Bloodthirster",
-  "Phantom Dancer"
+  "Phantom Dancer",
+  "Kaenic Rookern"
  ]
 }

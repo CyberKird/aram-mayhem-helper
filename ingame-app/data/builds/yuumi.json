@@ -7,9 +7,8 @@
   "Ignite"
  ],
  "starting": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol"
+  "Bandleglass Mirror"
  ],
  "core": [
   "Whispering Circlet",
@@ -32,12 +31,11 @@
   "Staff of Flowing Water",
   "Ardent Censer",
   "Mikael's Blessing",
-  "Redemption"
+  "Rabadon's Deathcap"
  ],
  "pool": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol",
+  "Bandleglass Mirror",
   "Whispering Circlet",
   "Moonstone Renewer",
   "Dawncore",
@@ -46,6 +44,6 @@
   "Knight's Vow",
   "Mikael's Blessing",
   "Shurelya's Battlesong",
-  "Redemption"
+  "Rabadon's Deathcap"
  ]
 }

@@ -13,7 +13,7 @@
  ],
  "core": [
   "Kraken Slayer",
-  "Berserker's Greaves",
+  "Mercury's Treads",
   "Blade of The Ruined King",
   "Terminus"
  ],
@@ -27,25 +27,26 @@
   "Endless Hunger",
   "Death's Dance",
   "Experimental Hexplate",
-  "Titanic Hydra"
+  "Wit's End"
  ],
  "sixth": [
   "Endless Hunger",
   "Death's Dance",
   "Experimental Hexplate",
-  "Titanic Hydra"
+  "Wit's End"
  ],
  "pool": [
   "Long Sword",
   "Recurve Bow",
   "Kraken Slayer",
-  "Berserker's Greaves",
+  "Mercury's Treads",
   "Blade of The Ruined King",
   "Terminus",
   "Death's Dance",
   "Experimental Hexplate",
   "Titanic Hydra",
   "Hextech Gunblade",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Wit's End"
  ]
 }

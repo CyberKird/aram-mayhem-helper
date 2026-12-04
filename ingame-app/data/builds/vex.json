@@ -7,6 +7,7 @@
   "Mark"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -24,8 +25,8 @@
  "fifth": [
   "Cryptbloom",
   "Stormsurge",
-  "Void Staff",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Void Staff"
  ],
  "sixth": [
   "Cryptbloom",
@@ -34,6 +35,7 @@
   "Zhonya's Hourglass"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",

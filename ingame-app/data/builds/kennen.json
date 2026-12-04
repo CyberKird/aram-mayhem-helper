@@ -7,7 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Hextech Alternator"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
   "Stormsurge",
@@ -28,12 +29,13 @@
  ],
  "sixth": [
   "Banshee's Veil",
+  "Cryptbloom",
   "Hextech Rocketbelt",
-  "Void Staff",
-  "Cryptbloom"
+  "Void Staff"
  ],
  "pool": [
-  "Hextech Alternator",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Stormsurge",
   "Sorcerer's Shoes",
   "Shadowflame",

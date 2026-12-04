@@ -28,9 +28,9 @@
  ],
  "sixth": [
   "Banshee's Veil",
-  "Malignance",
   "Cryptbloom",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Void Staff"
  ],
  "pool": [
   "Lost Chapter",
@@ -42,7 +42,6 @@
   "Void Staff",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom",
-  "Malignance"
+  "Cryptbloom"
  ]
 }

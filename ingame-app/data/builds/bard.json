@@ -22,16 +22,16 @@
   "Guinsoo's Rageblade"
  ],
  "fifth": [
-  "Shadowflame",
   "Void Staff",
+  "Shadowflame",
   "Stormsurge",
-  "Statikk Shiv"
+  "Nashor's Tooth"
  ],
  "sixth": [
   "Void Staff",
   "Shadowflame",
   "Nashor's Tooth",
-  "Rapid Firecannon"
+  "Terminus"
  ],
  "pool": [
   "Lost Chapter",
@@ -44,7 +44,6 @@
   "Nashor's Tooth",
   "Guinsoo's Rageblade",
   "Void Staff",
-  "Statikk Shiv",
-  "Rapid Firecannon"
+  "Terminus"
  ]
 }

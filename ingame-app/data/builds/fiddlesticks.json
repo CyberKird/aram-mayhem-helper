@@ -7,6 +7,7 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -25,15 +26,16 @@
   "Stormsurge",
   "Void Staff",
   "Rylai's Crystal Scepter",
-  "Zhonya's Hourglass"
+  "Riftmaker"
  ],
  "sixth": [
   "Stormsurge",
   "Banshee's Veil",
   "Void Staff",
-  "Blackfire Torch"
+  "Rylai's Crystal Scepter"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
@@ -43,8 +45,7 @@
   "Rylai's Crystal Scepter",
   "Void Staff",
   "Liandry's Torment",
-  "Zhonya's Hourglass",
-  "Banshee's Veil",
-  "Blackfire Torch"
+  "Riftmaker",
+  "Banshee's Veil"
  ]
 }

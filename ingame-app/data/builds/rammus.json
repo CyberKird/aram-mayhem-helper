@@ -19,13 +19,13 @@
  "fourth": [
   "Frozen Heart",
   "Unending Despair",
-  "Force of Nature",
-  "Warmog's Armor"
+  "Randuin's Omen",
+  "Force of Nature"
  ],
  "fifth": [
   "Frozen Heart",
-  "Force of Nature",
   "Warmog's Armor",
+  "Force of Nature",
   "Unending Despair"
  ],
  "sixth": [
@@ -43,6 +43,7 @@
   "Jak'Sho, The Protean",
   "Frozen Heart",
   "Unending Despair",
+  "Randuin's Omen",
   "Force of Nature",
   "Warmog's Armor"
  ]

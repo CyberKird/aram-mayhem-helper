@@ -19,20 +19,20 @@
  "fourth": [
   "Lich Bane",
   "Warmog's Armor",
-  "Void Staff",
-  "Stormsurge"
+  "Stormsurge",
+  "Void Staff"
  ],
  "fifth": [
   "Lich Bane",
   "Stormsurge",
   "Void Staff",
-  "Cryptbloom"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Void Staff",
   "Lich Bane",
   "Malignance",
-  "Stormsurge"
+  "Riftmaker"
  ],
  "pool": [
   "Amplifying Tome",
@@ -43,9 +43,10 @@
   "Rabadon's Deathcap",
   "Lich Bane",
   "Warmog's Armor",
-  "Void Staff",
   "Stormsurge",
-  "Cryptbloom",
-  "Malignance"
+  "Void Staff",
+  "Jak'Sho, The Protean",
+  "Malignance",
+  "Riftmaker"
  ]
 }

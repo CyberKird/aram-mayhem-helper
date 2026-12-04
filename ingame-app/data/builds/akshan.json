@@ -7,6 +7,7 @@
   "Ghost"
  ],
  "starting": [
+  "Long Sword",
   "Serrated Dirk"
  ],
  "core": [
@@ -17,15 +18,15 @@
  ],
  "fourth": [
   "Axiom Arc",
-  "Bloodthirster",
   "Lord Dominik's Regards",
+  "Bloodthirster",
   "Infinity Edge"
  ],
  "fifth": [
   "Axiom Arc",
   "Bloodthirster",
   "Lord Dominik's Regards",
-  "Kraken Slayer"
+  "Yun Tal Wildarrows"
  ],
  "sixth": [
   "Axiom Arc",
@@ -34,16 +35,17 @@
   "Bloodthirster"
  ],
  "pool": [
+  "Long Sword",
   "Serrated Dirk",
   "The Collector",
   "Berserker's Greaves",
   "Statikk Shiv",
   "Blade of The Ruined King",
   "Axiom Arc",
-  "Bloodthirster",
   "Lord Dominik's Regards",
+  "Bloodthirster",
   "Infinity Edge",
-  "Kraken Slayer",
+  "Yun Tal Wildarrows",
   "Endless Hunger",
   "Edge of Night"
  ]

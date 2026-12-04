@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Bloodletter's Curse",
-  "Blackfire Torch",
-  "Shadowflame"
- ],
- "fifth": [
-  "Rabadon's Deathcap",
   "Blackfire Torch",
   "Bloodletter's Curse",
   "Riftmaker"
  ],
+ "fifth": [
+  "Rabadon's Deathcap",
+  "Blackfire Torch",
+  "Riftmaker",
+  "Bloodletter's Curse"
+ ],
  "sixth": [
-  "Shadowflame",
   "Riftmaker",
   "Rabadon's Deathcap",
-  "Bloodletter's Curse"
+  "Bloodletter's Curse",
+  "Shadowflame"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -42,9 +42,9 @@
   "Liandry's Torment",
   "Archangel's Staff",
   "Rabadon's Deathcap",
-  "Bloodletter's Curse",
   "Blackfire Torch",
-  "Shadowflame",
-  "Riftmaker"
+  "Bloodletter's Curse",
+  "Riftmaker",
+  "Shadowflame"
  ]
 }

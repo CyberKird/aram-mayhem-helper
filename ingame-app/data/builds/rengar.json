@@ -7,43 +7,41 @@
   "Mark"
  ],
  "starting": [
-  "Long Sword",
-  "Guardian's Blade"
+  "The Brutalizer"
  ],
  "core": [
-  "Hubris",
-  "Mercury's Treads",
   "The Collector",
+  "Mercury's Treads",
+  "Lord Dominik's Regards",
   "Infinity Edge"
  ],
  "fourth": [
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Voltaic Cyclosword"
  ],
  "fifth": [
   "Endless Hunger",
   "Death's Dance",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Voltaic Cyclosword"
  ],
  "sixth": [
   "Death's Dance",
   "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Voltaic Cyclosword"
  ],
  "pool": [
-  "Long Sword",
-  "Guardian's Blade",
-  "Hubris",
-  "Mercury's Treads",
+  "The Brutalizer",
   "The Collector",
+  "Mercury's Treads",
+  "Lord Dominik's Regards",
   "Infinity Edge",
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Voltaic Cyclosword"
  ]
 }

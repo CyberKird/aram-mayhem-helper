@@ -7,6 +7,7 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -31,9 +32,10 @@
   "Stormsurge",
   "Shadowflame",
   "Void Staff",
-  "Cryptbloom"
+  "Rabadon's Deathcap"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
@@ -45,7 +47,6 @@
   "Nashor's Tooth",
   "Shadowflame",
   "Stormsurge",
-  "Void Staff",
-  "Cryptbloom"
+  "Void Staff"
  ]
 }

@@ -18,15 +18,15 @@
  ],
  "fourth": [
   "Dawncore",
-  "Ardent Censer",
   "Rabadon's Deathcap",
+  "Ardent Censer",
   "Archangel's Staff"
  ],
  "fifth": [
   "Dawncore",
+  "Rabadon's Deathcap",
   "Archangel's Staff",
-  "Ardent Censer",
-  "Rabadon's Deathcap"
+  "Ardent Censer"
  ],
  "sixth": [
   "Dawncore",
@@ -42,8 +42,8 @@
   "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
-  "Ardent Censer",
   "Rabadon's Deathcap",
+  "Ardent Censer",
   "Archangel's Staff",
   "Mikael's Blessing"
  ]

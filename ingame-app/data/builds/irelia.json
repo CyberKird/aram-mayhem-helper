@@ -12,15 +12,15 @@
  ],
  "core": [
   "Blade of The Ruined King",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
   "Ravenous Hydra",
   "Spirit Visage",
-  "Sundered Sky",
-  "Trinity Force"
+  "Trinity Force",
+  "Sundered Sky"
  ],
  "fifth": [
   "Ravenous Hydra",
@@ -29,22 +29,22 @@
   "Sterak's Gage"
  ],
  "sixth": [
-  "Spirit Visage",
   "Overlord's Bloodmail",
-  "Terminus",
-  "Ravenous Hydra"
+  "Spirit Visage",
+  "Ravenous Hydra",
+  "Terminus"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Blade of The Ruined King",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger",
   "Ravenous Hydra",
   "Spirit Visage",
-  "Sundered Sky",
   "Trinity Force",
+  "Sundered Sky",
   "Terminus",
   "Sterak's Gage",
   "Overlord's Bloodmail"

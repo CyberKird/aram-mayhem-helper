@@ -12,39 +12,39 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
-  "Riftmaker",
-  "Unending Despair"
+  "Mercury's Treads",
+  "Liandry's Torment",
+  "Riftmaker"
  ],
  "fourth": [
-  "Warmog's Armor",
   "Dusk and Dawn",
-  "Spirit Visage",
-  "Rabadon's Deathcap"
+  "Warmog's Armor",
+  "Unending Despair",
+  "Spirit Visage"
  ],
  "fifth": [
   "Warmog's Armor",
   "Dusk and Dawn",
-  "Spirit Visage",
-  "Rabadon's Deathcap"
+  "Unending Despair",
+  "Spirit Visage"
  ],
  "sixth": [
   "Dusk and Dawn",
   "Warmog's Armor",
-  "Spirit Visage",
+  "Unending Despair",
   "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
+  "Liandry's Torment",
   "Riftmaker",
-  "Unending Despair",
-  "Warmog's Armor",
   "Dusk and Dawn",
+  "Warmog's Armor",
+  "Unending Despair",
   "Spirit Visage",
-  "Rabadon's Deathcap",
   "Jak'Sho, The Protean"
  ]
 }

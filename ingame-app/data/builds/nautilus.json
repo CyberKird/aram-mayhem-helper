@@ -23,10 +23,10 @@
   "Hollow Radiance"
  ],
  "fifth": [
-  "Spirit Visage",
   "Sunfire Aegis",
-  "Jak'Sho, The Protean",
-  "Hollow Radiance"
+  "Spirit Visage",
+  "Hollow Radiance",
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Riftmaker",
@@ -45,8 +45,8 @@
   "Jak'Sho, The Protean",
   "Winter's Approach",
   "Hollow Radiance",
-  "Spirit Visage",
   "Sunfire Aegis",
+  "Spirit Visage",
   "Riftmaker",
   "Force of Nature"
  ]

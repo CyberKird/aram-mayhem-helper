@@ -7,8 +7,9 @@
   "Ghost"
  ],
  "starting": [
+  "Boots",
   "Blasting Wand",
-  "Amplifying Tome"
+  "Dagger"
  ],
  "core": [
   "Nashor's Tooth",
@@ -35,8 +36,9 @@
   "Shadowflame"
  ],
  "pool": [
+  "Boots",
   "Blasting Wand",
-  "Amplifying Tome",
+  "Dagger",
   "Nashor's Tooth",
   "Berserker's Greaves",
   "Rabadon's Deathcap",

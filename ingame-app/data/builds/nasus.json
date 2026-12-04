@@ -20,19 +20,19 @@
   "Endless Hunger",
   "Jak'Sho, The Protean",
   "Death's Dance",
-  "Unending Despair"
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
+  "Death's Dance",
   "Jak'Sho, The Protean",
-  "Death's Dance"
+  "Lord Dominik's Regards"
  ],
  "sixth": [
-  "Death's Dance",
   "Endless Hunger",
+  "Death's Dance",
   "Lord Dominik's Regards",
-  "Jak'Sho, The Protean"
+  "Unending Despair"
  ],
  "pool": [
   "Ruby Crystal",
@@ -44,7 +44,7 @@
   "Endless Hunger",
   "Jak'Sho, The Protean",
   "Death's Dance",
-  "Unending Despair",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Unending Despair"
  ]
 }

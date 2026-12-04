@@ -29,10 +29,10 @@
   "Zhonya's Hourglass"
  ],
  "sixth": [
-  "Lich Bane",
   "Void Staff",
-  "Stormsurge",
-  "Zhonya's Hourglass"
+  "Lich Bane",
+  "Zhonya's Hourglass",
+  "Archangel's Staff"
  ],
  "pool": [
   "Refillable Potion",
@@ -44,6 +44,7 @@
   "Lich Bane",
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Archangel's Staff"
  ]
 }

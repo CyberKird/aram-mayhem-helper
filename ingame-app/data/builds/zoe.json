@@ -19,20 +19,20 @@
  "fourth": [
   "Lich Bane",
   "Shadowflame",
-  "Horizon Focus",
-  "Void Staff"
- ],
- "fifth": [
-  "Lich Bane",
-  "Shadowflame",
-  "Cryptbloom",
+  "Void Staff",
   "Horizon Focus"
  ],
- "sixth": [
-  "Cryptbloom",
+ "fifth": [
+  "Shadowflame",
   "Lich Bane",
+  "Cryptbloom",
+  "Banshee's Veil"
+ ],
+ "sixth": [
+  "Lich Bane",
+  "Cryptbloom",
   "Horizon Focus",
-  "Shadowflame"
+  "Void Staff"
  ],
  "pool": [
   "Refillable Potion",
@@ -43,8 +43,9 @@
   "Stormsurge",
   "Lich Bane",
   "Shadowflame",
-  "Horizon Focus",
   "Void Staff",
-  "Cryptbloom"
+  "Horizon Focus",
+  "Cryptbloom",
+  "Banshee's Veil"
  ]
 }

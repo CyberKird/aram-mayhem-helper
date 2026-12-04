@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Warmog's Armor",
-  "Jak'Sho, The Protean",
   "Spirit Visage",
-  "Unending Despair"
+  "Jak'Sho, The Protean",
+  "Winter's Approach"
  ],
  "fifth": [
   "Warmog's Armor",
   "Jak'Sho, The Protean",
-  "Unending Despair",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Unending Despair"
  ],
  "sixth": [
   "Spirit Visage",
-  "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Winter's Approach"
+  "Frozen Heart",
+  "Warmog's Armor"
  ],
  "pool": [
   "Ruby Crystal",
@@ -42,10 +42,10 @@
   "Knight's Vow",
   "Locket of the Iron Solari",
   "Warmog's Armor",
-  "Jak'Sho, The Protean",
   "Spirit Visage",
+  "Jak'Sho, The Protean",
+  "Winter's Approach",
   "Unending Despair",
-  "Frozen Heart",
-  "Winter's Approach"
+  "Frozen Heart"
  ]
 }

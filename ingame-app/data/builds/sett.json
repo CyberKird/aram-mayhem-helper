@@ -12,7 +12,6 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
   "Overlord's Bloodmail",
   "Warmog's Armor"
  ],
@@ -29,16 +28,15 @@
   "Sterak's Gage"
  ],
  "sixth": [
-  "Sterak's Gage",
   "Unending Despair",
-  "Endless Hunger",
-  "Titanic Hydra"
+  "Sterak's Gage",
+  "Titanic Hydra",
+  "Endless Hunger"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Endless Hunger",

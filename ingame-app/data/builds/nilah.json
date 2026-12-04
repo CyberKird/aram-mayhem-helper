@@ -20,7 +20,7 @@
   "Death's Dance",
   "Bloodthirster",
   "Mortal Reminder",
-  "Navori Flickerblade"
+  "Yun Tal Wildarrows"
  ],
  "fifth": [
   "Endless Hunger",
@@ -31,8 +31,8 @@
  "sixth": [
   "Death's Dance",
   "Endless Hunger",
-  "Bloodthirster",
-  "Ravenous Hydra"
+  "Ravenous Hydra",
+  "Bloodthirster"
  ],
  "pool": [
   "Long Sword",
@@ -44,8 +44,9 @@
   "Death's Dance",
   "Bloodthirster",
   "Mortal Reminder",
-  "Navori Flickerblade",
+  "Yun Tal Wildarrows",
   "Endless Hunger",
+  "Navori Flickerblade",
   "Ravenous Hydra"
  ]
 }

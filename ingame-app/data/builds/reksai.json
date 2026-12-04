@@ -14,25 +14,25 @@
   "Heartsteel",
   "Mercury's Treads",
   "Unending Despair",
-  "Spirit Visage"
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Warmog's Armor",
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
+  "Spirit Visage",
   "Titanic Hydra"
  ],
  "fifth": [
-  "Warmog's Armor",
   "Overlord's Bloodmail",
+  "Spirit Visage",
   "Jak'Sho, The Protean",
   "Titanic Hydra"
  ],
  "sixth": [
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
-  "Titanic Hydra",
-  "Warmog's Armor"
+  "Spirit Visage",
+  "Titanic Hydra"
  ],
  "pool": [
   "Giant's Belt",
@@ -40,10 +40,10 @@
   "Heartsteel",
   "Mercury's Treads",
   "Unending Despair",
-  "Spirit Visage",
   "Warmog's Armor",
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
+  "Spirit Visage",
   "Titanic Hydra"
  ]
 }

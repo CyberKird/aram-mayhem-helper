@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Spirit Visage",
-  "Hollow Radiance",
   "Jak'Sho, The Protean",
+  "Hollow Radiance",
   "Winter's Approach"
  ],
  "fifth": [
+  "Riftmaker",
   "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Spirit Visage",
-  "Overlord's Bloodmail"
+  "Spirit Visage"
  ],
  "sixth": [
   "Riftmaker",
   "Sunfire Aegis",
-  "Frozen Heart",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
@@ -42,12 +42,11 @@
   "Unending Despair",
   "Warmog's Armor",
   "Spirit Visage",
-  "Hollow Radiance",
   "Jak'Sho, The Protean",
+  "Hollow Radiance",
   "Winter's Approach",
-  "Frozen Heart",
-  "Overlord's Bloodmail",
   "Riftmaker",
+  "Frozen Heart",
   "Sunfire Aegis"
  ]
 }

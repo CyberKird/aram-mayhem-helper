@@ -17,8 +17,8 @@
   "Archangel's Staff"
  ],
  "fourth": [
-  "Winter's Approach",
   "Rabadon's Deathcap",
+  "Winter's Approach",
   "Manamune",
   "Shadowflame"
  ],
@@ -26,13 +26,13 @@
   "Winter's Approach",
   "Manamune",
   "Rabadon's Deathcap",
-  "Shadowflame"
+  "Riftmaker"
  ],
  "sixth": [
   "Winter's Approach",
   "Lich Bane",
-  "Shadowflame",
-  "Riftmaker"
+  "Riftmaker",
+  "Shadowflame"
  ],
  "pool": [
   "Blasting Wand",
@@ -41,11 +41,11 @@
   "Sorcerer's Shoes",
   "Malignance",
   "Archangel's Staff",
-  "Winter's Approach",
   "Rabadon's Deathcap",
+  "Winter's Approach",
   "Manamune",
   "Shadowflame",
-  "Lich Bane",
-  "Riftmaker"
+  "Riftmaker",
+  "Lich Bane"
  ]
 }
