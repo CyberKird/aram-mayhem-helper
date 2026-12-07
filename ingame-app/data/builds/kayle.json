@@ -7,9 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
   "Blasting Wand",
-  "Dagger"
+  "Amplifying Tome"
  ],
  "core": [
   "Nashor's Tooth",
@@ -21,7 +20,7 @@
   "Shadowflame",
   "Statikk Shiv",
   "Guinsoo's Rageblade",
-  "Runaan's Hurricane"
+  "Terminus"
  ],
  "fifth": [
   "Shadowflame",
@@ -36,9 +35,8 @@
   "Shadowflame"
  ],
  "pool": [
-  "Boots",
   "Blasting Wand",
-  "Dagger",
+  "Amplifying Tome",
   "Nashor's Tooth",
   "Berserker's Greaves",
   "Rabadon's Deathcap",
@@ -46,7 +44,7 @@
   "Shadowflame",
   "Statikk Shiv",
   "Guinsoo's Rageblade",
-  "Runaan's Hurricane",
+  "Terminus",
   "Void Staff",
   "Riftmaker",
   "Hextech Gunblade"

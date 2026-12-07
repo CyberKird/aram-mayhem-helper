@@ -11,10 +11,10 @@
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Rylai's Crystal Scepter",
-  "Liandry's Torment"
+  "Ionian Boots of Lucidity",
+  "Liandry's Torment",
+  "Blackfire Torch"
  ],
  "fourth": [
   "Rabadon's Deathcap",
@@ -23,24 +23,24 @@
   "Shadowflame"
  ],
  "fifth": [
-  "Bloodletter's Curse",
   "Archangel's Staff",
+  "Bloodletter's Curse",
   "Rabadon's Deathcap",
-  "Shadowflame"
+  "Cryptbloom"
  ],
  "sixth": [
-  "Bloodletter's Curse",
   "Archangel's Staff",
+  "Bloodletter's Curse",
   "Cryptbloom",
   "Rabadon's Deathcap"
  ],
  "pool": [
   "Refillable Potion",
   "Lost Chapter",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Rylai's Crystal Scepter",
+  "Ionian Boots of Lucidity",
   "Liandry's Torment",
+  "Blackfire Torch",
   "Rabadon's Deathcap",
   "Bloodletter's Curse",
   "Archangel's Staff",

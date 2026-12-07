@@ -11,10 +11,10 @@
   "Lost Chapter"
  ],
  "core": [
-  "Luden's Echo",
+  "Malignance",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Stormsurge",
@@ -25,22 +25,22 @@
  "fifth": [
   "Stormsurge",
   "Zhonya's Hourglass",
-  "Void Staff",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Void Staff"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Cryptbloom",
   "Stormsurge",
+  "Cryptbloom",
   "Void Staff"
  ],
  "pool": [
   "Refillable Potion",
   "Lost Chapter",
-  "Luden's Echo",
+  "Malignance",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Stormsurge",
   "Cryptbloom",
   "Void Staff",

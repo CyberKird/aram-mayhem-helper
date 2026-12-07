@@ -7,7 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "B. F. Sword"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Yun Tal Wildarrows",
@@ -31,10 +32,11 @@
   "Mercurial Scimitar",
   "Bloodthirster",
   "Lord Dominik's Regards",
-  "Statikk Shiv"
+  "Fiendhunter Bolts"
  ],
  "pool": [
-  "B. F. Sword",
+  "Long Sword",
+  "Guardian's Blade",
   "Yun Tal Wildarrows",
   "Berserker's Greaves",
   "Runaan's Hurricane",

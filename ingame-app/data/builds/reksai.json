@@ -12,7 +12,7 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor"
  ],
@@ -24,9 +24,9 @@
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Titanic Hydra"
+  "Spirit Visage",
+  "Endless Hunger"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -38,12 +38,13 @@
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor",
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
   "Spirit Visage",
-  "Titanic Hydra"
+  "Titanic Hydra",
+  "Endless Hunger"
  ]
 }

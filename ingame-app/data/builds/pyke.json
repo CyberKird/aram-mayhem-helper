@@ -7,14 +7,14 @@
   "Mark"
  ],
  "starting": [
-  "Health Potion",
-  "The Brutalizer"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Axiom Arc",
-  "Boots of Swiftness",
+  "Voltaic Cyclosword",
+  "Mercury's Treads",
   "Hubris",
-  "Voltaic Cyclosword"
+  "Axiom Arc"
  ],
  "fourth": [
   "Endless Hunger",
@@ -25,8 +25,8 @@
  "fifth": [
   "Endless Hunger",
   "Death's Dance",
-  "Youmuu's Ghostblade",
-  "Profane Hydra"
+  "Profane Hydra",
+  "Youmuu's Ghostblade"
  ],
  "sixth": [
   "Endless Hunger",
@@ -35,12 +35,12 @@
   "Profane Hydra"
  ],
  "pool": [
-  "Health Potion",
-  "The Brutalizer",
-  "Axiom Arc",
-  "Boots of Swiftness",
-  "Hubris",
+  "Long Sword",
+  "Guardian's Blade",
   "Voltaic Cyclosword",
+  "Mercury's Treads",
+  "Hubris",
+  "Axiom Arc",
   "Endless Hunger",
   "Death's Dance",
   "Profane Hydra",

@@ -7,26 +7,27 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
-  "Lost Chapter"
+  "Amplifying Tome",
+  "Tear of the Goddess",
+  "Forbidden Idol"
  ],
  "core": [
-  "Malignance",
-  "Ionian Boots of Lucidity",
   "Ardent Censer",
-  "Moonstone Renewer"
+  "Ionian Boots of Lucidity",
+  "Moonstone Renewer",
+  "Whispering Circlet"
  ],
  "fourth": [
   "Staff of Flowing Water",
   "Dawncore",
-  "Whispering Circlet",
-  "Redemption"
+  "Redemption",
+  "Archangel's Staff"
  ],
  "fifth": [
   "Staff of Flowing Water",
   "Dawncore",
   "Redemption",
-  "Whispering Circlet"
+  "Archangel's Staff"
  ],
  "sixth": [
   "Staff of Flowing Water",
@@ -35,16 +36,17 @@
   "Mikael's Blessing"
  ],
  "pool": [
-  "Refillable Potion",
-  "Lost Chapter",
-  "Malignance",
-  "Ionian Boots of Lucidity",
+  "Amplifying Tome",
+  "Tear of the Goddess",
+  "Forbidden Idol",
   "Ardent Censer",
+  "Ionian Boots of Lucidity",
   "Moonstone Renewer",
+  "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
-  "Whispering Circlet",
   "Redemption",
+  "Archangel's Staff",
   "Mikael's Blessing"
  ]
 }

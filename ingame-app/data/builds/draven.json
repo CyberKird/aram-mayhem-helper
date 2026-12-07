@@ -8,43 +8,43 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Guardian's Blade"
  ],
  "core": [
-  "Hubris",
+  "The Collector",
   "Berserker's Greaves",
-  "Infinity Edge",
-  "Bloodthirster"
+  "Axiom Arc",
+  "Hubris"
  ],
  "fourth": [
-  "Axiom Arc",
   "Lord Dominik's Regards",
+  "Infinity Edge",
   "Essence Reaver",
-  "Mortal Reminder"
+  "Bloodthirster"
  ],
  "fifth": [
   "Endless Hunger",
-  "Axiom Arc",
   "Lord Dominik's Regards",
-  "Hexoptics C44"
+  "Hexoptics C44",
+  "Essence Reaver"
  ],
  "sixth": [
-  "Endless Hunger",
   "Voltaic Cyclosword",
-  "Axiom Arc",
-  "Death's Dance"
+  "Endless Hunger",
+  "Death's Dance",
+  "Lord Dominik's Regards"
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
-  "Hubris",
+  "Guardian's Blade",
+  "The Collector",
   "Berserker's Greaves",
-  "Infinity Edge",
-  "Bloodthirster",
   "Axiom Arc",
+  "Hubris",
   "Lord Dominik's Regards",
+  "Infinity Edge",
   "Essence Reaver",
-  "Mortal Reminder",
+  "Bloodthirster",
   "Endless Hunger",
   "Hexoptics C44",
   "Voltaic Cyclosword",

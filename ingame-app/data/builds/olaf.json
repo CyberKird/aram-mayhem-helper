@@ -10,38 +10,38 @@
   "Tiamat"
  ],
  "core": [
-  "Stridebreaker",
-  "Mercury's Treads",
   "Experimental Hexplate",
-  "Death's Dance"
+  "Boots of Swiftness",
+  "Death's Dance",
+  "Endless Hunger"
  ],
  "fourth": [
-  "Endless Hunger",
   "Ravenous Hydra",
   "Sterak's Gage",
+  "Stridebreaker",
   "Spirit Visage"
  ],
  "fifth": [
-  "Endless Hunger",
   "Maw of Malmortius",
   "Sterak's Gage",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Spirit Visage"
  ],
  "sixth": [
   "Overlord's Bloodmail",
-  "Endless Hunger",
   "Maw of Malmortius",
-  "Sterak's Gage"
+  "Sterak's Gage",
+  "Spirit Visage"
  ],
  "pool": [
   "Tiamat",
-  "Stridebreaker",
-  "Mercury's Treads",
   "Experimental Hexplate",
+  "Boots of Swiftness",
   "Death's Dance",
   "Endless Hunger",
   "Ravenous Hydra",
   "Sterak's Gage",
+  "Stridebreaker",
   "Spirit Visage",
   "Maw of Malmortius",
   "Overlord's Bloodmail"

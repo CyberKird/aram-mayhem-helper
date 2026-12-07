@@ -7,26 +7,26 @@
   "Mark"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Orb"
+  "Refillable Potion",
+  "Lost Chapter"
  ],
  "core": [
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Lich Bane",
   "Warmog's Armor",
   "Stormsurge",
-  "Void Staff"
+  "Unending Despair"
  ],
  "fifth": [
   "Lich Bane",
   "Stormsurge",
   "Void Staff",
-  "Jak'Sho, The Protean"
+  "Malignance"
  ],
  "sixth": [
   "Void Staff",
@@ -35,17 +35,17 @@
   "Riftmaker"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Guardian's Orb",
+  "Refillable Potion",
+  "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Lich Bane",
   "Warmog's Armor",
   "Stormsurge",
+  "Unending Despair",
   "Void Staff",
-  "Jak'Sho, The Protean",
   "Malignance",
   "Riftmaker"
  ]

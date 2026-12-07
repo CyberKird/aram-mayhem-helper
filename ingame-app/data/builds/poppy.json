@@ -13,14 +13,14 @@
  "core": [
   "Heartsteel",
   "Plated Steelcaps",
-  "Jak'Sho, The Protean",
-  "Unending Despair"
+  "Unending Despair",
+  "Jak'Sho, The Protean"
  ],
  "fourth": [
   "Warmog's Armor",
   "Randuin's Omen",
   "Overlord's Bloodmail",
-  "Spirit Visage"
+  "Hollow Radiance"
  ],
  "fifth": [
   "Frozen Heart",
@@ -32,19 +32,19 @@
   "Sunfire Aegis",
   "Frozen Heart",
   "Overlord's Bloodmail",
-  "Spirit Visage"
+  "Warmog's Armor"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Plated Steelcaps",
-  "Jak'Sho, The Protean",
   "Unending Despair",
+  "Jak'Sho, The Protean",
   "Warmog's Armor",
   "Randuin's Omen",
   "Overlord's Bloodmail",
-  "Spirit Visage",
+  "Hollow Radiance",
   "Frozen Heart",
   "Sunfire Aegis"
  ]

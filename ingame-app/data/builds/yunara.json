@@ -25,12 +25,12 @@
   "Terminus",
   "Lord Dominik's Regards",
   "Bloodthirster",
-  "Fiendhunter Bolts"
+  "The Collector"
  ],
  "sixth": [
   "Hexoptics C44",
-  "Terminus",
   "Bloodthirster",
+  "Terminus",
   "Lord Dominik's Regards"
  ],
  "pool": [
@@ -43,6 +43,7 @@
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Fiendhunter Bolts",
+  "The Collector",
   "Hexoptics C44"
  ]
 }

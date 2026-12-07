@@ -18,8 +18,8 @@
  ],
  "fourth": [
   "Spear of Shojin",
-  "Ravenous Hydra",
   "Maw of Malmortius",
+  "Ravenous Hydra",
   "Sterak's Gage"
  ],
  "fifth": [
@@ -29,10 +29,10 @@
   "Sterak's Gage"
  ],
  "sixth": [
+  "Maw of Malmortius",
   "Overlord's Bloodmail",
   "Sterak's Gage",
-  "Maw of Malmortius",
-  "Spear of Shojin"
+  "Spirit Visage"
  ],
  "pool": [
   "Long Sword",
@@ -42,9 +42,10 @@
   "Death's Dance",
   "Endless Hunger",
   "Spear of Shojin",
-  "Ravenous Hydra",
   "Maw of Malmortius",
+  "Ravenous Hydra",
   "Sterak's Gage",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Spirit Visage"
  ]
 }

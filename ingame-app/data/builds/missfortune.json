@@ -11,18 +11,18 @@
  ],
  "core": [
   "Blackfire Torch",
-  "Boots of Swiftness",
-  "Liandry's Torment",
-  "Horizon Focus"
+  "Sorcerer's Shoes",
+  "Rabadon's Deathcap",
+  "Liandry's Torment"
  ],
  "fourth": [
-  "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
+  "Horizon Focus",
   "Lord Dominik's Regards"
  ],
  "fifth": [
-  "Rabadon's Deathcap",
+  "Horizon Focus",
   "Archangel's Staff",
   "Shadowflame",
   "Lord Dominik's Regards"
@@ -30,22 +30,21 @@
  "sixth": [
   "Banshee's Veil",
   "Edge of Night",
-  "Cryptbloom",
-  "Bloodthirster"
+  "Horizon Focus",
+  "Cryptbloom"
  ],
  "pool": [
   "Lost Chapter",
   "Blackfire Torch",
-  "Boots of Swiftness",
-  "Liandry's Torment",
-  "Horizon Focus",
+  "Sorcerer's Shoes",
   "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Archangel's Staff",
   "Shadowflame",
+  "Horizon Focus",
   "Lord Dominik's Regards",
   "Banshee's Veil",
   "Edge of Night",
-  "Cryptbloom",
-  "Bloodthirster"
+  "Cryptbloom"
  ]
 }

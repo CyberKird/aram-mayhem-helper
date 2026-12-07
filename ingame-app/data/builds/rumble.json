@@ -7,20 +7,19 @@
   "Mark"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Orb"
+  "Haunting Guise"
  ],
  "core": [
   "Liandry's Torment",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Stormsurge",
-  "Riftmaker",
   "Void Staff",
-  "Bloodletter's Curse"
+  "Bloodletter's Curse",
+  "Riftmaker"
  ],
  "fifth": [
   "Stormsurge",
@@ -30,21 +29,20 @@
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Riftmaker",
+  "Void Staff",
   "Malignance"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Guardian's Orb",
+  "Haunting Guise",
   "Liandry's Torment",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Stormsurge",
-  "Riftmaker",
   "Void Staff",
   "Bloodletter's Curse",
+  "Riftmaker",
   "Malignance"
  ]
 }

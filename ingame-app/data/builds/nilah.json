@@ -19,8 +19,8 @@
  "fourth": [
   "Death's Dance",
   "Bloodthirster",
-  "Mortal Reminder",
-  "Yun Tal Wildarrows"
+  "Yun Tal Wildarrows",
+  "Navori Flickerblade"
  ],
  "fifth": [
   "Endless Hunger",
@@ -43,10 +43,9 @@
   "Lord Dominik's Regards",
   "Death's Dance",
   "Bloodthirster",
-  "Mortal Reminder",
   "Yun Tal Wildarrows",
-  "Endless Hunger",
   "Navori Flickerblade",
+  "Endless Hunger",
   "Ravenous Hydra"
  ]
 }

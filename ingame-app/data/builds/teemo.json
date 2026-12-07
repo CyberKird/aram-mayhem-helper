@@ -19,8 +19,8 @@
  "fourth": [
   "Statikk Shiv",
   "Rabadon's Deathcap",
-  "Lich Bane",
-  "Nashor's Tooth"
+  "Nashor's Tooth",
+  "Lich Bane"
  ],
  "fifth": [
   "Statikk Shiv",
@@ -32,7 +32,7 @@
   "Stormsurge",
   "Shadowflame",
   "Void Staff",
-  "Rabadon's Deathcap"
+  "Cryptbloom"
  ],
  "pool": [
   "Refillable Potion",
@@ -43,10 +43,11 @@
   "Liandry's Torment",
   "Statikk Shiv",
   "Rabadon's Deathcap",
-  "Lich Bane",
   "Nashor's Tooth",
+  "Lich Bane",
   "Shadowflame",
   "Stormsurge",
-  "Void Staff"
+  "Void Staff",
+  "Cryptbloom"
  ]
 }

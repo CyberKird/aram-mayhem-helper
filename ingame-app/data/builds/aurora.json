@@ -11,40 +11,39 @@
   "Guardian's Orb"
  ],
  "core": [
-  "Luden's Echo",
-  "Sorcerer's Shoes",
   "Shadowflame",
-  "Rabadon's Deathcap"
+  "Sorcerer's Shoes",
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "fourth": [
   "Void Staff",
-  "Stormsurge",
   "Zhonya's Hourglass"
  ],
  "fifth": [
   "Banshee's Veil",
-  "Stormsurge",
   "Void Staff",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Malignance"
  ],
  "sixth": [
   "Banshee's Veil",
   "Archangel's Staff",
   "Void Staff",
-  "Stormsurge"
+  "Cryptbloom"
  ],
  "pool": [
   "Amplifying Tome",
   "Guardian's Orb",
-  "Luden's Echo",
-  "Sorcerer's Shoes",
   "Shadowflame",
+  "Sorcerer's Shoes",
   "Rabadon's Deathcap",
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Zhonya's Hourglass",
   "Banshee's Veil",
   "Cryptbloom",
+  "Malignance",
   "Archangel's Staff"
  ]
 }

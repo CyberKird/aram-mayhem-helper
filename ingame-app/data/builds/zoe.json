@@ -19,12 +19,12 @@
  "fourth": [
   "Lich Bane",
   "Shadowflame",
-  "Void Staff",
-  "Horizon Focus"
+  "Horizon Focus",
+  "Void Staff"
  ],
  "fifth": [
-  "Shadowflame",
   "Lich Bane",
+  "Shadowflame",
   "Cryptbloom",
   "Banshee's Veil"
  ],
@@ -43,8 +43,8 @@
   "Stormsurge",
   "Lich Bane",
   "Shadowflame",
-  "Void Staff",
   "Horizon Focus",
+  "Void Staff",
   "Cryptbloom",
   "Banshee's Veil"
  ]

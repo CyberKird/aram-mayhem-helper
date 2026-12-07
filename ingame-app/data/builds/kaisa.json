@@ -7,20 +7,19 @@
   "Ghost"
  ],
  "starting": [
-  "Tear of the Goddess",
-  "Aether Wisp"
+  "Lost Chapter"
  ],
  "core": [
-  "Statikk Shiv",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
+  "Statikk Shiv",
   "Manamune"
  ],
  "fourth": [
   "Dusk and Dawn",
   "Rabadon's Deathcap",
   "Stormsurge",
-  "Horizon Focus"
+  "Shadowflame"
  ],
  "fifth": [
   "Stormsurge",
@@ -35,15 +34,15 @@
   "Dusk and Dawn"
  ],
  "pool": [
-  "Tear of the Goddess",
-  "Aether Wisp",
-  "Statikk Shiv",
+  "Lost Chapter",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
+  "Statikk Shiv",
   "Manamune",
   "Dusk and Dawn",
   "Rabadon's Deathcap",
   "Stormsurge",
+  "Shadowflame",
   "Horizon Focus",
   "Void Staff"
  ]

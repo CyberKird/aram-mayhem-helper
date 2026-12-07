@@ -7,20 +7,20 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
-  "Tiamat"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Stridebreaker",
-  "Mercury's Treads",
-  "Experimental Hexplate",
+  "Hubris",
+  "Berserker's Greaves",
+  "Profane Hydra",
   "Axiom Arc"
  ],
  "fourth": [
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Endless Hunger",
@@ -35,15 +35,15 @@
   "Voltaic Cyclosword"
  ],
  "pool": [
-  "Refillable Potion",
-  "Tiamat",
-  "Stridebreaker",
-  "Mercury's Treads",
-  "Experimental Hexplate",
+  "Long Sword",
+  "Guardian's Blade",
+  "Hubris",
+  "Berserker's Greaves",
+  "Profane Hydra",
   "Axiom Arc",
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Lord Dominik's Regards"
  ]
 }

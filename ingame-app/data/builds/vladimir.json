@@ -12,14 +12,14 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
+  "Ionian Boots of Lucidity",
   "Warmog's Armor",
   "Riftmaker"
  ],
  "fourth": [
   "Void Staff",
-  "Stormsurge",
   "Rabadon's Deathcap",
+  "Stormsurge",
   "Shadowflame"
  ],
  "fifth": [
@@ -30,22 +30,22 @@
  ],
  "sixth": [
   "Stormsurge",
-  "Spirit Visage",
   "Cosmic Drive",
+  "Spirit Visage",
   "Void Staff"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
+  "Ionian Boots of Lucidity",
   "Warmog's Armor",
   "Riftmaker",
   "Void Staff",
-  "Stormsurge",
   "Rabadon's Deathcap",
+  "Stormsurge",
   "Shadowflame",
-  "Spirit Visage",
-  "Cosmic Drive"
+  "Cosmic Drive",
+  "Spirit Visage"
  ]
 }

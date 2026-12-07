@@ -7,7 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "B. F. Sword"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Yun Tal Wildarrows",
@@ -22,8 +23,8 @@
   "Runaan's Hurricane"
  ],
  "fifth": [
-  "Navori Flickerblade",
   "Bloodthirster",
+  "Navori Flickerblade",
   "Kraken Slayer",
   "Runaan's Hurricane"
  ],
@@ -34,7 +35,8 @@
   "Blade of The Ruined King"
  ],
  "pool": [
-  "B. F. Sword",
+  "Long Sword",
+  "Guardian's Blade",
   "Yun Tal Wildarrows",
   "Berserker's Greaves",
   "Infinity Edge",

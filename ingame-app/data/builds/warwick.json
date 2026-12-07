@@ -20,19 +20,19 @@
   "Overlord's Bloodmail",
   "Unending Despair",
   "Endless Hunger",
-  "Death's Dance"
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
-  "Unending Despair",
-  "Death's Dance"
+  "Endless Hunger",
+  "Unending Despair"
  ],
  "sixth": [
   "Overlord's Bloodmail",
   "Endless Hunger",
-  "Jak'Sho, The Protean",
-  "Unending Despair"
+  "Unending Despair",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
@@ -44,7 +44,6 @@
   "Overlord's Bloodmail",
   "Unending Despair",
   "Endless Hunger",
-  "Death's Dance",
   "Jak'Sho, The Protean"
  ]
 }

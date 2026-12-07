@@ -6,10 +6,7 @@
   "Flash",
   "Mark"
  ],
- "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
- ],
+ "starting": [],
  "core": [
   "Heartsteel",
   "Mercury's Treads",
@@ -35,8 +32,6 @@
   "Sunfire Aegis"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
   "Warmog's Armor",

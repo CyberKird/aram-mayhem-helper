@@ -13,8 +13,8 @@
  "core": [
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Liandry's Torment",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Liandry's Torment"
  ],
  "fourth": [
   "Bloodletter's Curse",
@@ -30,8 +30,8 @@
  ],
  "sixth": [
   "Shadowflame",
-  "Void Staff",
   "Bloodletter's Curse",
+  "Void Staff",
   "Archangel's Staff"
  ],
  "pool": [
@@ -39,8 +39,8 @@
   "Fated Ashes",
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Liandry's Torment",
   "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Bloodletter's Curse",
   "Shadowflame",
   "Riftmaker",

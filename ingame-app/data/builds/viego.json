@@ -26,13 +26,13 @@
   "Endless Hunger",
   "Death's Dance",
   "Immortal Shieldbow",
-  "Blade of The Ruined King"
+  "Kraken Slayer"
  ],
  "sixth": [
   "Endless Hunger",
   "Death's Dance",
-  "Immortal Shieldbow",
-  "Bloodthirster"
+  "Bloodthirster",
+  "Immortal Shieldbow"
  ],
  "pool": [
   "Long Sword",
@@ -45,6 +45,7 @@
   "Death's Dance",
   "Immortal Shieldbow",
   "Blade of The Ruined King",
+  "Kraken Slayer",
   "Bloodthirster"
  ]
 }

@@ -20,13 +20,13 @@
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Stormsurge"
+  "Lich Bane"
  ],
  "fifth": [
   "Infinity Edge",
   "Void Staff",
-  "Stormsurge",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "sixth": [
   "Void Staff",
@@ -44,7 +44,7 @@
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Stormsurge",
-  "Lich Bane"
+  "Lich Bane",
+  "Stormsurge"
  ]
 }

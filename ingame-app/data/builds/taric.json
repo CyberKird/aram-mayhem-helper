@@ -12,39 +12,38 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Unending Despair",
-  "Winter's Approach"
+  "Warmog's Armor"
  ],
  "fourth": [
   "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Warmog's Armor",
+  "Winter's Approach",
   "Spirit Visage"
  ],
  "fifth": [
   "Jak'Sho, The Protean",
   "Frozen Heart",
-  "Spirit Visage",
-  "Warmog's Armor"
+  "Winter's Approach",
+  "Spirit Visage"
  ],
  "sixth": [
-  "Iceborn Gauntlet",
   "Jak'Sho, The Protean",
   "Spirit Visage",
+  "Winter's Approach",
   "Frozen Heart"
  ],
  "pool": [
   "Giant's Belt",
   "Tear of the Goddess",
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Unending Despair",
-  "Winter's Approach",
+  "Warmog's Armor",
   "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Warmog's Armor",
-  "Spirit Visage",
-  "Iceborn Gauntlet"
+  "Winter's Approach",
+  "Spirit Visage"
  ]
 }

@@ -7,46 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Heartsteel",
+  "Hubris",
   "Mercury's Treads",
-  "Thornmail",
-  "Kaenic Rookern"
+  "Axiom Arc",
+  "Endless Hunger"
  ],
  "fourth": [
-  "Endless Hunger",
   "Overlord's Bloodmail",
   "Warmog's Armor",
-  "Unending Despair"
- ],
- "fifth": [
-  "Endless Hunger",
-  "Overlord's Bloodmail",
-  "Lord Dominik's Regards",
+  "Unending Despair",
   "Voltaic Cyclosword"
  ],
- "sixth": [
-  "Endless Hunger",
-  "Voltaic Cyclosword",
+ "fifth": [
+  "Overlord's Bloodmail",
   "Lord Dominik's Regards",
+  "Voltaic Cyclosword",
   "Death's Dance"
  ],
+ "sixth": [
+  "Voltaic Cyclosword",
+  "Lord Dominik's Regards",
+  "Death's Dance",
+  "Overlord's Bloodmail"
+ ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
+  "Long Sword",
+  "Guardian's Blade",
+  "Hubris",
   "Mercury's Treads",
-  "Thornmail",
-  "Kaenic Rookern",
+  "Axiom Arc",
   "Endless Hunger",
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Unending Despair",
-  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
+  "Lord Dominik's Regards",
   "Death's Dance"
  ]
 }

@@ -17,16 +17,16 @@
   "Archangel's Staff"
  ],
  "fourth": [
-  "Rabadon's Deathcap",
   "Winter's Approach",
   "Manamune",
+  "Rabadon's Deathcap",
   "Shadowflame"
  ],
  "fifth": [
   "Winter's Approach",
   "Manamune",
   "Rabadon's Deathcap",
-  "Riftmaker"
+  "Shadowflame"
  ],
  "sixth": [
   "Winter's Approach",
@@ -41,11 +41,11 @@
   "Sorcerer's Shoes",
   "Malignance",
   "Archangel's Staff",
-  "Rabadon's Deathcap",
   "Winter's Approach",
   "Manamune",
+  "Rabadon's Deathcap",
   "Shadowflame",
-  "Riftmaker",
-  "Lich Bane"
+  "Lich Bane",
+  "Riftmaker"
  ]
 }

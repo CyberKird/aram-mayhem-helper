@@ -13,8 +13,8 @@
  "core": [
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Stormsurge",
@@ -31,16 +31,16 @@
  "sixth": [
   "Banshee's Veil",
   "Cryptbloom",
-  "Stormsurge",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Stormsurge"
  ],
  "pool": [
   "Amplifying Tome",
   "Guardian's Orb",
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Stormsurge",
   "Cryptbloom",
   "Void Staff",

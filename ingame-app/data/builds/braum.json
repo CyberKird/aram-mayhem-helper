@@ -23,16 +23,16 @@
   "Winter's Approach"
  ],
  "fifth": [
-  "Frozen Heart",
   "Jak'Sho, The Protean",
+  "Frozen Heart",
   "Hollow Radiance",
   "Winter's Approach"
  ],
  "sixth": [
   "Knight's Vow",
-  "Force of Nature",
+  "Overlord's Bloodmail",
   "Frozen Heart",
-  "Hollow Radiance"
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
@@ -47,6 +47,7 @@
   "Winter's Approach",
   "Hollow Radiance",
   "Knight's Vow",
+  "Overlord's Bloodmail",
   "Force of Nature"
  ]
 }
