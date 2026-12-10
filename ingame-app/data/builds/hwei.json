@@ -11,14 +11,14 @@
  ],
  "core": [
   "Blackfire Torch",
-  "Sorcerer's Shoes",
+  "Ionian Boots of Lucidity",
   "Rabadon's Deathcap",
   "Liandry's Torment"
  ],
  "fourth": [
   "Archangel's Staff",
-  "Shadowflame",
   "Cryptbloom",
+  "Shadowflame",
   "Void Staff"
  ],
  "fifth": [
@@ -29,19 +29,19 @@
  ],
  "sixth": [
   "Cryptbloom",
-  "Shadowflame",
   "Banshee's Veil",
+  "Shadowflame",
   "Archangel's Staff"
  ],
  "pool": [
   "Lost Chapter",
   "Blackfire Torch",
-  "Sorcerer's Shoes",
+  "Ionian Boots of Lucidity",
   "Rabadon's Deathcap",
   "Liandry's Torment",
   "Archangel's Staff",
-  "Shadowflame",
   "Cryptbloom",
+  "Shadowflame",
   "Void Staff",
   "Stormsurge",
   "Banshee's Veil"

@@ -7,43 +7,44 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
-  "Lost Chapter"
+  "Blasting Wand",
+  "Tear of the Goddess"
  ],
  "core": [
-  "Blackfire Torch",
+  "Rod of Ages",
   "Sorcerer's Shoes",
-  "Rylai's Crystal Scepter",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Archangel's Staff"
  ],
  "fourth": [
   "Rabadon's Deathcap",
   "Bloodletter's Curse",
-  "Archangel's Staff",
-  "Riftmaker"
+  "Blackfire Torch",
+  "Shadowflame"
  ],
  "fifth": [
   "Rabadon's Deathcap",
-  "Archangel's Staff",
+  "Blackfire Torch",
   "Riftmaker",
   "Bloodletter's Curse"
  ],
  "sixth": [
   "Riftmaker",
-  "Archangel's Staff",
+  "Shadowflame",
   "Bloodletter's Curse",
   "Rabadon's Deathcap"
  ],
  "pool": [
-  "Refillable Potion",
-  "Lost Chapter",
-  "Blackfire Torch",
+  "Blasting Wand",
+  "Tear of the Goddess",
+  "Rod of Ages",
   "Sorcerer's Shoes",
-  "Rylai's Crystal Scepter",
   "Liandry's Torment",
+  "Archangel's Staff",
   "Rabadon's Deathcap",
   "Bloodletter's Curse",
-  "Archangel's Staff",
+  "Blackfire Torch",
+  "Shadowflame",
   "Riftmaker"
  ]
 }

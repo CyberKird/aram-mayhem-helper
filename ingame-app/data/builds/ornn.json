@@ -6,12 +6,15 @@
   "Flash",
   "Mark"
  ],
- "starting": [],
+ "starting": [
+  "Giant's Belt",
+  "Ruby Crystal"
+ ],
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Hollow Radiance",
@@ -23,7 +26,7 @@
   "Overlord's Bloodmail",
   "Hollow Radiance",
   "Spirit Visage",
-  "Sunfire Aegis"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -32,10 +35,12 @@
   "Sunfire Aegis"
  ],
  "pool": [
+  "Giant's Belt",
+  "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
   "Unending Despair",
+  "Warmog's Armor",
   "Hollow Radiance",
   "Spirit Visage",
   "Jak'Sho, The Protean",

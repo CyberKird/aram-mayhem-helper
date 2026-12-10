@@ -7,7 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "B. F. Sword"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Yun Tal Wildarrows",
@@ -29,12 +30,13 @@
  ],
  "sixth": [
   "Hexoptics C44",
-  "Bloodthirster",
   "Terminus",
+  "Bloodthirster",
   "Lord Dominik's Regards"
  ],
  "pool": [
-  "B. F. Sword",
+  "Long Sword",
+  "Guardian's Blade",
   "Yun Tal Wildarrows",
   "Berserker's Greaves",
   "Runaan's Hurricane",

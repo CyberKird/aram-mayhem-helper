@@ -8,13 +8,13 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Serrated Dirk"
  ],
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Axiom Arc",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Axiom Arc"
  ],
  "fourth": [
   "Overlord's Bloodmail",
@@ -29,18 +29,18 @@
   "Death's Dance"
  ],
  "sixth": [
-  "Voltaic Cyclosword",
   "Lord Dominik's Regards",
+  "Voltaic Cyclosword",
   "Death's Dance",
   "Overlord's Bloodmail"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Serrated Dirk",
   "Hubris",
   "Mercury's Treads",
-  "Axiom Arc",
   "Endless Hunger",
+  "Axiom Arc",
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Unending Despair",

@@ -18,15 +18,15 @@
  ],
  "fourth": [
   "Spirit Visage",
-  "Winter's Approach",
   "Jak'Sho, The Protean",
+  "Winter's Approach",
   "Hollow Radiance"
  ],
  "fifth": [
   "Overlord's Bloodmail",
   "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Hollow Radiance"
+  "Frozen Heart"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -42,10 +42,11 @@
   "Unending Despair",
   "Warmog's Armor",
   "Spirit Visage",
-  "Winter's Approach",
   "Jak'Sho, The Protean",
+  "Winter's Approach",
   "Hollow Radiance",
   "Overlord's Bloodmail",
+  "Frozen Heart",
   "Force of Nature"
  ]
 }

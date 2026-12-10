@@ -8,46 +8,44 @@
  ],
  "starting": [
   "Giant's Belt",
-  "Ruby Crystal",
-  "Health Potion",
-  "Health Potion"
+  "Ruby Crystal"
  ],
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Titanic Hydra",
+  "Warmog's Armor",
   "Overlord's Bloodmail"
  ],
  "fourth": [
-  "Warmog's Armor",
   "Sterak's Gage",
   "Black Cleaver",
-  "Spirit Visage"
- ],
- "fifth": [
-  "Warmog's Armor",
-  "Sterak's Gage",
-  "Spirit Visage",
+  "Titanic Hydra",
   "Unending Despair"
  ],
- "sixth": [
-  "Warmog's Armor",
+ "fifth": [
   "Sterak's Gage",
   "Spirit Visage",
+  "Unending Despair",
+  "Black Cleaver"
+ ],
+ "sixth": [
+  "Sterak's Gage",
+  "Spirit Visage",
+  "Endless Hunger",
   "Unending Despair"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
-  "Health Potion",
   "Heartsteel",
   "Mercury's Treads",
-  "Titanic Hydra",
-  "Overlord's Bloodmail",
   "Warmog's Armor",
+  "Overlord's Bloodmail",
   "Sterak's Gage",
   "Black Cleaver",
+  "Titanic Hydra",
+  "Unending Despair",
   "Spirit Visage",
-  "Unending Despair"
+  "Endless Hunger"
  ]
 }

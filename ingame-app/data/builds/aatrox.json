@@ -19,8 +19,8 @@
  "fourth": [
   "Overlord's Bloodmail",
   "Lord Dominik's Regards",
-  "Death's Dance",
-  "Spear of Shojin"
+  "Spear of Shojin",
+  "Death's Dance"
  ],
  "fifth": [
   "Overlord's Bloodmail",
@@ -29,10 +29,10 @@
   "Maw of Malmortius"
  ],
  "sixth": [
-  "Overlord's Bloodmail",
   "Serylda's Grudge",
+  "Overlord's Bloodmail",
   "Death's Dance",
-  "Maw of Malmortius"
+  "Lord Dominik's Regards"
  ],
  "pool": [
   "Long Sword",
@@ -43,8 +43,8 @@
   "Voltaic Cyclosword",
   "Overlord's Bloodmail",
   "Lord Dominik's Regards",
-  "Death's Dance",
   "Spear of Shojin",
+  "Death's Dance",
   "Serylda's Grudge",
   "Maw of Malmortius"
  ]

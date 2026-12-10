@@ -13,14 +13,14 @@
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Endless Hunger"
  ],
  "fourth": [
   "Death's Dance",
   "Manamune",
   "Profane Hydra",
-  "Voltaic Cyclosword"
+  "Serylda's Grudge"
  ],
  "fifth": [
   "Death's Dance",
@@ -39,12 +39,11 @@
   "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
   "Lord Dominik's Regards",
+  "Endless Hunger",
   "Death's Dance",
   "Manamune",
   "Profane Hydra",
-  "Voltaic Cyclosword",
   "Serylda's Grudge",
   "Axiom Arc",
   "Maw of Malmortius"

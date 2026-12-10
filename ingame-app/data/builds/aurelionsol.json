@@ -18,9 +18,9 @@
  ],
  "fourth": [
   "Bloodletter's Curse",
-  "Rabadon's Deathcap",
   "Warmog's Armor",
-  "Archangel's Staff"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fifth": [
   "Warmog's Armor",
@@ -42,10 +42,9 @@
   "Blackfire Torch",
   "Liandry's Torment",
   "Bloodletter's Curse",
-  "Rabadon's Deathcap",
   "Warmog's Armor",
-  "Archangel's Staff",
-  "Riftmaker",
-  "Shadowflame"
+  "Rabadon's Deathcap",
+  "Shadowflame",
+  "Riftmaker"
  ]
 }

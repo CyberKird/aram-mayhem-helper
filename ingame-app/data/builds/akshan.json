@@ -13,36 +13,36 @@
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Infinity Edge",
-  "Lord Dominik's Regards"
+  "Axiom Arc",
+  "Infinity Edge"
  ],
  "fourth": [
-  "Axiom Arc",
   "Bloodthirster",
+  "Lord Dominik's Regards",
   "Yun Tal Wildarrows",
   "Kraken Slayer"
  ],
  "fifth": [
-  "Axiom Arc",
   "Endless Hunger",
   "Bloodthirster",
+  "Lord Dominik's Regards",
   "Yun Tal Wildarrows"
  ],
  "sixth": [
-  "Axiom Arc",
   "Endless Hunger",
   "Edge of Night",
-  "Bloodthirster"
+  "Bloodthirster",
+  "Lord Dominik's Regards"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "The Collector",
   "Berserker's Greaves",
-  "Infinity Edge",
-  "Lord Dominik's Regards",
   "Axiom Arc",
+  "Infinity Edge",
   "Bloodthirster",
+  "Lord Dominik's Regards",
   "Yun Tal Wildarrows",
   "Kraken Slayer",
   "Endless Hunger",

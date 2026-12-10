@@ -20,13 +20,13 @@
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Navori Flickerblade"
+  "Shadowflame"
  ],
  "fifth": [
   "Nashor's Tooth",
   "Rabadon's Deathcap",
   "Hextech Gunblade",
-  "Shadowflame"
+  "Spirit Visage"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -44,9 +44,8 @@
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Navori Flickerblade",
   "Shadowflame",
-  "Overlord's Bloodmail",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Overlord's Bloodmail"
  ]
 }

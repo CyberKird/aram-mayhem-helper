@@ -32,7 +32,7 @@
   "Stormsurge",
   "Shadowflame",
   "Void Staff",
-  "Cryptbloom"
+  "Rabadon's Deathcap"
  ],
  "pool": [
   "Refillable Potion",
@@ -47,7 +47,6 @@
   "Lich Bane",
   "Shadowflame",
   "Stormsurge",
-  "Void Staff",
-  "Cryptbloom"
+  "Void Staff"
  ]
 }

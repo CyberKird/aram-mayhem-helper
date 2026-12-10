@@ -20,12 +20,12 @@
   "Archangel's Staff",
   "Stormsurge",
   "Malignance",
-  "Horizon Focus"
+  "Void Staff"
  ],
  "fifth": [
   "Stormsurge",
-  "Horizon Focus",
   "Archangel's Staff",
+  "Horizon Focus",
   "Cryptbloom"
  ],
  "sixth": [
@@ -44,6 +44,7 @@
   "Archangel's Staff",
   "Stormsurge",
   "Malignance",
+  "Void Staff",
   "Horizon Focus",
   "Cryptbloom",
   "Banshee's Veil"

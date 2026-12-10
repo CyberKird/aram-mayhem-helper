@@ -24,14 +24,14 @@
  ],
  "fifth": [
   "Axiom Arc",
-  "Serylda's Grudge",
   "Death's Dance",
-  "Voltaic Cyclosword"
+  "Serylda's Grudge",
+  "Infinity Edge"
  ],
  "sixth": [
   "Death's Dance",
-  "Serylda's Grudge",
   "Axiom Arc",
+  "Serylda's Grudge",
   "Maw of Malmortius"
  ],
  "pool": [
@@ -45,7 +45,6 @@
   "Axiom Arc",
   "Death's Dance",
   "Infinity Edge",
-  "Voltaic Cyclosword",
   "Maw of Malmortius"
  ]
 }
