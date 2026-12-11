@@ -7,44 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Boots",
-  "Hextech Alternator"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
   "Shadowflame",
   "Sorcerer's Shoes",
-  "Stormsurge",
-  "Lich Bane"
+  "Lich Bane",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Rabadon's Deathcap",
   "Void Staff",
+  "Stormsurge",
   "Zhonya's Hourglass",
   "Liandry's Torment"
  ],
  "fifth": [
-  "Rabadon's Deathcap",
+  "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Zhonya's Hourglass"
  ],
  "sixth": [
-  "Void Staff",
   "Zhonya's Hourglass",
-  "Archangel's Staff",
-  "Rabadon's Deathcap"
+  "Void Staff",
+  "Banshee's Veil",
+  "Archangel's Staff"
  ],
  "pool": [
-  "Boots",
-  "Hextech Alternator",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Shadowflame",
   "Sorcerer's Shoes",
-  "Stormsurge",
   "Lich Bane",
   "Rabadon's Deathcap",
   "Void Staff",
+  "Stormsurge",
   "Zhonya's Hourglass",
   "Liandry's Torment",
+  "Banshee's Veil",
   "Archangel's Staff"
  ]
 }

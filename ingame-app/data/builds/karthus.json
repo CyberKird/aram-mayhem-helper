@@ -17,10 +17,10 @@
   "Shadowflame"
  ],
  "fourth": [
-  "Stormsurge",
   "Rabadon's Deathcap",
-  "Malignance",
-  "Void Staff"
+  "Stormsurge",
+  "Void Staff",
+  "Malignance"
  ],
  "fifth": [
   "Stormsurge",
@@ -30,9 +30,9 @@
  ],
  "sixth": [
   "Stormsurge",
+  "Void Staff",
   "Malignance",
-  "Luden's Echo",
-  "Void Staff"
+  "Horizon Focus"
  ],
  "pool": [
   "Amplifying Tome",
@@ -41,10 +41,10 @@
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Shadowflame",
-  "Stormsurge",
   "Rabadon's Deathcap",
-  "Malignance",
+  "Stormsurge",
   "Void Staff",
-  "Luden's Echo"
+  "Malignance",
+  "Horizon Focus"
  ]
 }

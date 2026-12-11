@@ -8,44 +8,45 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Axiom Arc",
-  "Infinity Edge"
+  "Statikk Shiv",
+  "Blade of The Ruined King"
  ],
  "fourth": [
-  "Bloodthirster",
+  "Axiom Arc",
   "Lord Dominik's Regards",
-  "Yun Tal Wildarrows",
-  "Kraken Slayer"
+  "Infinity Edge",
+  "Bloodthirster"
  ],
  "fifth": [
   "Endless Hunger",
-  "Bloodthirster",
+  "Axiom Arc",
   "Lord Dominik's Regards",
-  "Yun Tal Wildarrows"
+  "Bloodthirster"
  ],
  "sixth": [
-  "Endless Hunger",
   "Edge of Night",
-  "Bloodthirster",
-  "Lord Dominik's Regards"
+  "Endless Hunger",
+  "Axiom Arc",
+  "Fiendhunter Bolts"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Pickaxe",
   "The Collector",
   "Berserker's Greaves",
+  "Statikk Shiv",
+  "Blade of The Ruined King",
   "Axiom Arc",
+  "Lord Dominik's Regards",
   "Infinity Edge",
   "Bloodthirster",
-  "Lord Dominik's Regards",
-  "Yun Tal Wildarrows",
-  "Kraken Slayer",
   "Endless Hunger",
-  "Edge of Night"
+  "Edge of Night",
+  "Fiendhunter Bolts"
  ]
 }

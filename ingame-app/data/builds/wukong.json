@@ -12,41 +12,41 @@
  ],
  "core": [
   "Hubris",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
   "Lord Dominik's Regards",
+  "Warmog's Armor",
   "Overlord's Bloodmail",
-  "Trinity Force",
-  "Warmog's Armor"
+  "Trinity Force"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Overlord's Bloodmail",
-  "Infinity Edge",
-  "Trinity Force"
+  "Trinity Force",
+  "Black Cleaver"
  ],
  "sixth": [
   "Lord Dominik's Regards",
-  "Overlord's Bloodmail",
   "Sterak's Gage",
-  "Maw of Malmortius"
+  "Infinity Edge",
+  "Overlord's Bloodmail"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger",
   "Lord Dominik's Regards",
+  "Warmog's Armor",
   "Overlord's Bloodmail",
   "Trinity Force",
-  "Warmog's Armor",
-  "Infinity Edge",
+  "Black Cleaver",
   "Sterak's Gage",
-  "Maw of Malmortius"
+  "Infinity Edge"
  ]
 }

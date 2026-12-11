@@ -7,42 +7,42 @@
   "Mark"
  ],
  "starting": [
-  "Haunting Guise"
+  "Needlessly Large Rod"
  ],
  "core": [
-  "Liandry's Torment",
+  "Shadowflame",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Liandry's Torment",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Stormsurge",
   "Void Staff",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Stormsurge",
-  "Lord Dominik's Regards",
+  "Infinity Edge",
   "Void Staff",
-  "Infinity Edge"
+  "Lord Dominik's Regards"
  ],
  "sixth": [
   "Void Staff",
-  "Stormsurge",
   "Dusk and Dawn",
-  "Blackfire Torch"
+  "Blackfire Torch",
+  "Stormsurge"
  ],
  "pool": [
-  "Haunting Guise",
-  "Liandry's Torment",
-  "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Needlessly Large Rod",
   "Shadowflame",
+  "Sorcerer's Shoes",
+  "Liandry's Torment",
+  "Rabadon's Deathcap",
   "Stormsurge",
   "Void Staff",
-  "Lord Dominik's Regards",
   "Infinity Edge",
+  "Lord Dominik's Regards",
   "Dusk and Dawn",
   "Blackfire Torch"
  ]

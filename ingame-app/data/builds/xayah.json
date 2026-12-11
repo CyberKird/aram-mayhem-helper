@@ -7,8 +7,7 @@
   "Ghost"
  ],
  "starting": [
-  "Long Sword",
-  "Guardian's Blade"
+  "B. F. Sword"
  ],
  "core": [
   "Yun Tal Wildarrows",
@@ -20,23 +19,22 @@
   "Navori Flickerblade",
   "Bloodthirster",
   "The Collector",
-  "Runaan's Hurricane"
+  "Blade of The Ruined King"
  ],
  "fifth": [
   "Bloodthirster",
   "Navori Flickerblade",
-  "Kraken Slayer",
-  "Blade of The Ruined King"
+  "Blade of The Ruined King",
+  "Kraken Slayer"
  ],
  "sixth": [
   "Bloodthirster",
-  "Mercurial Scimitar",
   "Phantom Dancer",
-  "Blade of The Ruined King"
+  "Blade of The Ruined King",
+  "Kraken Slayer"
  ],
  "pool": [
-  "Long Sword",
-  "Guardian's Blade",
+  "B. F. Sword",
   "Yun Tal Wildarrows",
   "Berserker's Greaves",
   "Infinity Edge",
@@ -44,10 +42,8 @@
   "Navori Flickerblade",
   "Bloodthirster",
   "The Collector",
-  "Runaan's Hurricane",
-  "Kraken Slayer",
   "Blade of The Ruined King",
-  "Mercurial Scimitar",
+  "Kraken Slayer",
   "Phantom Dancer"
  ]
 }

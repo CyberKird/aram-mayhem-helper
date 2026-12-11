@@ -7,7 +7,6 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -30,12 +29,11 @@
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Unending Despair",
   "Randuin's Omen",
-  "Warmog's Armor"
+  "Unending Despair",
+  "Banshee's Veil"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
@@ -44,6 +42,7 @@
   "Randuin's Omen",
   "Jak'Sho, The Protean",
   "Unending Despair",
-  "Warmog's Armor"
+  "Warmog's Armor",
+  "Banshee's Veil"
  ]
 }

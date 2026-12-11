@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Jak'Sho, The Protean",
-  "Frozen Heart",
+  "Winter's Approach",
   "Randuin's Omen",
-  "Winter's Approach"
+  "Frozen Heart"
  ],
  "fifth": [
-  "Jak'Sho, The Protean",
   "Frozen Heart",
-  "Hollow Radiance",
-  "Winter's Approach"
+  "Spirit Visage",
+  "Jak'Sho, The Protean",
+  "Hollow Radiance"
  ],
  "sixth": [
   "Knight's Vow",
-  "Frozen Heart",
   "Force of Nature",
-  "Overlord's Bloodmail"
+  "Frozen Heart",
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
@@ -42,12 +42,12 @@
   "Unending Despair",
   "Warmog's Armor",
   "Jak'Sho, The Protean",
-  "Frozen Heart",
-  "Randuin's Omen",
   "Winter's Approach",
+  "Randuin's Omen",
+  "Frozen Heart",
+  "Spirit Visage",
   "Hollow Radiance",
   "Knight's Vow",
-  "Force of Nature",
-  "Overlord's Bloodmail"
+  "Force of Nature"
  ]
 }

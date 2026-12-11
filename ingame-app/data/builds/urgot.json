@@ -13,24 +13,24 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
+  "Titanic Hydra",
   "Overlord's Bloodmail"
  ],
  "fourth": [
-  "Sterak's Gage",
-  "Black Cleaver",
-  "Titanic Hydra",
-  "Unending Despair"
- ],
- "fifth": [
+  "Warmog's Armor",
   "Sterak's Gage",
   "Spirit Visage",
-  "Unending Despair",
   "Black Cleaver"
  ],
+ "fifth": [
+  "Warmog's Armor",
+  "Unending Despair",
+  "Black Cleaver",
+  "Death's Dance"
+ ],
  "sixth": [
+  "Warmog's Armor",
   "Sterak's Gage",
-  "Spirit Visage",
   "Endless Hunger",
   "Unending Despair"
  ],
@@ -39,13 +39,14 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Overlord's Bloodmail",
-  "Sterak's Gage",
-  "Black Cleaver",
   "Titanic Hydra",
-  "Unending Despair",
+  "Overlord's Bloodmail",
+  "Warmog's Armor",
+  "Sterak's Gage",
   "Spirit Visage",
+  "Black Cleaver",
+  "Unending Despair",
+  "Death's Dance",
   "Endless Hunger"
  ]
 }

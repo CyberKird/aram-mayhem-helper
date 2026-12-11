@@ -11,40 +11,41 @@
   "Guardian's Blade"
  ],
  "core": [
-  "The Collector",
+  "Hubris",
   "Mercury's Treads",
-  "Death's Dance",
-  "Endless Hunger"
+  "The Collector",
+  "Death's Dance"
  ],
  "fourth": [
+  "Endless Hunger",
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Spirit Visage",
   "Mortal Reminder"
  ],
  "fifth": [
   "Lord Dominik's Regards",
+  "Endless Hunger",
   "Infinity Edge",
-  "Spirit Visage",
-  "Mortal Reminder"
+  "Spirit Visage"
  ],
  "sixth": [
+  "Endless Hunger",
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Spirit Visage",
-  "Ravenous Hydra"
+  "Sterak's Gage"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
-  "The Collector",
+  "Hubris",
   "Mercury's Treads",
+  "The Collector",
   "Death's Dance",
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Spirit Visage",
   "Mortal Reminder",
-  "Ravenous Hydra"
+  "Spirit Visage",
+  "Sterak's Gage"
  ]
 }

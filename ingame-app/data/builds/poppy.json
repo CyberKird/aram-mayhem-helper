@@ -20,19 +20,19 @@
   "Warmog's Armor",
   "Randuin's Omen",
   "Overlord's Bloodmail",
-  "Hollow Radiance"
+  "Thornmail"
  ],
  "fifth": [
   "Frozen Heart",
+  "Spirit Visage",
   "Warmog's Armor",
-  "Overlord's Bloodmail",
   "Randuin's Omen"
  ],
  "sixth": [
   "Sunfire Aegis",
   "Frozen Heart",
-  "Overlord's Bloodmail",
-  "Warmog's Armor"
+  "Warmog's Armor",
+  "Overlord's Bloodmail"
  ],
  "pool": [
   "Giant's Belt",
@@ -44,8 +44,9 @@
   "Warmog's Armor",
   "Randuin's Omen",
   "Overlord's Bloodmail",
-  "Hollow Radiance",
+  "Thornmail",
   "Frozen Heart",
+  "Spirit Visage",
   "Sunfire Aegis"
  ]
 }

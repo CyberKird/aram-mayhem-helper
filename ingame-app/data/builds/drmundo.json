@@ -13,39 +13,38 @@
  "core": [
   "Heartsteel",
   "Boots of Swiftness",
-  "Spirit Visage",
-  "Warmog's Armor"
+  "Warmog's Armor",
+  "Spirit Visage"
  ],
  "fourth": [
-  "Unending Despair",
   "Overlord's Bloodmail",
-  "Jak'Sho, The Protean",
-  "Kaenic Rookern"
+  "Unending Despair",
+  "Kaenic Rookern",
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
   "Unending Despair",
+  "Titanic Hydra",
   "Overlord's Bloodmail",
-  "Hollow Radiance",
-  "Titanic Hydra"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Endless Hunger",
-  "Hollow Radiance",
-  "Unending Despair",
-  "Titanic Hydra"
+  "Titanic Hydra",
+  "Overlord's Bloodmail",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Boots of Swiftness",
-  "Spirit Visage",
   "Warmog's Armor",
-  "Unending Despair",
+  "Spirit Visage",
   "Overlord's Bloodmail",
-  "Jak'Sho, The Protean",
+  "Unending Despair",
   "Kaenic Rookern",
-  "Hollow Radiance",
+  "Jak'Sho, The Protean",
   "Titanic Hydra",
   "Endless Hunger"
  ]

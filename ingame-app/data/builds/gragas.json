@@ -19,20 +19,20 @@
  "fourth": [
   "Lich Bane",
   "Warmog's Armor",
-  "Stormsurge",
-  "Unending Despair"
+  "Void Staff",
+  "Stormsurge"
  ],
  "fifth": [
   "Lich Bane",
   "Stormsurge",
-  "Void Staff",
-  "Malignance"
+  "Malignance",
+  "Void Staff"
  ],
  "sixth": [
-  "Lich Bane",
+  "Stormsurge",
   "Void Staff",
-  "Malignance",
-  "Riftmaker"
+  "Lich Bane",
+  "Malignance"
  ],
  "pool": [
   "Refillable Potion",
@@ -43,10 +43,8 @@
   "Shadowflame",
   "Lich Bane",
   "Warmog's Armor",
-  "Stormsurge",
-  "Unending Despair",
   "Void Staff",
-  "Malignance",
-  "Riftmaker"
+  "Stormsurge",
+  "Malignance"
  ]
 }

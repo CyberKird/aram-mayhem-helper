@@ -17,22 +17,22 @@
   "Warmog's Armor"
  ],
  "fourth": [
-  "Riftmaker",
   "Hollow Radiance",
   "Winter's Approach",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
+  "Winter's Approach",
   "Riftmaker",
   "Hollow Radiance",
-  "Winter's Approach",
-  "Jak'Sho, The Protean"
+  "Spirit Visage"
  ],
  "sixth": [
   "Riftmaker",
-  "Force of Nature",
   "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
@@ -41,11 +41,11 @@
   "Mercury's Treads",
   "Unending Despair",
   "Warmog's Armor",
-  "Riftmaker",
   "Hollow Radiance",
   "Winter's Approach",
   "Spirit Visage",
   "Jak'Sho, The Protean",
+  "Riftmaker",
   "Force of Nature"
  ]
 }

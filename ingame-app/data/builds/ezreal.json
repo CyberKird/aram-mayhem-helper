@@ -7,8 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "Tear of the Goddess",
-  "Guardian's Blade"
+  "Sheen",
+  "Tear of the Goddess"
  ],
  "core": [
   "Trinity Force",
@@ -29,14 +29,14 @@
   "Lord Dominik's Regards"
  ],
  "sixth": [
-  "Archangel's Staff",
-  "Axiom Arc",
   "Stormsurge",
-  "Horizon Focus"
+  "Void Staff",
+  "Archangel's Staff",
+  "Serylda's Grudge"
  ],
  "pool": [
+  "Sheen",
   "Tear of the Goddess",
-  "Guardian's Blade",
   "Trinity Force",
   "Ionian Boots of Lucidity",
   "Manamune",
@@ -45,8 +45,7 @@
   "Archangel's Staff",
   "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Axiom Arc",
   "Stormsurge",
-  "Horizon Focus"
+  "Void Staff"
  ]
 }

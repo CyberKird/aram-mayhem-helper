@@ -8,42 +8,42 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Pickaxe"
  ],
  "core": [
-  "Hubris",
-  "Ionian Boots of Lucidity",
-  "Profane Hydra",
-  "Axiom Arc"
+  "The Collector",
+  "Mercury's Treads",
+  "Axiom Arc",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Endless Hunger",
   "Death's Dance",
   "Voltaic Cyclosword",
-  "Lord Dominik's Regards"
+  "Infinity Edge"
  ],
  "fifth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
-  "Death's Dance"
+  "Death's Dance",
+  "Infinity Edge"
  ],
  "sixth": [
   "Death's Dance",
   "Endless Hunger",
-  "Lord Dominik's Regards",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
-  "Hubris",
-  "Ionian Boots of Lucidity",
-  "Profane Hydra",
+  "Pickaxe",
+  "The Collector",
+  "Mercury's Treads",
   "Axiom Arc",
+  "Lord Dominik's Regards",
   "Endless Hunger",
   "Death's Dance",
   "Voltaic Cyclosword",
-  "Lord Dominik's Regards"
+  "Infinity Edge"
  ]
 }

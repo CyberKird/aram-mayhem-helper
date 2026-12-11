@@ -17,21 +17,21 @@
  ],
  "fourth": [
   "Stormsurge",
-  "Archangel's Staff",
   "Lich Bane",
+  "Archangel's Staff",
   "Void Staff"
  ],
  "fifth": [
-  "Stormsurge",
   "Lich Bane",
-  "Archangel's Staff",
+  "Stormsurge",
+  "Void Staff",
   "Cryptbloom"
  ],
  "sixth": [
   "Lich Bane",
   "Banshee's Veil",
-  "Stormsurge",
-  "Cryptbloom"
+  "Void Staff",
+  "Stormsurge"
  ],
  "pool": [
   "Lost Chapter",
@@ -40,8 +40,8 @@
   "Rabadon's Deathcap",
   "Shadowflame",
   "Stormsurge",
-  "Archangel's Staff",
   "Lich Bane",
+  "Archangel's Staff",
   "Void Staff",
   "Cryptbloom",
   "Banshee's Veil"

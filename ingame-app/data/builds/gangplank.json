@@ -8,13 +8,13 @@
  ],
  "starting": [
   "Long Sword",
-  "Sheen"
+  "Guardian's Blade"
  ],
  "core": [
   "Essence Reaver",
   "Ionian Boots of Lucidity",
-  "Infinity Edge",
-  "The Collector"
+  "The Collector",
+  "Infinity Edge"
  ],
  "fourth": [
   "Lord Dominik's Regards",
@@ -25,29 +25,28 @@
  "fifth": [
   "Endless Hunger",
   "Hubris",
-  "Death's Dance",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Death's Dance"
  ],
  "sixth": [
-  "Voltaic Cyclosword",
   "Death's Dance",
   "Endless Hunger",
-  "Hubris"
+  "Hubris",
+  "Lord Dominik's Regards"
  ],
  "pool": [
   "Long Sword",
-  "Sheen",
+  "Guardian's Blade",
   "Essence Reaver",
   "Ionian Boots of Lucidity",
-  "Infinity Edge",
   "The Collector",
+  "Infinity Edge",
   "Lord Dominik's Regards",
   "Axiom Arc",
   "Mortal Reminder",
   "Malignance",
   "Endless Hunger",
   "Hubris",
-  "Death's Dance",
-  "Voltaic Cyclosword"
+  "Death's Dance"
  ]
 }

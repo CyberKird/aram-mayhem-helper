@@ -7,8 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Orb"
+  "Boots",
+  "Hextech Alternator"
  ],
  "core": [
   "Shadowflame",
@@ -19,8 +19,8 @@
  "fourth": [
   "Lich Bane",
   "Void Staff",
-  "Hextech Gunblade",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Riftmaker"
  ],
  "fifth": [
   "Lich Bane",
@@ -30,21 +30,21 @@
  ],
  "sixth": [
   "Lich Bane",
-  "Banshee's Veil",
   "Void Staff",
-  "Hextech Gunblade"
+  "Hextech Gunblade",
+  "Zhonya's Hourglass"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Guardian's Orb",
+  "Boots",
+  "Hextech Alternator",
   "Shadowflame",
   "Sorcerer's Shoes",
   "Stormsurge",
   "Rabadon's Deathcap",
   "Lich Bane",
   "Void Staff",
-  "Hextech Gunblade",
   "Zhonya's Hourglass",
-  "Banshee's Veil"
+  "Riftmaker",
+  "Hextech Gunblade"
  ]
 }

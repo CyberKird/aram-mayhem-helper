@@ -13,41 +13,43 @@
  ],
  "core": [
   "Statikk Shiv",
-  "Boots of Swiftness",
+  "Berserker's Greaves",
   "Blade of The Ruined King",
-  "Runaan's Hurricane"
+  "Lord Dominik's Regards"
  ],
  "fourth": [
-  "Hexoptics C44",
-  "Manamune",
-  "Kraken Slayer",
-  "Infinity Edge"
+  "Dawncore",
+  "Moonstone Renewer",
+  "Whispering Circlet",
+  "Runaan's Hurricane"
  ],
  "fifth": [
+  "Ardent Censer",
   "Dawncore",
   "Hexoptics C44",
-  "Bloodthirster",
   "Manamune"
  ],
  "sixth": [
+  "Bloodthirster",
   "Hexoptics C44",
   "Manamune",
-  "Bloodthirster",
-  "Lord Dominik's Regards"
+  "Rapid Firecannon"
  ],
  "pool": [
   "Pickaxe",
   "Dagger",
   "Statikk Shiv",
-  "Boots of Swiftness",
+  "Berserker's Greaves",
   "Blade of The Ruined King",
+  "Lord Dominik's Regards",
+  "Dawncore",
+  "Moonstone Renewer",
+  "Whispering Circlet",
   "Runaan's Hurricane",
+  "Ardent Censer",
   "Hexoptics C44",
   "Manamune",
-  "Kraken Slayer",
-  "Infinity Edge",
-  "Dawncore",
   "Bloodthirster",
-  "Lord Dominik's Regards"
+  "Rapid Firecannon"
  ]
 }

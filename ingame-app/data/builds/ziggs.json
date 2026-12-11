@@ -16,10 +16,10 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Stormsurge",
-  "Horizon Focus",
   "Shadowflame",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Horizon Focus",
+  "Stormsurge"
  ],
  "fifth": [
   "Stormsurge",
@@ -28,9 +28,9 @@
   "Archangel's Staff"
  ],
  "sixth": [
-  "Stormsurge",
   "Horizon Focus",
   "Cryptbloom",
+  "Stormsurge",
   "Shadowflame"
  ],
  "pool": [
@@ -39,10 +39,10 @@
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Rabadon's Deathcap",
-  "Stormsurge",
-  "Horizon Focus",
   "Shadowflame",
   "Archangel's Staff",
+  "Horizon Focus",
+  "Stormsurge",
   "Cryptbloom"
  ]
 }

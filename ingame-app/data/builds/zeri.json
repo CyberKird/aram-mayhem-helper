@@ -7,8 +7,7 @@
   "Ghost"
  ],
  "starting": [
-  "Long Sword",
-  "Guardian's Blade"
+  "B. F. Sword"
  ],
  "core": [
   "Yun Tal Wildarrows",
@@ -20,23 +19,22 @@
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
   "Mortal Reminder",
-  "Bloodthirster"
+  "Statikk Shiv"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Fiendhunter Bolts",
-  "Statikk Shiv"
+  "Mortal Reminder"
  ],
  "sixth": [
-  "Mercurial Scimitar",
   "Bloodthirster",
   "Lord Dominik's Regards",
-  "Fiendhunter Bolts"
+  "Fiendhunter Bolts",
+  "Mercurial Scimitar"
  ],
  "pool": [
-  "Long Sword",
-  "Guardian's Blade",
+  "B. F. Sword",
   "Yun Tal Wildarrows",
   "Berserker's Greaves",
   "Runaan's Hurricane",
@@ -44,8 +42,8 @@
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
   "Mortal Reminder",
-  "Bloodthirster",
   "Statikk Shiv",
+  "Bloodthirster",
   "Mercurial Scimitar"
  ]
 }

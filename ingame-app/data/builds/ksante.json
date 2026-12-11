@@ -12,39 +12,40 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
-  "Jak'Sho, The Protean"
+  "Warmog's Armor"
  ],
  "fourth": [
   "Iceborn Gauntlet",
-  "Warmog's Armor",
-  "Spirit Visage",
-  "Force of Nature"
+  "Jak'Sho, The Protean",
+  "Force of Nature",
+  "Randuin's Omen"
  ],
  "fifth": [
-  "Frozen Heart",
   "Iceborn Gauntlet",
   "Spirit Visage",
-  "Warmog's Armor"
+  "Jak'Sho, The Protean",
+  "Frozen Heart"
  ],
  "sixth": [
   "Frozen Heart",
-  "Spirit Visage",
   "Iceborn Gauntlet",
-  "Warmog's Armor"
+  "Spirit Visage",
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
-  "Jak'Sho, The Protean",
-  "Iceborn Gauntlet",
   "Warmog's Armor",
-  "Spirit Visage",
+  "Iceborn Gauntlet",
+  "Jak'Sho, The Protean",
   "Force of Nature",
+  "Randuin's Omen",
+  "Spirit Visage",
   "Frozen Heart"
  ]
 }

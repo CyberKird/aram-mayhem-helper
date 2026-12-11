@@ -7,45 +7,43 @@
   "Ignite"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Stormsurge"
+  "Stormsurge",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Lich Bane",
   "Shadowflame",
-  "Horizon Focus",
+  "Lich Bane",
+  "Zhonya's Hourglass",
   "Void Staff"
  ],
  "fifth": [
   "Lich Bane",
-  "Shadowflame",
   "Cryptbloom",
-  "Banshee's Veil"
+  "Void Staff",
+  "Shadowflame"
  ],
  "sixth": [
   "Cryptbloom",
+  "Void Staff",
   "Lich Bane",
-  "Horizon Focus",
-  "Void Staff"
+  "Horizon Focus"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
   "Stormsurge",
-  "Lich Bane",
+  "Rabadon's Deathcap",
   "Shadowflame",
-  "Horizon Focus",
+  "Lich Bane",
+  "Zhonya's Hourglass",
   "Void Staff",
   "Cryptbloom",
-  "Banshee's Veil"
+  "Horizon Focus"
  ]
 }

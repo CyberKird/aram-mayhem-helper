@@ -22,16 +22,16 @@
   "Zhonya's Hourglass"
  ],
  "fifth": [
-  "Stormsurge",
   "Void Staff",
-  "Cryptbloom",
-  "Zhonya's Hourglass"
- ],
- "sixth": [
   "Stormsurge",
   "Zhonya's Hourglass",
-  "Cryptbloom",
-  "Void Staff"
+  "Cryptbloom"
+ ],
+ "sixth": [
+  "Void Staff",
+  "Zhonya's Hourglass",
+  "Stormsurge",
+  "Luden's Echo"
  ],
  "pool": [
   "Amplifying Tome",
@@ -43,6 +43,7 @@
   "Void Staff",
   "Stormsurge",
   "Zhonya's Hourglass",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Luden's Echo"
  ]
 }

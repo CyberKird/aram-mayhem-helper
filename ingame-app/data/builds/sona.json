@@ -19,20 +19,20 @@
  "fourth": [
   "Sword of Blossoming Dawn",
   "Dawncore",
-  "Echoes of Helia",
-  "Ardent Censer"
+  "Ardent Censer",
+  "Echoes of Helia"
  ],
  "fifth": [
   "Sword of Blossoming Dawn",
+  "Mikael's Blessing",
   "Dawncore",
-  "Echoes of Helia",
   "Ardent Censer"
  ],
  "sixth": [
   "Sword of Blossoming Dawn",
   "Echoes of Helia",
-  "Dawncore",
-  "Ardent Censer"
+  "Mikael's Blessing",
+  "Dawncore"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -43,7 +43,8 @@
   "Whispering Circlet",
   "Sword of Blossoming Dawn",
   "Dawncore",
+  "Ardent Censer",
   "Echoes of Helia",
-  "Ardent Censer"
+  "Mikael's Blessing"
  ]
 }

@@ -7,41 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Tiamat"
+  "Giant's Belt",
+  "Ruby Crystal"
  ],
  "core": [
-  "Stridebreaker",
+  "Heartsteel",
   "Mercury's Treads",
-  "Blade of The Ruined King",
-  "Spirit Visage"
+  "Titanic Hydra",
+  "Blade of The Ruined King"
  ],
  "fourth": [
   "Overlord's Bloodmail",
   "Unending Despair",
-  "Endless Hunger",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Death's Dance"
  ],
  "fifth": [
-  "Overlord's Bloodmail",
-  "Jak'Sho, The Protean",
   "Unending Despair",
-  "Endless Hunger"
+  "Overlord's Bloodmail",
+  "Death's Dance",
+  "Spirit Visage"
  ],
  "sixth": [
   "Overlord's Bloodmail",
-  "Endless Hunger",
-  "Jak'Sho, The Protean",
-  "Unending Despair"
+  "Sundered Sky",
+  "Death's Dance",
+  "Spirit Visage"
  ],
  "pool": [
-  "Tiamat",
-  "Stridebreaker",
+  "Giant's Belt",
+  "Ruby Crystal",
+  "Heartsteel",
   "Mercury's Treads",
+  "Titanic Hydra",
   "Blade of The Ruined King",
-  "Spirit Visage",
   "Overlord's Bloodmail",
   "Unending Despair",
-  "Endless Hunger",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Death's Dance",
+  "Spirit Visage",
+  "Sundered Sky"
  ]
 }

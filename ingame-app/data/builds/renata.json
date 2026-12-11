@@ -11,40 +11,41 @@
   "Bandleglass Mirror"
  ],
  "core": [
-  "Imperial Mandate",
+  "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
-  "Moonstone Renewer"
+  "Ardent Censer"
  ],
  "fourth": [
   "Staff of Flowing Water",
-  "Ardent Censer",
   "Dawncore",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Redemption"
  ],
  "fifth": [
   "Dawncore",
   "Staff of Flowing Water",
-  "Ardent Censer",
-  "Rabadon's Deathcap"
+  "Shurelya's Battlesong",
+  "Redemption"
  ],
  "sixth": [
   "Dawncore",
   "Staff of Flowing Water",
-  "Ardent Censer",
-  "Redemption"
+  "Redemption",
+  "Imperial Mandate"
  ],
  "pool": [
   "Tear of the Goddess",
   "Bandleglass Mirror",
-  "Imperial Mandate",
+  "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
-  "Moonstone Renewer",
-  "Staff of Flowing Water",
   "Ardent Censer",
+  "Staff of Flowing Water",
   "Dawncore",
   "Rabadon's Deathcap",
-  "Redemption"
+  "Redemption",
+  "Shurelya's Battlesong",
+  "Imperial Mandate"
  ]
 }

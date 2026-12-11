@@ -19,21 +19,21 @@
  ],
  "fourth": [
   "Shadowflame",
+  "Void Staff",
+  "Stormsurge",
+  "Warmog's Armor"
+ ],
+ "fifth": [
+  "Shadowflame",
   "Stormsurge",
   "Void Staff",
   "Warmog's Armor"
  ],
- "fifth": [
-  "Banshee's Veil",
-  "Shadowflame",
-  "Stormsurge",
-  "Void Staff"
- ],
  "sixth": [
-  "Banshee's Veil",
-  "Stormsurge",
   "Shadowflame",
-  "Void Staff"
+  "Void Staff",
+  "Banshee's Veil",
+  "Stormsurge"
  ],
  "pool": [
   "Blasting Wand",
@@ -44,8 +44,8 @@
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
-  "Stormsurge",
   "Void Staff",
+  "Stormsurge",
   "Warmog's Armor",
   "Banshee's Veil"
  ]

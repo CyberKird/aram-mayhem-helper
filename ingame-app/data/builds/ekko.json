@@ -7,13 +7,13 @@
   "Mark"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Orb"
+  "Blasting Wand",
+  "Ruby Crystal"
  ],
  "core": [
-  "Shadowflame",
-  "Sorcerer's Shoes",
   "Dusk and Dawn",
+  "Sorcerer's Shoes",
+  "Shadowflame",
   "Rabadon's Deathcap"
  ],
  "fourth": [
@@ -27,22 +27,22 @@
   "Zhonya's Hourglass"
  ],
  "sixth": [
-  "Stormsurge",
+  "Nashor's Tooth",
   "Void Staff",
-  "Banshee's Veil",
+  "Stormsurge",
   "Luden's Echo"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Guardian's Orb",
-  "Shadowflame",
-  "Sorcerer's Shoes",
+  "Blasting Wand",
+  "Ruby Crystal",
   "Dusk and Dawn",
+  "Sorcerer's Shoes",
+  "Shadowflame",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Void Staff",
   "Zhonya's Hourglass",
-  "Banshee's Veil",
+  "Nashor's Tooth",
   "Luden's Echo"
  ]
 }

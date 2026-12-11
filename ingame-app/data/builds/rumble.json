@@ -7,6 +7,8 @@
   "Mark"
  ],
  "starting": [
+  "Health Potion",
+  "Health Potion",
   "Haunting Guise"
  ],
  "core": [
@@ -31,9 +33,10 @@
   "Stormsurge",
   "Void Staff",
   "Riftmaker",
-  "Malignance"
+  "Bloodletter's Curse"
  ],
  "pool": [
+  "Health Potion",
   "Haunting Guise",
   "Liandry's Torment",
   "Sorcerer's Shoes",

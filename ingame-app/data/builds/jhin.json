@@ -8,44 +8,45 @@
  ],
  "starting": [
   "Long Sword",
-  "Pickaxe"
+  "Guardian's Blade"
  ],
  "core": [
   "The Collector",
-  "Boots of Swiftness",
+  "Berserker's Greaves",
   "Infinity Edge",
-  "Hubris"
+  "Lord Dominik's Regards"
  ],
  "fourth": [
+  "Hubris",
   "Axiom Arc",
-  "Hexoptics C44",
-  "Lord Dominik's Regards",
-  "Bloodthirster"
+  "Phantom Dancer",
+  "Rapid Firecannon"
  ],
  "fifth": [
   "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards",
-  "Hexoptics C44"
+  "Hexoptics C44",
+  "Hubris"
  ],
  "sixth": [
-  "Endless Hunger",
-  "Axiom Arc",
   "Youmuu's Ghostblade",
-  "Edge of Night"
+  "Endless Hunger",
+  "Edge of Night",
+  "Hubris"
  ],
  "pool": [
   "Long Sword",
-  "Pickaxe",
+  "Guardian's Blade",
   "The Collector",
-  "Boots of Swiftness",
+  "Berserker's Greaves",
   "Infinity Edge",
+  "Lord Dominik's Regards",
   "Hubris",
   "Axiom Arc",
-  "Hexoptics C44",
-  "Lord Dominik's Regards",
-  "Bloodthirster",
+  "Phantom Dancer",
+  "Rapid Firecannon",
   "Endless Hunger",
+  "Hexoptics C44",
   "Youmuu's Ghostblade",
   "Edge of Night"
  ]

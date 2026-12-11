@@ -4,47 +4,49 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Barrier"
+  "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
-  "Lost Chapter"
+  "Fated Ashes",
+  "Tear of the Goddess"
  ],
  "core": [
   "Rylai's Crystal Scepter",
   "Sorcerer's Shoes",
-  "Blackfire Torch",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Blackfire Torch"
  ],
  "fourth": [
   "Bloodletter's Curse",
-  "Warmog's Armor",
   "Rabadon's Deathcap",
+  "Warmog's Armor",
   "Shadowflame"
  ],
  "fifth": [
+  "Riftmaker",
   "Warmog's Armor",
   "Bloodletter's Curse",
-  "Riftmaker",
   "Rabadon's Deathcap"
  ],
  "sixth": [
-  "Riftmaker",
   "Warmog's Armor",
-  "Bloodletter's Curse",
-  "Shadowflame"
+  "Riftmaker",
+  "Void Staff",
+  "Archangel's Staff"
  ],
  "pool": [
-  "Refillable Potion",
-  "Lost Chapter",
+  "Fated Ashes",
+  "Tear of the Goddess",
   "Rylai's Crystal Scepter",
   "Sorcerer's Shoes",
-  "Blackfire Torch",
   "Liandry's Torment",
+  "Blackfire Torch",
   "Bloodletter's Curse",
-  "Warmog's Armor",
   "Rabadon's Deathcap",
+  "Warmog's Armor",
   "Shadowflame",
-  "Riftmaker"
+  "Riftmaker",
+  "Void Staff",
+  "Archangel's Staff"
  ]
 }

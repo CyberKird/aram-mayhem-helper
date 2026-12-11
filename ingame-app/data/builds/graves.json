@@ -7,8 +7,7 @@
   "Mark"
  ],
  "starting": [
-  "Long Sword",
-  "Pickaxe"
+  "Serrated Dirk"
  ],
  "core": [
   "The Collector",
@@ -18,13 +17,13 @@
  ],
  "fourth": [
   "Death's Dance",
-  "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Endless Hunger"
  ],
  "fifth": [
-  "Endless Hunger",
   "Death's Dance",
+  "Endless Hunger",
   "Axiom Arc",
   "Lord Dominik's Regards"
  ],
@@ -35,15 +34,14 @@
   "Lord Dominik's Regards"
  ],
  "pool": [
-  "Long Sword",
-  "Pickaxe",
+  "Serrated Dirk",
   "The Collector",
   "Berserker's Greaves",
   "Infinity Edge",
   "Hubris",
   "Death's Dance",
-  "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Endless Hunger"
  ]
 }

@@ -7,6 +7,7 @@
   "Ignite"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -22,17 +23,18 @@
  ],
  "fifth": [
   "Banshee's Veil",
-  "Shadowflame",
+  "Void Staff",
   "Cryptbloom",
-  "Void Staff"
+  "Shadowflame"
  ],
  "sixth": [
+  "Void Staff",
   "Banshee's Veil",
-  "Cryptbloom",
-  "Shadowflame",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Malignance"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
@@ -42,6 +44,7 @@
   "Void Staff",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Malignance"
  ]
 }

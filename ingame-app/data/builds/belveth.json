@@ -7,11 +7,11 @@
   "Mark"
  ],
  "starting": [
-  "Dagger",
-  "Vampiric Scepter"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Blade of The Ruined King",
+  "Kraken Slayer",
   "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger"
@@ -19,32 +19,32 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Guinsoo's Rageblade",
-  "Terminus"
+  "Terminus",
+  "Guinsoo's Rageblade"
  ],
  "fifth": [
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Guinsoo's Rageblade",
-  "Terminus"
+  "Terminus",
+  "Guinsoo's Rageblade"
  ],
  "sixth": [
   "Infinity Edge",
   "Guinsoo's Rageblade",
   "Terminus",
-  "Bloodthirster"
+  "Wit's End"
  ],
  "pool": [
-  "Dagger",
-  "Vampiric Scepter",
-  "Blade of The Ruined King",
+  "Long Sword",
+  "Guardian's Blade",
+  "Kraken Slayer",
   "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Guinsoo's Rageblade",
   "Terminus",
-  "Bloodthirster"
+  "Guinsoo's Rageblade",
+  "Wit's End"
  ]
 }

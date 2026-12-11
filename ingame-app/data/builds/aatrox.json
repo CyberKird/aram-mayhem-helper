@@ -13,39 +13,40 @@
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Voltaic Cyclosword"
+  "Axiom Arc",
+  "Death's Dance"
  ],
  "fourth": [
   "Overlord's Bloodmail",
+  "Endless Hunger",
   "Lord Dominik's Regards",
-  "Spear of Shojin",
-  "Death's Dance"
+  "Spear of Shojin"
  ],
  "fifth": [
-  "Overlord's Bloodmail",
   "Serylda's Grudge",
+  "Overlord's Bloodmail",
   "Lord Dominik's Regards",
-  "Maw of Malmortius"
+  "Endless Hunger"
  ],
  "sixth": [
   "Serylda's Grudge",
-  "Overlord's Bloodmail",
-  "Death's Dance",
-  "Lord Dominik's Regards"
+  "Maw of Malmortius",
+  "Voltaic Cyclosword",
+  "Overlord's Bloodmail"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Voltaic Cyclosword",
+  "Axiom Arc",
+  "Death's Dance",
   "Overlord's Bloodmail",
+  "Endless Hunger",
   "Lord Dominik's Regards",
   "Spear of Shojin",
-  "Death's Dance",
   "Serylda's Grudge",
-  "Maw of Malmortius"
+  "Maw of Malmortius",
+  "Voltaic Cyclosword"
  ]
 }

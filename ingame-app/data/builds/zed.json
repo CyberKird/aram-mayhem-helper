@@ -8,44 +8,43 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Serrated Dirk"
  ],
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Lord Dominik's Regards"
+  "Axiom Arc",
+  "Endless Hunger"
  ],
  "fourth": [
   "Death's Dance",
+  "Lord Dominik's Regards",
   "Infinity Edge",
-  "Voltaic Cyclosword",
-  "Serylda's Grudge"
+  "Voltaic Cyclosword"
  ],
  "fifth": [
   "Death's Dance",
+  "Lord Dominik's Regards",
   "Infinity Edge",
-  "Axiom Arc",
   "Voltaic Cyclosword"
  ],
  "sixth": [
   "Death's Dance",
-  "Maw of Malmortius",
-  "Axiom Arc",
-  "Infinity Edge"
+  "Lord Dominik's Regards",
+  "Infinity Edge",
+  "Serylda's Grudge"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Serrated Dirk",
   "Hubris",
   "Mercury's Treads",
+  "Axiom Arc",
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Death's Dance",
+  "Lord Dominik's Regards",
   "Infinity Edge",
   "Voltaic Cyclosword",
-  "Serylda's Grudge",
-  "Axiom Arc",
-  "Maw of Malmortius"
+  "Serylda's Grudge"
  ]
 }

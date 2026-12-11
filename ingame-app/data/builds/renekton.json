@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Caulfield's Warhammer"
  ],
  "core": [
   "Hubris",
@@ -17,10 +17,10 @@
   "Endless Hunger"
  ],
  "fourth": [
+  "Sterak's Gage",
   "Spear of Shojin",
-  "Black Cleaver",
   "Overlord's Bloodmail",
-  "Sterak's Gage"
+  "Black Cleaver"
  ],
  "fifth": [
   "Spear of Shojin",
@@ -29,23 +29,22 @@
   "Black Cleaver"
  ],
  "sixth": [
-  "Sterak's Gage",
   "Maw of Malmortius",
-  "Overlord's Bloodmail",
-  "Jak'Sho, The Protean"
+  "Sterak's Gage",
+  "Spear of Shojin",
+  "Black Cleaver"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Caulfield's Warhammer",
   "Hubris",
   "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger",
-  "Spear of Shojin",
-  "Black Cleaver",
-  "Overlord's Bloodmail",
   "Sterak's Gage",
-  "Maw of Malmortius",
-  "Jak'Sho, The Protean"
+  "Spear of Shojin",
+  "Overlord's Bloodmail",
+  "Black Cleaver",
+  "Maw of Malmortius"
  ]
 }

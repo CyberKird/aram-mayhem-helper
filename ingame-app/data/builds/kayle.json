@@ -19,20 +19,20 @@
  "fourth": [
   "Shadowflame",
   "Statikk Shiv",
-  "Guinsoo's Rageblade",
-  "Runaan's Hurricane"
+  "Terminus",
+  "Guinsoo's Rageblade"
  ],
  "fifth": [
   "Shadowflame",
   "Void Staff",
-  "Statikk Shiv",
-  "Riftmaker"
+  "Riftmaker",
+  "Statikk Shiv"
  ],
  "sixth": [
   "Void Staff",
-  "Statikk Shiv",
   "Hextech Gunblade",
-  "Shadowflame"
+  "Statikk Shiv",
+  "Riftmaker"
  ],
  "pool": [
   "Blasting Wand",
@@ -43,8 +43,8 @@
   "Dusk and Dawn",
   "Shadowflame",
   "Statikk Shiv",
+  "Terminus",
   "Guinsoo's Rageblade",
-  "Runaan's Hurricane",
   "Void Staff",
   "Riftmaker",
   "Hextech Gunblade"

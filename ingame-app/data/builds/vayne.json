@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
   "Long Sword",
   "Recurve Bow"
  ],
@@ -20,23 +19,22 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Kraken Slayer",
-  "Infinity Edge"
+  "Infinity Edge",
+  "The Collector"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Bloodthirster",
-  "Phantom Dancer"
+  "Phantom Dancer",
+  "Infinity Edge"
  ],
  "sixth": [
   "Lord Dominik's Regards",
+  "Experimental Hexplate",
   "Bloodthirster",
-  "Phantom Dancer",
-  "Kaenic Rookern"
+  "Phantom Dancer"
  ],
  "pool": [
-  "Boots",
   "Long Sword",
   "Recurve Bow",
   "Blade of The Ruined King",
@@ -45,10 +43,10 @@
   "Terminus",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Kraken Slayer",
   "Infinity Edge",
-  "Bloodthirster",
+  "The Collector",
   "Phantom Dancer",
-  "Kaenic Rookern"
+  "Experimental Hexplate",
+  "Bloodthirster"
  ]
 }

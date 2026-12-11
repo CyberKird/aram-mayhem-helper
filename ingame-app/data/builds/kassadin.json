@@ -13,39 +13,40 @@
  "core": [
   "Rod of Ages",
   "Sorcerer's Shoes",
-  "Malignance",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Malignance"
  ],
  "fourth": [
-  "Winter's Approach",
   "Manamune",
   "Rabadon's Deathcap",
-  "Shadowflame"
+  "Winter's Approach",
+  "Frozen Heart"
  ],
  "fifth": [
-  "Winter's Approach",
   "Manamune",
+  "Winter's Approach",
   "Rabadon's Deathcap",
   "Shadowflame"
  ],
  "sixth": [
   "Winter's Approach",
   "Lich Bane",
-  "Riftmaker",
-  "Shadowflame"
+  "Shadowflame",
+  "Void Staff"
  ],
  "pool": [
   "Blasting Wand",
   "Tear of the Goddess",
   "Rod of Ages",
   "Sorcerer's Shoes",
-  "Malignance",
   "Archangel's Staff",
-  "Winter's Approach",
+  "Malignance",
   "Manamune",
   "Rabadon's Deathcap",
+  "Winter's Approach",
+  "Frozen Heart",
   "Shadowflame",
   "Lich Bane",
-  "Riftmaker"
+  "Void Staff"
  ]
 }

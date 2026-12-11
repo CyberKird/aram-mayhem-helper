@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Ghost"
+  "Mark"
  ],
  "starting": [
   "Lost Chapter"
@@ -17,21 +17,21 @@
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Void Staff",
   "Shadowflame",
-  "Essence Reaver"
+  "Void Staff",
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Void Staff",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Cryptbloom"
  ],
  "sixth": [
-  "Void Staff",
   "Endless Hunger",
-  "Youmuu's Ghostblade",
-  "Shadowflame"
+  "Void Staff",
+  "Essence Reaver",
+  "Youmuu's Ghostblade"
  ],
  "pool": [
   "Lost Chapter",
@@ -40,11 +40,12 @@
   "Liandry's Torment",
   "Imperial Mandate",
   "Rabadon's Deathcap",
-  "Void Staff",
   "Shadowflame",
-  "Essence Reaver",
+  "Void Staff",
+  "Lord Dominik's Regards",
   "Cryptbloom",
   "Endless Hunger",
+  "Essence Reaver",
   "Youmuu's Ghostblade"
  ]
 }

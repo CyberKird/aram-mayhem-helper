@@ -7,6 +7,8 @@
   "Heal"
  ],
  "starting": [
+  "Health Potion",
+  "Health Potion",
   "Tear of the Goddess",
   "Bandleglass Mirror"
  ],
@@ -19,22 +21,23 @@
  "fourth": [
   "Staff of Flowing Water",
   "Dawncore",
-  "Sword of Blossoming Dawn",
+  "Locket of the Iron Solari",
   "Redemption"
  ],
  "fifth": [
-  "Staff of Flowing Water",
   "Dawncore",
-  "Redemption",
+  "Staff of Flowing Water",
+  "Sword of Blossoming Dawn",
   "Mikael's Blessing"
  ],
  "sixth": [
   "Staff of Flowing Water",
   "Dawncore",
-  "Sword of Blossoming Dawn",
-  "Redemption"
+  "Redemption",
+  "Locket of the Iron Solari"
  ],
  "pool": [
+  "Health Potion",
   "Tear of the Goddess",
   "Bandleglass Mirror",
   "Ardent Censer",
@@ -43,8 +46,9 @@
   "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
-  "Sword of Blossoming Dawn",
+  "Locket of the Iron Solari",
   "Redemption",
+  "Sword of Blossoming Dawn",
   "Mikael's Blessing"
  ]
 }

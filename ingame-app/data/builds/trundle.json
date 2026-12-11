@@ -25,14 +25,14 @@
  "fifth": [
   "Endless Hunger",
   "Death's Dance",
-  "Trinity Force",
-  "Warmog's Armor"
+  "Warmog's Armor",
+  "Spirit Visage"
  ],
  "sixth": [
   "Endless Hunger",
+  "Spirit Visage",
   "Death's Dance",
-  "Warmog's Armor",
-  "Jak'Sho, The Protean"
+  "Warmog's Armor"
  ],
  "pool": [
   "Giant's Belt",
@@ -45,7 +45,6 @@
   "Trinity Force",
   "Warmog's Armor",
   "Spirit Visage",
-  "Endless Hunger",
-  "Jak'Sho, The Protean"
+  "Endless Hunger"
  ]
 }

@@ -7,45 +7,46 @@
   "Mark"
  ],
  "starting": [
-  "Ruby Crystal",
-  "Guardian's Horn"
+  "Giant's Belt",
+  "Ruby Crystal"
  ],
  "core": [
-  "Zeke's Convergence",
+  "Heartsteel",
   "Mercury's Treads",
-  "Knight's Vow",
-  "Locket of the Iron Solari"
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Warmog's Armor",
-  "Spirit Visage",
-  "Jak'Sho, The Protean",
-  "Winter's Approach"
- ],
- "fifth": [
-  "Warmog's Armor",
-  "Jak'Sho, The Protean",
-  "Spirit Visage",
-  "Unending Despair"
- ],
- "sixth": [
-  "Spirit Visage",
-  "Jak'Sho, The Protean",
-  "Warmog's Armor",
-  "Frozen Heart"
- ],
- "pool": [
-  "Ruby Crystal",
-  "Guardian's Horn",
-  "Zeke's Convergence",
-  "Mercury's Treads",
   "Knight's Vow",
   "Locket of the Iron Solari",
-  "Warmog's Armor",
+  "Winter's Approach",
+  "Spirit Visage"
+ ],
+ "fifth": [
+  "Jak'Sho, The Protean",
+  "Zeke's Convergence",
+  "Kaenic Rookern",
+  "Knight's Vow"
+ ],
+ "sixth": [
+  "Knight's Vow",
   "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Winter's Approach",
+  "Zeke's Convergence"
+ ],
+ "pool": [
+  "Giant's Belt",
+  "Ruby Crystal",
+  "Heartsteel",
+  "Mercury's Treads",
   "Unending Despair",
-  "Frozen Heart"
+  "Warmog's Armor",
+  "Knight's Vow",
+  "Locket of the Iron Solari",
+  "Winter's Approach",
+  "Spirit Visage",
+  "Jak'Sho, The Protean",
+  "Zeke's Convergence",
+  "Kaenic Rookern"
  ]
 }

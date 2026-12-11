@@ -13,38 +13,39 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Riftmaker"
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Spirit Visage",
-  "Unending Despair",
+  "Riftmaker",
   "Jak'Sho, The Protean",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Hollow Radiance"
  ],
  "fifth": [
-  "Spirit Visage",
-  "Rabadon's Deathcap",
-  "Jak'Sho, The Protean",
-  "Void Staff"
- ],
- "sixth": [
-  "Spirit Visage",
+  "Riftmaker",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Jak'Sho, The Protean"
+  "Spirit Visage"
+ ],
+ "sixth": [
+  "Riftmaker",
+  "Rabadon's Deathcap",
+  "Jak'Sho, The Protean",
+  "Hollow Radiance"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
+  "Unending Despair",
   "Warmog's Armor",
   "Riftmaker",
-  "Spirit Visage",
-  "Unending Despair",
   "Jak'Sho, The Protean",
   "Rabadon's Deathcap",
-  "Void Staff"
+  "Hollow Radiance",
+  "Void Staff",
+  "Spirit Visage"
  ]
 }

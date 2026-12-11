@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -17,34 +16,33 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
-  "Rylai's Crystal Scepter"
+  "Rylai's Crystal Scepter",
+  "Archangel's Staff",
+  "Void Staff"
  ],
  "fifth": [
-  "Archangel's Staff",
   "Shadowflame",
-  "Bloodletter's Curse",
-  "Void Staff"
+  "Archangel's Staff",
+  "Void Staff",
+  "Bloodletter's Curse"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Archangel's Staff",
+  "Bloodletter's Curse",
   "Shadowflame",
   "Void Staff"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
   "Liandry's Torment",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
   "Rylai's Crystal Scepter",
+  "Archangel's Staff",
+  "Void Staff",
   "Bloodletter's Curse",
   "Banshee's Veil"
  ]

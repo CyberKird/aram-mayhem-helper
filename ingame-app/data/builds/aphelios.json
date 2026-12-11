@@ -8,13 +8,13 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Hexoptics C44",
@@ -26,27 +26,27 @@
   "Death's Dance",
   "Hexoptics C44",
   "Bloodthirster",
-  "Immortal Shieldbow"
+  "Runaan's Hurricane"
  ],
  "sixth": [
   "Death's Dance",
+  "Endless Hunger",
   "Bloodthirster",
-  "Hexoptics C44",
-  "Mercurial Scimitar"
+  "Phantom Dancer"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Pickaxe",
   "The Collector",
   "Berserker's Greaves",
-  "Lord Dominik's Regards",
   "Infinity Edge",
+  "Lord Dominik's Regards",
   "Hexoptics C44",
   "Bloodthirster",
   "Runaan's Hurricane",
   "Mortal Reminder",
   "Death's Dance",
-  "Immortal Shieldbow",
-  "Mercurial Scimitar"
+  "Endless Hunger",
+  "Phantom Dancer"
  ]
 }

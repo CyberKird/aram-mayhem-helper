@@ -10,40 +10,41 @@
   "Lost Chapter"
  ],
  "core": [
-  "Luden's Echo",
+  "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Liandry's Torment",
+  "Malignance"
  ],
  "fourth": [
-  "Void Staff",
-  "Archangel's Staff",
+  "Rabadon's Deathcap",
   "Guinsoo's Rageblade",
+  "Runaan's Hurricane",
   "Terminus"
  ],
  "fifth": [
+  "Rabadon's Deathcap",
   "Terminus",
-  "Archangel's Staff",
-  "Void Staff",
+  "Wit's End",
   "Kraken Slayer"
  ],
  "sixth": [
+  "Shadowflame",
   "Terminus",
-  "Void Staff",
   "Wit's End",
-  "Archangel's Staff"
+  "Rabadon's Deathcap"
  ],
  "pool": [
   "Lost Chapter",
-  "Luden's Echo",
+  "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Shadowflame",
+  "Liandry's Torment",
+  "Malignance",
   "Rabadon's Deathcap",
-  "Void Staff",
-  "Archangel's Staff",
   "Guinsoo's Rageblade",
+  "Runaan's Hurricane",
   "Terminus",
+  "Wit's End",
   "Kraken Slayer",
-  "Wit's End"
+  "Shadowflame"
  ]
 }

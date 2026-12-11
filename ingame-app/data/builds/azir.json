@@ -7,8 +7,9 @@
   "Ghost"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Orb"
+  "Boots",
+  "Recurve Bow",
+  "Amplifying Tome"
  ],
  "core": [
   "Nashor's Tooth",
@@ -24,9 +25,9 @@
  ],
  "fifth": [
   "Void Staff",
-  "Dusk and Dawn",
   "Zhonya's Hourglass",
-  "Riftmaker"
+  "Riftmaker",
+  "Dusk and Dawn"
  ],
  "sixth": [
   "Banshee's Veil",
@@ -35,8 +36,9 @@
   "Dusk and Dawn"
  ],
  "pool": [
+  "Boots",
+  "Recurve Bow",
   "Amplifying Tome",
-  "Guardian's Orb",
   "Nashor's Tooth",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",

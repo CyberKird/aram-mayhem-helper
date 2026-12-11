@@ -7,43 +7,42 @@
   "Mark"
  ],
  "starting": [
-  "Long Sword",
-  "Guardian's Blade"
+  "The Brutalizer"
  ],
  "core": [
-  "Voltaic Cyclosword",
-  "Mercury's Treads",
+  "Axiom Arc",
+  "Boots of Swiftness",
   "Hubris",
-  "Axiom Arc"
+  "Voltaic Cyclosword"
  ],
  "fourth": [
   "Endless Hunger",
   "Death's Dance",
-  "Profane Hydra",
-  "Youmuu's Ghostblade"
+  "Youmuu's Ghostblade",
+  "Profane Hydra"
  ],
  "fifth": [
   "Endless Hunger",
-  "Death's Dance",
   "Profane Hydra",
+  "Death's Dance",
   "Youmuu's Ghostblade"
  ],
  "sixth": [
   "Endless Hunger",
   "Youmuu's Ghostblade",
   "Death's Dance",
-  "Profane Hydra"
+  "Edge of Night"
  ],
  "pool": [
-  "Long Sword",
-  "Guardian's Blade",
-  "Voltaic Cyclosword",
-  "Mercury's Treads",
-  "Hubris",
+  "The Brutalizer",
   "Axiom Arc",
+  "Boots of Swiftness",
+  "Hubris",
+  "Voltaic Cyclosword",
   "Endless Hunger",
   "Death's Dance",
+  "Youmuu's Ghostblade",
   "Profane Hydra",
-  "Youmuu's Ghostblade"
+  "Edge of Night"
  ]
 }

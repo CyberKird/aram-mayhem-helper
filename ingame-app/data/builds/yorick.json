@@ -12,40 +12,41 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair"
  ],
  "fourth": [
+  "Spirit Visage",
+  "Overlord's Bloodmail",
+  "Spear of Shojin",
+  "Sundered Sky"
+ ],
+ "fifth": [
   "Overlord's Bloodmail",
   "Iceborn Gauntlet",
   "Spirit Visage",
   "Sundered Sky"
  ],
- "fifth": [
-  "Overlord's Bloodmail",
-  "Spirit Visage",
-  "Iceborn Gauntlet",
-  "Jak'Sho, The Protean"
- ],
  "sixth": [
-  "Overlord's Bloodmail",
-  "Endless Hunger",
-  "Spirit Visage",
-  "Jak'Sho, The Protean"
+  "Sundered Sky",
+  "Jak'Sho, The Protean",
+  "Thornmail",
+  "Spear of Shojin"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair",
-  "Overlord's Bloodmail",
-  "Iceborn Gauntlet",
   "Spirit Visage",
+  "Overlord's Bloodmail",
+  "Spear of Shojin",
   "Sundered Sky",
+  "Iceborn Gauntlet",
   "Jak'Sho, The Protean",
-  "Endless Hunger"
+  "Thornmail"
  ]
 }

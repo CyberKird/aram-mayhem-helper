@@ -17,20 +17,20 @@
   "Manamune"
  ],
  "fourth": [
-  "Voltaic Cyclosword",
   "Lord Dominik's Regards",
+  "Voltaic Cyclosword",
   "Infinity Edge",
-  "Serylda's Grudge"
+  "Death's Dance"
  ],
  "fifth": [
   "Death's Dance",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "The Collector"
+  "The Collector",
+  "Edge of Night"
  ],
  "sixth": [
-  "Youmuu's Ghostblade",
   "Death's Dance",
+  "Youmuu's Ghostblade",
   "Lord Dominik's Regards",
   "Serylda's Grudge"
  ],
@@ -41,12 +41,13 @@
   "Ionian Boots of Lucidity",
   "Endless Hunger",
   "Manamune",
-  "Voltaic Cyclosword",
   "Lord Dominik's Regards",
+  "Voltaic Cyclosword",
   "Infinity Edge",
-  "Serylda's Grudge",
   "Death's Dance",
   "The Collector",
-  "Youmuu's Ghostblade"
+  "Edge of Night",
+  "Youmuu's Ghostblade",
+  "Serylda's Grudge"
  ]
 }

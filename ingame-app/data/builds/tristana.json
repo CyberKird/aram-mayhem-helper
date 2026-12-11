@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Barrier"
+  "Ghost"
  ],
  "starting": [
   "B. F. Sword"
@@ -17,21 +17,21 @@
  ],
  "fourth": [
   "Bloodthirster",
+  "The Collector",
   "Navori Flickerblade",
-  "Runaan's Hurricane",
-  "The Collector"
+  "Runaan's Hurricane"
  ],
  "fifth": [
   "Bloodthirster",
   "Navori Flickerblade",
-  "Kraken Slayer",
-  "Phantom Dancer"
+  "Blade of The Ruined King",
+  "Kraken Slayer"
  ],
  "sixth": [
   "Bloodthirster",
   "Kraken Slayer",
-  "Phantom Dancer",
-  "Navori Flickerblade"
+  "Navori Flickerblade",
+  "Blade of The Ruined King"
  ],
  "pool": [
   "B. F. Sword",
@@ -40,10 +40,10 @@
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Bloodthirster",
+  "The Collector",
   "Navori Flickerblade",
   "Runaan's Hurricane",
-  "The Collector",
-  "Kraken Slayer",
-  "Phantom Dancer"
+  "Blade of The Ruined King",
+  "Kraken Slayer"
  ]
 }

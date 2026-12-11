@@ -13,39 +13,40 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
+  "Overlord's Bloodmail",
   "Riftmaker"
  ],
  "fourth": [
+  "Death's Dance",
+  "Infinity Edge",
+  "Rabadon's Deathcap",
+  "Void Staff"
+ ],
+ "fifth": [
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
   "Lich Bane"
  ],
- "fifth": [
-  "Infinity Edge",
-  "Void Staff",
-  "Rabadon's Deathcap",
-  "Stormsurge"
- ],
  "sixth": [
   "Void Staff",
   "Lich Bane",
-  "Stormsurge",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Stormsurge"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
+  "Overlord's Bloodmail",
   "Riftmaker",
+  "Death's Dance",
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
   "Lich Bane",
-  "Stormsurge",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Stormsurge"
  ]
 }

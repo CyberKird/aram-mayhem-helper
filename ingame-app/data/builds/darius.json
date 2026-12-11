@@ -12,39 +12,41 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
-  "Spirit Visage",
-  "Unending Despair"
+  "Boots of Swiftness",
+  "Warmog's Armor",
+  "Overlord's Bloodmail"
  ],
  "fourth": [
-  "Overlord's Bloodmail",
-  "Warmog's Armor",
+  "Unending Despair",
   "Jak'Sho, The Protean",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Spirit Visage"
  ],
  "fifth": [
-  "Overlord's Bloodmail",
-  "Warmog's Armor",
   "Endless Hunger",
-  "Jak'Sho, The Protean"
+  "Unending Despair",
+  "Sterak's Gage",
+  "Death's Dance"
  ],
  "sixth": [
-  "Overlord's Bloodmail",
-  "Warmog's Armor",
-  "Endless Hunger",
-  "Sterak's Gage"
+  "Unending Despair",
+  "Sterak's Gage",
+  "Dead Man's Plate",
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
-  "Spirit Visage",
-  "Unending Despair",
-  "Overlord's Bloodmail",
+  "Boots of Swiftness",
   "Warmog's Armor",
+  "Overlord's Bloodmail",
+  "Unending Despair",
   "Jak'Sho, The Protean",
   "Endless Hunger",
-  "Sterak's Gage"
+  "Spirit Visage",
+  "Sterak's Gage",
+  "Death's Dance",
+  "Dead Man's Plate"
  ]
 }

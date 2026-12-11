@@ -7,42 +7,45 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
   "Malignance",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Shadowflame"
  ],
  "fourth": [
+  "Rabadon's Deathcap",
   "Rylai's Crystal Scepter",
   "Stormsurge",
-  "Liandry's Torment",
   "Void Staff"
  ],
  "fifth": [
   "Archangel's Staff",
   "Stormsurge",
-  "Rylai's Crystal Scepter",
-  "Void Staff"
+  "Rabadon's Deathcap",
+  "Rylai's Crystal Scepter"
  ],
  "sixth": [
-  "Archangel's Staff",
-  "Rylai's Crystal Scepter",
   "Void Staff",
-  "Stormsurge"
+  "Zhonya's Hourglass",
+  "Stormsurge",
+  "Rabadon's Deathcap"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Liandry's Torment",
   "Shadowflame",
+  "Rabadon's Deathcap",
   "Rylai's Crystal Scepter",
   "Stormsurge",
-  "Liandry's Torment",
   "Void Staff",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Zhonya's Hourglass"
  ]
 }

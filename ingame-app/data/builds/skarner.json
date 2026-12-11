@@ -12,41 +12,40 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
-  "Unending Despair",
-  "Warmog's Armor"
+  "Mercury's Treads",
+  "Warmog's Armor",
+  "Unending Despair"
  ],
  "fourth": [
-  "Spirit Visage",
+  "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
-  "Winter's Approach",
-  "Hollow Radiance"
+  "Hollow Radiance",
+  "Winter's Approach"
  ],
  "fifth": [
-  "Overlord's Bloodmail",
-  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Frozen Heart"
+  "Spirit Visage",
+  "Overlord's Bloodmail",
+  "Winter's Approach"
  ],
  "sixth": [
-  "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
-  "Force of Nature",
-  "Hollow Radiance"
+  "Winter's Approach",
+  "Spirit Visage",
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
-  "Unending Despair",
+  "Mercury's Treads",
   "Warmog's Armor",
-  "Spirit Visage",
-  "Jak'Sho, The Protean",
-  "Winter's Approach",
-  "Hollow Radiance",
+  "Unending Despair",
   "Overlord's Bloodmail",
-  "Frozen Heart",
+  "Jak'Sho, The Protean",
+  "Hollow Radiance",
+  "Winter's Approach",
+  "Spirit Visage",
   "Force of Nature"
  ]
 }

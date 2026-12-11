@@ -7,43 +7,41 @@
   "Ghost"
  ],
  "starting": [
-  "Long Sword",
-  "Guardian's Blade"
+  "Zeal"
  ],
  "core": [
-  "The Collector",
-  "Berserker's Greaves",
   "Runaan's Hurricane",
-  "Infinity Edge"
+  "Berserker's Greaves",
+  "Infinity Edge",
+  "Blade of The Ruined King"
  ],
  "fourth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Blade of The Ruined King",
+  "The Collector",
   "Mortal Reminder"
  ],
  "fifth": [
-  "Bloodthirster",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
+  "Bloodthirster",
   "Kraken Slayer"
  ],
  "sixth": [
-  "Bloodthirster",
   "Lord Dominik's Regards",
-  "Fiendhunter Bolts",
-  "Yun Tal Wildarrows"
+  "Bloodthirster",
+  "Yun Tal Wildarrows",
+  "Fiendhunter Bolts"
  ],
  "pool": [
-  "Long Sword",
-  "Guardian's Blade",
-  "The Collector",
-  "Berserker's Greaves",
+  "Zeal",
   "Runaan's Hurricane",
+  "Berserker's Greaves",
   "Infinity Edge",
+  "Blade of The Ruined King",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Blade of The Ruined King",
+  "The Collector",
   "Mortal Reminder",
   "Bloodthirster",
   "Kraken Slayer",

@@ -12,39 +12,39 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
-  "Overlord's Bloodmail",
-  "Warmog's Armor"
+  "Plated Steelcaps",
+  "Riftmaker",
+  "Dusk and Dawn"
  ],
  "fourth": [
+  "Overlord's Bloodmail",
   "Unending Despair",
-  "Riftmaker",
-  "Jak'Sho, The Protean",
-  "Dusk and Dawn"
- ],
- "fifth": [
-  "Unending Despair",
-  "Riftmaker",
-  "Jak'Sho, The Protean",
+  "Warmog's Armor",
   "Death's Dance"
  ],
- "sixth": [
+ "fifth": [
+  "Overlord's Bloodmail",
   "Unending Despair",
-  "Riftmaker",
   "Death's Dance",
-  "Dusk and Dawn"
+  "Jak'Sho, The Protean"
+ ],
+ "sixth": [
+  "Death's Dance",
+  "Overlord's Bloodmail",
+  "Jak'Sho, The Protean",
+  "Unending Despair"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
-  "Overlord's Bloodmail",
-  "Warmog's Armor",
-  "Unending Despair",
+  "Plated Steelcaps",
   "Riftmaker",
-  "Jak'Sho, The Protean",
   "Dusk and Dawn",
-  "Death's Dance"
+  "Overlord's Bloodmail",
+  "Unending Despair",
+  "Warmog's Armor",
+  "Death's Dance",
+  "Jak'Sho, The Protean"
  ]
 }

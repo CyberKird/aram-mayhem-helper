@@ -12,7 +12,7 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor"
  ],
@@ -20,33 +20,33 @@
   "Spirit Visage",
   "Jak'Sho, The Protean",
   "Hollow Radiance",
-  "Winter's Approach"
+  "Randuin's Omen"
  ],
  "fifth": [
+  "Spirit Visage",
   "Riftmaker",
-  "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Hollow Radiance"
  ],
  "sixth": [
   "Riftmaker",
-  "Sunfire Aegis",
-  "Spirit Visage",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Frozen Heart",
+  "Overlord's Bloodmail"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Unending Despair",
   "Warmog's Armor",
   "Spirit Visage",
   "Jak'Sho, The Protean",
   "Hollow Radiance",
-  "Winter's Approach",
+  "Randuin's Omen",
   "Riftmaker",
   "Frozen Heart",
-  "Sunfire Aegis"
+  "Overlord's Bloodmail"
  ]
 }

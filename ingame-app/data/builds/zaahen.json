@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Overlord's Bloodmail",
-  "Spear of Shojin",
   "Trinity Force",
-  "Lord Dominik's Regards"
- ],
- "fifth": [
-  "Overlord's Bloodmail",
-  "Lord Dominik's Regards",
   "Spear of Shojin",
   "Sundered Sky"
  ],
+ "fifth": [
+  "Overlord's Bloodmail",
+  "Spirit Visage",
+  "Sterak's Gage",
+  "Lord Dominik's Regards"
+ ],
  "sixth": [
   "Overlord's Bloodmail",
-  "Sterak's Gage",
   "Spirit Visage",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Sterak's Gage"
  ],
  "pool": [
   "Long Sword",
@@ -42,11 +42,11 @@
   "Death's Dance",
   "Endless Hunger",
   "Overlord's Bloodmail",
-  "Spear of Shojin",
   "Trinity Force",
-  "Lord Dominik's Regards",
+  "Spear of Shojin",
   "Sundered Sky",
+  "Spirit Visage",
   "Sterak's Gage",
-  "Spirit Visage"
+  "Lord Dominik's Regards"
  ]
 }

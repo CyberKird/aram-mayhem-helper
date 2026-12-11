@@ -8,44 +8,43 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
   "Mercury's Treads",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Endless Hunger",
-  "Death's Dance",
   "Immortal Shieldbow",
+  "Death's Dance",
   "Blade of The Ruined King"
  ],
  "fifth": [
   "Endless Hunger",
   "Death's Dance",
   "Immortal Shieldbow",
-  "Kraken Slayer"
+  "Blade of The Ruined King"
  ],
  "sixth": [
   "Endless Hunger",
   "Death's Dance",
-  "Bloodthirster",
-  "Immortal Shieldbow"
+  "Immortal Shieldbow",
+  "Wit's End"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Pickaxe",
   "The Collector",
   "Mercury's Treads",
-  "Lord Dominik's Regards",
   "Infinity Edge",
+  "Lord Dominik's Regards",
   "Endless Hunger",
-  "Death's Dance",
   "Immortal Shieldbow",
+  "Death's Dance",
   "Blade of The Ruined King",
-  "Kraken Slayer",
-  "Bloodthirster"
+  "Wit's End"
  ]
 }

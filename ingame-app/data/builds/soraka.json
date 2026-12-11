@@ -11,9 +11,9 @@
   "Bandleglass Mirror"
  ],
  "core": [
-  "Whispering Circlet",
-  "Ionian Boots of Lucidity",
   "Moonstone Renewer",
+  "Ionian Boots of Lucidity",
+  "Whispering Circlet",
   "Dawncore"
  ],
  "fourth": [
@@ -25,27 +25,26 @@
  "fifth": [
   "Staff of Flowing Water",
   "Ardent Censer",
-  "Mikael's Blessing",
-  "Redemption"
+  "Redemption",
+  "Mikael's Blessing"
  ],
  "sixth": [
   "Staff of Flowing Water",
   "Mikael's Blessing",
   "Ardent Censer",
-  "Warmog's Armor"
+  "Redemption"
  ],
  "pool": [
   "Tear of the Goddess",
   "Bandleglass Mirror",
-  "Whispering Circlet",
-  "Ionian Boots of Lucidity",
   "Moonstone Renewer",
+  "Ionian Boots of Lucidity",
+  "Whispering Circlet",
   "Dawncore",
   "Staff of Flowing Water",
   "Ardent Censer",
   "Redemption",
   "Echoes of Helia",
-  "Mikael's Blessing",
-  "Warmog's Armor"
+  "Mikael's Blessing"
  ]
 }

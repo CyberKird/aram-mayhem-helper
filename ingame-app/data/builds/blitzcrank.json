@@ -12,40 +12,43 @@
  ],
  "core": [
   "Heartsteel",
-  "Ionian Boots of Lucidity",
+  "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair"
  ],
  "fourth": [
-  "Frozen Heart",
   "Winter's Approach",
+  "Frozen Heart",
   "Jak'Sho, The Protean",
   "Spirit Visage"
  ],
  "fifth": [
-  "Frozen Heart",
-  "Archangel's Staff",
   "Jak'Sho, The Protean",
-  "Winter's Approach"
+  "Archangel's Staff",
+  "Frozen Heart",
+  "Shadowflame"
  ],
  "sixth": [
-  "Cryptbloom",
-  "Jak'Sho, The Protean",
-  "Spirit Visage",
-  "Winter's Approach"
+  "Zhonya's Hourglass",
+  "Void Staff",
+  "Stormsurge",
+  "Archangel's Staff"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Ionian Boots of Lucidity",
+  "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair",
-  "Frozen Heart",
   "Winter's Approach",
+  "Frozen Heart",
   "Jak'Sho, The Protean",
   "Spirit Visage",
   "Archangel's Staff",
-  "Cryptbloom"
+  "Shadowflame",
+  "Zhonya's Hourglass",
+  "Void Staff",
+  "Stormsurge"
  ]
 }

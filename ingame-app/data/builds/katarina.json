@@ -8,8 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Long Sword",
-  "Recurve Bow"
+  "Guardian's Blade"
  ],
  "core": [
   "Kraken Slayer",
@@ -27,17 +26,17 @@
   "Endless Hunger",
   "Death's Dance",
   "Experimental Hexplate",
-  "Wit's End"
+  "Titanic Hydra"
  ],
  "sixth": [
   "Endless Hunger",
   "Death's Dance",
   "Experimental Hexplate",
-  "Wit's End"
+  "Titanic Hydra"
  ],
  "pool": [
   "Long Sword",
-  "Recurve Bow",
+  "Guardian's Blade",
   "Kraken Slayer",
   "Mercury's Treads",
   "Blade of The Ruined King",
@@ -46,7 +45,6 @@
   "Experimental Hexplate",
   "Titanic Hydra",
   "Hextech Gunblade",
-  "Endless Hunger",
-  "Wit's End"
+  "Endless Hunger"
  ]
 }

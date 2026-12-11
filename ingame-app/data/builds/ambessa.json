@@ -19,20 +19,20 @@
  "fourth": [
   "Voltaic Cyclosword",
   "Lord Dominik's Regards",
-  "Spear of Shojin",
-  "Mortal Reminder"
+  "Infinity Edge",
+  "Spear of Shojin"
  ],
  "fifth": [
-  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
-  "Maw of Malmortius",
+  "Lord Dominik's Regards",
+  "Infinity Edge",
   "Spear of Shojin"
  ],
  "sixth": [
   "Axiom Arc",
   "Lord Dominik's Regards",
   "Voltaic Cyclosword",
-  "Maw of Malmortius"
+  "Spirit Visage"
  ],
  "pool": [
   "Long Sword",
@@ -43,9 +43,9 @@
   "Endless Hunger",
   "Voltaic Cyclosword",
   "Lord Dominik's Regards",
+  "Infinity Edge",
   "Spear of Shojin",
-  "Mortal Reminder",
-  "Maw of Malmortius",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Spirit Visage"
  ]
 }

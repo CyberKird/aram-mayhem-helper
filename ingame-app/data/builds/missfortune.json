@@ -16,22 +16,22 @@
   "Liandry's Torment"
  ],
  "fourth": [
-  "Archangel's Staff",
   "Shadowflame",
   "Horizon Focus",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Archangel's Staff"
  ],
  "fifth": [
+  "Shadowflame",
   "Horizon Focus",
   "Archangel's Staff",
-  "Shadowflame",
   "Lord Dominik's Regards"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Edge of Night",
   "Horizon Focus",
-  "Bloodthirster"
+  "Edge of Night",
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
@@ -39,12 +39,11 @@
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Liandry's Torment",
-  "Archangel's Staff",
   "Shadowflame",
   "Horizon Focus",
   "Lord Dominik's Regards",
+  "Archangel's Staff",
   "Banshee's Veil",
-  "Edge of Night",
-  "Bloodthirster"
+  "Edge of Night"
  ]
 }

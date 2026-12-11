@@ -12,12 +12,12 @@
  "core": [
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Bloodletter's Curse",
   "Shadowflame",
+  "Bloodletter's Curse",
   "Riftmaker",
   "Rylai's Crystal Scepter"
  ],
@@ -31,19 +31,18 @@
   "Shadowflame",
   "Void Staff",
   "Bloodletter's Curse",
-  "Archangel's Staff"
+  "Riftmaker"
  ],
  "pool": [
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
   "Liandry's Torment",
-  "Bloodletter's Curse",
+  "Rabadon's Deathcap",
   "Shadowflame",
+  "Bloodletter's Curse",
   "Riftmaker",
   "Rylai's Crystal Scepter",
-  "Void Staff",
-  "Archangel's Staff"
+  "Void Staff"
  ]
 }

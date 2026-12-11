@@ -13,38 +13,38 @@
  "core": [
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
-  "Ardent Censer",
-  "Whispering Circlet"
+  "Whispering Circlet",
+  "Staff of Flowing Water"
  ],
  "fourth": [
-  "Staff of Flowing Water",
   "Dawncore",
+  "Ardent Censer",
   "Echoes of Helia",
   "Redemption"
  ],
  "fifth": [
-  "Staff of Flowing Water",
   "Dawncore",
+  "Ardent Censer",
   "Echoes of Helia",
   "Redemption"
  ],
  "sixth": [
-  "Staff of Flowing Water",
-  "Dawncore",
   "Echoes of Helia",
-  "Mikael's Blessing"
+  "Dawncore",
+  "Redemption",
+  "Sword of Blossoming Dawn"
  ],
  "pool": [
   "Tear of the Goddess",
   "Bandleglass Mirror",
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
-  "Ardent Censer",
   "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
+  "Ardent Censer",
   "Echoes of Helia",
   "Redemption",
-  "Mikael's Blessing"
+  "Sword of Blossoming Dawn"
  ]
 }

@@ -19,20 +19,20 @@
  "fourth": [
   "Spear of Shojin",
   "Maw of Malmortius",
-  "Trinity Force",
-  "Spirit Visage"
- ],
- "fifth": [
-  "Spear of Shojin",
-  "Maw of Malmortius",
   "Spirit Visage",
   "Trinity Force"
  ],
- "sixth": [
-  "Overlord's Bloodmail",
+ "fifth": [
   "Spear of Shojin",
+  "Overlord's Bloodmail",
   "Maw of Malmortius",
-  "Sterak's Gage"
+  "Spirit Visage"
+ ],
+ "sixth": [
+  "Spear of Shojin",
+  "Spirit Visage",
+  "Overlord's Bloodmail",
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
@@ -43,9 +43,8 @@
   "Endless Hunger",
   "Spear of Shojin",
   "Maw of Malmortius",
-  "Trinity Force",
   "Spirit Visage",
-  "Overlord's Bloodmail",
-  "Sterak's Gage"
+  "Trinity Force",
+  "Overlord's Bloodmail"
  ]
 }

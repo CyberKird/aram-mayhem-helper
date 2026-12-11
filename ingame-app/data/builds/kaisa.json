@@ -12,8 +12,8 @@
  "core": [
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Statikk Shiv",
-  "Manamune"
+  "Manamune",
+  "Statikk Shiv"
  ],
  "fourth": [
   "Dusk and Dawn",
@@ -25,26 +25,25 @@
   "Stormsurge",
   "Dusk and Dawn",
   "Horizon Focus",
-  "Rabadon's Deathcap"
+  "Shadowflame"
  ],
  "sixth": [
   "Stormsurge",
-  "Horizon Focus",
   "Void Staff",
-  "Cryptbloom"
+  "Horizon Focus",
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Statikk Shiv",
   "Manamune",
+  "Statikk Shiv",
   "Dusk and Dawn",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Shadowflame",
   "Horizon Focus",
-  "Void Staff",
-  "Cryptbloom"
+  "Void Staff"
  ]
 }

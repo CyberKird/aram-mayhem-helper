@@ -7,46 +7,43 @@
   "Clarity"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
   "Luden's Echo",
   "Ionian Boots of Lucidity",
-  "Rabadon's Deathcap",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Winter's Approach",
   "Blackfire Torch",
-  "Cosmic Drive",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Cosmic Drive"
  ],
  "fifth": [
   "Winter's Approach",
   "Rod of Ages",
   "Blackfire Torch",
-  "Malignance"
+  "Cryptbloom"
  ],
  "sixth": [
   "Winter's Approach",
   "Rod of Ages",
   "Blackfire Torch",
-  "Banshee's Veil"
+  "Malignance"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Ionian Boots of Lucidity",
-  "Rabadon's Deathcap",
   "Archangel's Staff",
+  "Rabadon's Deathcap",
   "Winter's Approach",
   "Blackfire Torch",
-  "Cosmic Drive",
   "Cryptbloom",
+  "Cosmic Drive",
   "Rod of Ages",
-  "Malignance",
-  "Banshee's Veil"
+  "Malignance"
  ]
 }

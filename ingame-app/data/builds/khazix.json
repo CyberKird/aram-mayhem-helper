@@ -7,45 +7,42 @@
   "Mark"
  ],
  "starting": [
-  "Tear of the Goddess",
+  "Long Sword",
   "Serrated Dirk"
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
   "Lord Dominik's Regards",
-  "Manamune"
+  "Endless Hunger"
  ],
  "fourth": [
   "Death's Dance",
-  "Endless Hunger",
   "Infinity Edge",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Serylda's Grudge"
  ],
  "fifth": [
   "Death's Dance",
-  "Endless Hunger",
-  "Youmuu's Ghostblade",
-  "Infinity Edge"
+  "Serylda's Grudge",
+  "Infinity Edge",
+  "Youmuu's Ghostblade"
  ],
  "sixth": [
   "Death's Dance",
-  "Endless Hunger",
   "Youmuu's Ghostblade",
-  "Maw of Malmortius"
+  "Serylda's Grudge",
+  "Infinity Edge"
  ],
  "pool": [
-  "Tear of the Goddess",
+  "Long Sword",
   "Serrated Dirk",
   "Hubris",
-  "Mercury's Treads",
   "Lord Dominik's Regards",
-  "Manamune",
-  "Death's Dance",
   "Endless Hunger",
+  "Death's Dance",
   "Infinity Edge",
   "Voltaic Cyclosword",
-  "Youmuu's Ghostblade",
-  "Maw of Malmortius"
+  "Serylda's Grudge",
+  "Youmuu's Ghostblade"
  ]
 }

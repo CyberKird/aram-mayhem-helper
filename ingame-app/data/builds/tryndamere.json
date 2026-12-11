@@ -7,14 +7,14 @@
   "Mark"
  ],
  "starting": [
-  "Long Sword",
-  "Pickaxe"
+  "Dagger",
+  "Vampiric Scepter"
  ],
  "core": [
   "Blade of The Ruined King",
   "Berserker's Greaves",
-  "Phantom Dancer",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Phantom Dancer"
  ],
  "fourth": [
   "Lord Dominik's Regards",
@@ -24,8 +24,8 @@
  ],
  "fifth": [
   "Endless Hunger",
-  "Death's Dance",
   "Lord Dominik's Regards",
+  "Death's Dance",
   "Bloodthirster"
  ],
  "sixth": [
@@ -35,12 +35,12 @@
   "Experimental Hexplate"
  ],
  "pool": [
-  "Long Sword",
-  "Pickaxe",
+  "Dagger",
+  "Vampiric Scepter",
   "Blade of The Ruined King",
   "Berserker's Greaves",
-  "Phantom Dancer",
   "Infinity Edge",
+  "Phantom Dancer",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
   "The Collector",

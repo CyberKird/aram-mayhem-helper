@@ -12,38 +12,38 @@
  "core": [
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Lich Bane"
+  "Lich Bane",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
+  "Void Staff",
   "Shadowflame",
-  "Stormsurge",
-  "Nashor's Tooth",
-  "Guinsoo's Rageblade"
+  "Statikk Shiv",
+  "Nashor's Tooth"
  ],
  "fifth": [
   "Void Staff",
+  "Guinsoo's Rageblade",
   "Shadowflame",
-  "Stormsurge",
   "Nashor's Tooth"
  ],
  "sixth": [
   "Void Staff",
-  "Shadowflame",
+  "Stormsurge",
   "Nashor's Tooth",
-  "Terminus"
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
   "Lich Bane",
+  "Rabadon's Deathcap",
+  "Void Staff",
   "Shadowflame",
-  "Stormsurge",
+  "Statikk Shiv",
   "Nashor's Tooth",
   "Guinsoo's Rageblade",
-  "Void Staff",
-  "Terminus"
+  "Stormsurge"
  ]
 }

@@ -12,7 +12,7 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger"
  ],
@@ -29,23 +29,22 @@
   "Infinity Edge"
  ],
  "sixth": [
-  "Axiom Arc",
+  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
-  "Serylda's Grudge",
-  "Lord Dominik's Regards"
+  "Axiom Arc",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger",
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Maw of Malmortius",
   "Axiom Arc",
-  "Voltaic Cyclosword",
-  "Serylda's Grudge"
+  "Voltaic Cyclosword"
  ]
 }

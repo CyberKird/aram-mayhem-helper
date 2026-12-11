@@ -7,43 +7,47 @@
   "Mark"
  ],
  "starting": [
-  "Tiamat"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Experimental Hexplate",
-  "Boots of Swiftness",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
-  "Ravenous Hydra",
-  "Sterak's Gage",
   "Stridebreaker",
-  "Spirit Visage"
+  "Ravenous Hydra",
+  "Spirit Visage",
+  "Blade of The Ruined King"
  ],
  "fifth": [
-  "Maw of Malmortius",
-  "Sterak's Gage",
   "Overlord's Bloodmail",
-  "Spirit Visage"
+  "Sundered Sky",
+  "Spirit Visage",
+  "Sterak's Gage"
  ],
  "sixth": [
-  "Overlord's Bloodmail",
   "Maw of Malmortius",
+  "Overlord's Bloodmail",
   "Sterak's Gage",
   "Spirit Visage"
  ],
  "pool": [
-  "Tiamat",
+  "Long Sword",
+  "Guardian's Blade",
   "Experimental Hexplate",
-  "Boots of Swiftness",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger",
-  "Ravenous Hydra",
-  "Sterak's Gage",
   "Stridebreaker",
+  "Ravenous Hydra",
   "Spirit Visage",
-  "Maw of Malmortius",
-  "Overlord's Bloodmail"
+  "Blade of The Ruined King",
+  "Overlord's Bloodmail",
+  "Sundered Sky",
+  "Sterak's Gage",
+  "Maw of Malmortius"
  ]
 }

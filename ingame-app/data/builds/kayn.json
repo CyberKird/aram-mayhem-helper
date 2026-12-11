@@ -18,20 +18,20 @@
  ],
  "fourth": [
   "Lord Dominik's Regards",
+  "Axiom Arc",
   "Serylda's Grudge",
-  "Spear of Shojin",
-  "Axiom Arc"
+  "Voltaic Cyclosword"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Spear of Shojin",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Spear of Shojin"
  ],
  "sixth": [
   "Lord Dominik's Regards",
-  "Serylda's Grudge",
   "Spear of Shojin",
+  "Serylda's Grudge",
   "Axiom Arc"
  ],
  "pool": [
@@ -42,8 +42,9 @@
   "Death's Dance",
   "Endless Hunger",
   "Lord Dominik's Regards",
+  "Axiom Arc",
   "Serylda's Grudge",
-  "Spear of Shojin",
-  "Axiom Arc"
+  "Voltaic Cyclosword",
+  "Spear of Shojin"
  ]
 }

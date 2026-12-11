@@ -4,47 +4,47 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Ghost"
+  "Mark"
  ],
  "starting": [
   "Long Sword",
-  "Pickaxe"
+  "Guardian's Blade"
  ],
  "core": [
   "The Collector",
   "Berserker's Greaves",
   "Axiom Arc",
-  "Hubris"
+  "Infinity Edge"
  ],
  "fourth": [
+  "Hubris",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "Essence Reaver",
-  "Bloodthirster"
+  "Bloodthirster",
+  "Essence Reaver"
  ],
  "fifth": [
   "Endless Hunger",
+  "Hubris",
   "Lord Dominik's Regards",
-  "Hexoptics C44",
-  "Essence Reaver"
+  "Hexoptics C44"
  ],
  "sixth": [
   "Voltaic Cyclosword",
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards"
+  "Hubris"
  ],
  "pool": [
   "Long Sword",
-  "Pickaxe",
+  "Guardian's Blade",
   "The Collector",
   "Berserker's Greaves",
   "Axiom Arc",
+  "Infinity Edge",
   "Hubris",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "Essence Reaver",
   "Bloodthirster",
+  "Essence Reaver",
   "Endless Hunger",
   "Hexoptics C44",
   "Voltaic Cyclosword",

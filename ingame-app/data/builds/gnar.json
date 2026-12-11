@@ -12,39 +12,42 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
-  "Overlord's Bloodmail",
-  "Warmog's Armor"
+  "Mercury's Treads",
+  "Warmog's Armor",
+  "Overlord's Bloodmail"
  ],
  "fourth": [
   "Unending Despair",
-  "Jak'Sho, The Protean",
   "Kaenic Rookern",
-  "Sterak's Gage"
+  "Sterak's Gage",
+  "Wit's End"
  ],
  "fifth": [
   "Unending Despair",
+  "Sterak's Gage",
   "Jak'Sho, The Protean",
-  "Force of Nature",
-  "Sterak's Gage"
+  "Kaenic Rookern"
  ],
  "sixth": [
   "Jak'Sho, The Protean",
   "Force of Nature",
-  "Sterak's Gage",
-  "Kaenic Rookern"
+  "Death's Dance",
+  "Black Cleaver"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
-  "Overlord's Bloodmail",
+  "Mercury's Treads",
   "Warmog's Armor",
+  "Overlord's Bloodmail",
   "Unending Despair",
-  "Jak'Sho, The Protean",
   "Kaenic Rookern",
   "Sterak's Gage",
-  "Force of Nature"
+  "Wit's End",
+  "Jak'Sho, The Protean",
+  "Force of Nature",
+  "Death's Dance",
+  "Black Cleaver"
  ]
 }
