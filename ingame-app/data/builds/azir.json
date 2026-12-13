@@ -7,13 +7,13 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
-  "Recurve Bow",
-  "Amplifying Tome"
+  "Blasting Wand",
+  "Dagger",
+  "Glowing Mote"
  ],
  "core": [
   "Nashor's Tooth",
-  "Sorcerer's Shoes",
+  "Berserker's Greaves",
   "Rabadon's Deathcap",
   "Shadowflame"
  ],
@@ -25,22 +25,22 @@
  ],
  "fifth": [
   "Void Staff",
+  "Dusk and Dawn",
   "Zhonya's Hourglass",
-  "Riftmaker",
-  "Dusk and Dawn"
+  "Riftmaker"
  ],
  "sixth": [
   "Banshee's Veil",
   "Void Staff",
   "Zhonya's Hourglass",
-  "Dusk and Dawn"
+  "Archangel's Staff"
  ],
  "pool": [
-  "Boots",
-  "Recurve Bow",
-  "Amplifying Tome",
+  "Blasting Wand",
+  "Dagger",
+  "Glowing Mote",
   "Nashor's Tooth",
-  "Sorcerer's Shoes",
+  "Berserker's Greaves",
   "Rabadon's Deathcap",
   "Shadowflame",
   "Void Staff",
@@ -48,6 +48,7 @@
   "Zhonya's Hourglass",
   "Liandry's Torment",
   "Riftmaker",
-  "Banshee's Veil"
+  "Banshee's Veil",
+  "Archangel's Staff"
  ]
 }

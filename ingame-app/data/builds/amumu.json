@@ -14,25 +14,25 @@
   "Heartsteel",
   "Plated Steelcaps",
   "Unending Despair",
-  "Sunfire Aegis"
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Warmog's Armor",
+  "Riftmaker",
   "Abyssal Mask",
   "Winter's Approach",
-  "Jak'Sho, The Protean"
+  "Sunfire Aegis"
  ],
  "fifth": [
-  "Warmog's Armor",
-  "Hollow Radiance",
   "Riftmaker",
-  "Spirit Visage"
+  "Hollow Radiance",
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Riftmaker",
-  "Warmog's Armor",
+  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Winter's Approach"
  ],
  "pool": [
   "Giant's Belt",
@@ -40,13 +40,13 @@
   "Heartsteel",
   "Plated Steelcaps",
   "Unending Despair",
-  "Sunfire Aegis",
   "Warmog's Armor",
+  "Riftmaker",
   "Abyssal Mask",
   "Winter's Approach",
-  "Jak'Sho, The Protean",
+  "Sunfire Aegis",
   "Hollow Radiance",
-  "Riftmaker",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ]
 }

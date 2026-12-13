@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Pickaxe"
+  "Guardian's Blade"
  ],
  "core": [
   "The Collector",
@@ -32,11 +32,11 @@
   "Endless Hunger",
   "Death's Dance",
   "Immortal Shieldbow",
-  "Wit's End"
+  "Blade of The Ruined King"
  ],
  "pool": [
   "Long Sword",
-  "Pickaxe",
+  "Guardian's Blade",
   "The Collector",
   "Mercury's Treads",
   "Infinity Edge",
@@ -44,7 +44,6 @@
   "Endless Hunger",
   "Immortal Shieldbow",
   "Death's Dance",
-  "Blade of The Ruined King",
-  "Wit's End"
+  "Blade of The Ruined King"
  ]
 }

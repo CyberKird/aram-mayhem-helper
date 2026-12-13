@@ -12,39 +12,39 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Mercury's Treads",
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Sunfire Aegis",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Sunfire Aegis"
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Sunfire Aegis",
+  "Spirit Visage",
   "Hollow Radiance",
-  "Spirit Visage"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Overlord's Bloodmail",
-  "Spirit Visage",
+  "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Hollow Radiance"
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
-  "Warmog's Armor",
+  "Mercury's Treads",
   "Unending Despair",
+  "Warmog's Armor",
   "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Sunfire Aegis",
   "Spirit Visage",
+  "Sunfire Aegis",
   "Overlord's Bloodmail"
  ]
 }

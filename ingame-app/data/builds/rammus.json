@@ -20,19 +20,19 @@
   "Force of Nature",
   "Jak'Sho, The Protean",
   "Randuin's Omen",
-  "Thornmail"
+  "Sunfire Aegis"
  ],
  "fifth": [
-  "Jak'Sho, The Protean",
-  "Randuin's Omen",
   "Force of Nature",
-  "Thornmail"
- ],
- "sixth": [
   "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Thornmail",
-  "Force of Nature"
+  "Randuin's Omen"
+ ],
+ "sixth": [
+  "Jak'Sho, The Protean",
+  "Frozen Heart",
+  "Force of Nature",
+  "Thornmail"
  ],
  "pool": [
   "Giant's Belt",
@@ -44,7 +44,8 @@
   "Force of Nature",
   "Jak'Sho, The Protean",
   "Randuin's Omen",
-  "Thornmail",
-  "Frozen Heart"
+  "Sunfire Aegis",
+  "Frozen Heart",
+  "Thornmail"
  ]
 }

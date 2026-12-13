@@ -17,21 +17,21 @@
   "Unending Despair"
  ],
  "fourth": [
-  "Spirit Visage",
   "Overlord's Bloodmail",
+  "Sundered Sky",
   "Spear of Shojin",
-  "Sundered Sky"
+  "Iceborn Gauntlet"
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Iceborn Gauntlet",
   "Spirit Visage",
-  "Sundered Sky"
+  "Iceborn Gauntlet",
+  "Serylda's Grudge"
  ],
  "sixth": [
-  "Sundered Sky",
+  "Overlord's Bloodmail",
+  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Thornmail",
   "Spear of Shojin"
  ],
  "pool": [
@@ -41,12 +41,12 @@
   "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair",
-  "Spirit Visage",
   "Overlord's Bloodmail",
-  "Spear of Shojin",
   "Sundered Sky",
+  "Spear of Shojin",
   "Iceborn Gauntlet",
-  "Jak'Sho, The Protean",
-  "Thornmail"
+  "Spirit Visage",
+  "Serylda's Grudge",
+  "Jak'Sho, The Protean"
  ]
 }

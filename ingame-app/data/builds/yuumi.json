@@ -18,20 +18,20 @@
  "fourth": [
   "Staff of Flowing Water",
   "Ardent Censer",
-  "Mikael's Blessing",
-  "Knight's Vow"
+  "Knight's Vow",
+  "Mikael's Blessing"
  ],
  "fifth": [
   "Staff of Flowing Water",
   "Ardent Censer",
-  "Knight's Vow",
-  "Redemption"
+  "Shurelya's Battlesong",
+  "Knight's Vow"
  ],
  "sixth": [
   "Staff of Flowing Water",
   "Mikael's Blessing",
-  "Shurelya's Battlesong",
-  "Redemption"
+  "Redemption",
+  "Ardent Censer"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -41,9 +41,9 @@
   "Dawncore",
   "Staff of Flowing Water",
   "Ardent Censer",
-  "Mikael's Blessing",
   "Knight's Vow",
-  "Redemption",
-  "Shurelya's Battlesong"
+  "Mikael's Blessing",
+  "Shurelya's Battlesong",
+  "Redemption"
  ]
 }

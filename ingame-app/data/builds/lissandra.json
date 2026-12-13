@@ -12,37 +12,37 @@
  "core": [
   "Malignance",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Zhonya's Hourglass"
  ],
  "fifth": [
   "Stormsurge",
-  "Zhonya's Hourglass",
   "Cryptbloom",
-  "Void Staff"
+  "Void Staff",
+  "Zhonya's Hourglass"
  ],
  "sixth": [
-  "Zhonya's Hourglass",
+  "Stormsurge",
   "Void Staff",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Zhonya's Hourglass"
  ],
  "pool": [
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Stormsurge",
   "Void Staff",
-  "Zhonya's Hourglass",
   "Cryptbloom",
+  "Zhonya's Hourglass",
   "Banshee's Veil"
  ]
 }

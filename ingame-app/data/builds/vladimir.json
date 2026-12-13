@@ -12,9 +12,9 @@
  ],
  "core": [
   "Heartsteel",
-  "Ionian Boots of Lucidity",
-  "Riftmaker",
-  "Warmog's Armor"
+  "Mercury's Treads",
+  "Warmog's Armor",
+  "Riftmaker"
  ],
  "fourth": [
   "Overlord's Bloodmail",
@@ -29,23 +29,24 @@
   "Shadowflame"
  ],
  "sixth": [
-  "Cosmic Drive",
   "Stormsurge",
-  "Shadowflame",
+  "Cosmic Drive",
+  "Spirit Visage",
   "Void Staff"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Ionian Boots of Lucidity",
-  "Riftmaker",
+  "Mercury's Treads",
   "Warmog's Armor",
+  "Riftmaker",
   "Overlord's Bloodmail",
   "Void Staff",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Shadowflame",
-  "Cosmic Drive"
+  "Cosmic Drive",
+  "Spirit Visage"
  ]
 }

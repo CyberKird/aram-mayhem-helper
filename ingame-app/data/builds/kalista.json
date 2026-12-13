@@ -4,48 +4,52 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Ghost"
+  "Cleanse"
  ],
  "starting": [
+  "Pickaxe",
   "Dagger",
-  "Vampiric Scepter"
+  "Dagger"
  ],
  "core": [
-  "Blade of The Ruined King",
+  "Statikk Shiv",
   "Berserker's Greaves",
-  "Runaan's Hurricane",
-  "Guinsoo's Rageblade"
+  "Guinsoo's Rageblade",
+  "Terminus"
  ],
  "fourth": [
-  "Terminus",
+  "Runaan's Hurricane",
   "Wit's End",
-  "Jak'Sho, The Protean",
-  "Infinity Edge"
+  "Blade of The Ruined King",
+  "The Collector"
  ],
  "fifth": [
-  "Terminus",
-  "Wit's End",
   "Jak'Sho, The Protean",
-  "Kraken Slayer"
+  "Wit's End",
+  "Lord Dominik's Regards",
+  "Infinity Edge"
  ],
  "sixth": [
-  "Terminus",
   "Jak'Sho, The Protean",
-  "Lord Dominik's Regards",
-  "Wit's End"
+  "Wit's End",
+  "Bloodthirster",
+  "Kraken Slayer"
  ],
  "pool": [
+  "Pickaxe",
   "Dagger",
-  "Vampiric Scepter",
-  "Blade of The Ruined King",
+  "Statikk Shiv",
   "Berserker's Greaves",
-  "Runaan's Hurricane",
   "Guinsoo's Rageblade",
   "Terminus",
+  "Runaan's Hurricane",
   "Wit's End",
+  "Blade of The Ruined King",
+  "The Collector",
   "Jak'Sho, The Protean",
+  "Lord Dominik's Regards",
   "Infinity Edge",
-  "Kraken Slayer",
-  "Lord Dominik's Regards"
+  "Bloodthirster",
+  "Kraken Slayer"
  ]
 }

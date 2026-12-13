@@ -12,8 +12,8 @@
  "core": [
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Stormsurge",
@@ -22,8 +22,8 @@
   "Void Staff"
  ],
  "fifth": [
-  "Shadowflame",
   "Stormsurge",
+  "Shadowflame",
   "Archangel's Staff",
   "Void Staff"
  ],
@@ -31,18 +31,19 @@
   "Stormsurge",
   "Banshee's Veil",
   "Shadowflame",
-  "Void Staff"
+  "Cryptbloom"
  ],
  "pool": [
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
   "Liandry's Torment",
+  "Rabadon's Deathcap",
   "Stormsurge",
   "Shadowflame",
   "Archangel's Staff",
   "Void Staff",
-  "Banshee's Veil"
+  "Banshee's Veil",
+  "Cryptbloom"
  ]
 }

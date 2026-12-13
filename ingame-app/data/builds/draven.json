@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Mark"
+  "Ghost"
  ],
  "starting": [
   "Long Sword",
@@ -19,8 +19,8 @@
  "fourth": [
   "Hubris",
   "Lord Dominik's Regards",
-  "Bloodthirster",
-  "Essence Reaver"
+  "Essence Reaver",
+  "Bloodthirster"
  ],
  "fifth": [
   "Endless Hunger",
@@ -43,8 +43,8 @@
   "Infinity Edge",
   "Hubris",
   "Lord Dominik's Regards",
-  "Bloodthirster",
   "Essence Reaver",
+  "Bloodthirster",
   "Endless Hunger",
   "Hexoptics C44",
   "Voltaic Cyclosword",

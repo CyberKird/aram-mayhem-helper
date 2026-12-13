@@ -10,40 +10,41 @@
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Stormsurge",
-  "Archangel's Staff",
   "Void Staff",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Liandry's Torment"
  ],
  "fifth": [
   "Stormsurge",
-  "Void Staff",
   "Archangel's Staff",
-  "Zhonya's Hourglass"
+  "Void Staff",
+  "Cryptbloom"
  ],
  "sixth": [
   "Cryptbloom",
-  "Void Staff",
-  "Malignance",
+  "Stormsurge",
+  "Banshee's Veil",
   "Zhonya's Hourglass"
  ],
  "pool": [
   "Lost Chapter",
-  "Blackfire Torch",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Stormsurge",
-  "Archangel's Staff",
   "Void Staff",
   "Zhonya's Hourglass",
+  "Liandry's Torment",
+  "Archangel's Staff",
   "Cryptbloom",
-  "Malignance"
+  "Banshee's Veil"
  ]
 }

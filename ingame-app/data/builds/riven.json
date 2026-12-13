@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
   "Spear of Shojin",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Mortal Reminder"
  ],
  "fifth": [
-  "Spear of Shojin",
-  "Lord Dominik's Regards",
   "Infinity Edge",
-  "Maw of Malmortius"
+  "Lord Dominik's Regards",
+  "Maw of Malmortius",
+  "Spear of Shojin"
  ],
  "sixth": [
   "Axiom Arc",
-  "Sundered Sky",
   "Lord Dominik's Regards",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
@@ -42,11 +42,11 @@
   "Death's Dance",
   "Endless Hunger",
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
   "Spear of Shojin",
   "Infinity Edge",
+  "Mortal Reminder",
+  "Maw of Malmortius",
   "Axiom Arc",
-  "Sundered Sky",
   "Spirit Visage"
  ]
 }

@@ -7,7 +7,6 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -17,32 +16,31 @@
   "Shadowflame"
  ],
  "fourth": [
-  "Lich Bane",
   "Warmog's Armor",
+  "Lich Bane",
   "Void Staff",
   "Stormsurge"
  ],
  "fifth": [
   "Lich Bane",
   "Stormsurge",
-  "Malignance",
-  "Void Staff"
+  "Void Staff",
+  "Malignance"
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Lich Bane",
+  "Void Staff",
   "Malignance"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Lich Bane",
   "Warmog's Armor",
+  "Lich Bane",
   "Void Staff",
   "Stormsurge",
   "Malignance"

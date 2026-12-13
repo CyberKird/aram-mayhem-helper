@@ -8,11 +8,11 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
-  "Mercury's Treads",
+  "Berserker's Greaves",
   "Infinity Edge",
   "Lord Dominik's Regards"
  ],
@@ -25,8 +25,8 @@
  "fifth": [
   "Endless Hunger",
   "Death's Dance",
-  "Terminus",
-  "Experimental Hexplate"
+  "Experimental Hexplate",
+  "Terminus"
  ],
  "sixth": [
   "Endless Hunger",
@@ -36,9 +36,9 @@
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
+  "Pickaxe",
   "The Collector",
-  "Mercury's Treads",
+  "Berserker's Greaves",
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Endless Hunger",

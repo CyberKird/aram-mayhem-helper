@@ -19,7 +19,7 @@
   "Shadowflame",
   "Bloodletter's Curse",
   "Riftmaker",
-  "Rylai's Crystal Scepter"
+  "Cosmic Drive"
  ],
  "fifth": [
   "Shadowflame",
@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Shadowflame",
+  "Archangel's Staff",
   "Void Staff",
-  "Bloodletter's Curse",
-  "Riftmaker"
+  "Bloodletter's Curse"
  ],
  "pool": [
   "Lost Chapter",
@@ -42,7 +42,8 @@
   "Shadowflame",
   "Bloodletter's Curse",
   "Riftmaker",
-  "Rylai's Crystal Scepter",
-  "Void Staff"
+  "Cosmic Drive",
+  "Void Staff",
+  "Archangel's Staff"
  ]
 }

@@ -7,9 +7,9 @@
   "Ghost"
  ],
  "starting": [
-  "Blasting Wand",
-  "Refillable Potion",
-  "Tear of the Goddess"
+  "Health Potion",
+  "Health Potion",
+  "Catalyst of Aeons"
  ],
  "core": [
   "Rod of Ages",
@@ -19,33 +19,32 @@
  ],
  "fourth": [
   "Shadowflame",
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Warmog's Armor"
  ],
  "fifth": [
   "Shadowflame",
   "Stormsurge",
-  "Void Staff",
-  "Warmog's Armor"
+  "Banshee's Veil",
+  "Void Staff"
  ],
  "sixth": [
   "Shadowflame",
-  "Void Staff",
+  "Stormsurge",
   "Banshee's Veil",
-  "Stormsurge"
+  "Void Staff"
  ],
  "pool": [
-  "Blasting Wand",
-  "Refillable Potion",
-  "Tear of the Goddess",
+  "Health Potion",
+  "Catalyst of Aeons",
   "Rod of Ages",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Warmog's Armor",
   "Banshee's Veil"
  ]

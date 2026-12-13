@@ -24,15 +24,15 @@
  ],
  "fifth": [
   "Archangel's Staff",
-  "Stormsurge",
   "Rabadon's Deathcap",
+  "Stormsurge",
   "Rylai's Crystal Scepter"
  ],
  "sixth": [
-  "Void Staff",
-  "Zhonya's Hourglass",
+  "Cryptbloom",
   "Stormsurge",
-  "Rabadon's Deathcap"
+  "Zhonya's Hourglass",
+  "Void Staff"
  ],
  "pool": [
   "Refillable Potion",
@@ -46,6 +46,7 @@
   "Stormsurge",
   "Void Staff",
   "Archangel's Staff",
+  "Cryptbloom",
   "Zhonya's Hourglass"
  ]
 }

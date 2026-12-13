@@ -17,21 +17,21 @@
  ],
  "fourth": [
   "Stormsurge",
-  "Malignance",
   "Archangel's Staff",
+  "Malignance",
   "Void Staff"
  ],
  "fifth": [
   "Archangel's Staff",
-  "Stormsurge",
   "Horizon Focus",
+  "Stormsurge",
   "Void Staff"
  ],
  "sixth": [
+  "Banshee's Veil",
+  "Cryptbloom",
   "Stormsurge",
-  "Horizon Focus",
-  "Void Staff",
-  "Banshee's Veil"
+  "Horizon Focus"
  ],
  "pool": [
   "Lost Chapter",
@@ -40,10 +40,11 @@
   "Rabadon's Deathcap",
   "Shadowflame",
   "Stormsurge",
-  "Malignance",
   "Archangel's Staff",
+  "Malignance",
   "Void Staff",
   "Horizon Focus",
-  "Banshee's Veil"
+  "Banshee's Veil",
+  "Cryptbloom"
  ]
 }

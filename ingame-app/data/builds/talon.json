@@ -8,10 +8,11 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Guardian's Blade"
  ],
  "core": [
   "Hubris",
+  "Mercury's Treads",
   "Endless Hunger",
   "Lord Dominik's Regards"
  ],
@@ -22,8 +23,8 @@
   "Axiom Arc"
  ],
  "fifth": [
-  "Youmuu's Ghostblade",
   "Death's Dance",
+  "Youmuu's Ghostblade",
   "Infinity Edge",
   "Serylda's Grudge"
  ],
@@ -35,8 +36,9 @@
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
+  "Guardian's Blade",
   "Hubris",
+  "Mercury's Treads",
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Death's Dance",

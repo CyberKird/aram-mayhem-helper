@@ -7,45 +7,44 @@
   "Mark"
  ],
  "starting": [
-  "Boots",
-  "Phage"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Stridebreaker",
   "Berserker's Greaves",
   "Phantom Dancer",
-  "Lord Dominik's Regards"
+  "Infinity Edge"
  ],
  "fourth": [
   "Overlord's Bloodmail",
-  "Infinity Edge",
-  "Death's Dance",
-  "Unending Despair"
+  "Lord Dominik's Regards",
+  "Unending Despair",
+  "Death's Dance"
  ],
  "fifth": [
   "Endless Hunger",
+  "Lord Dominik's Regards",
   "Overlord's Bloodmail",
-  "Infinity Edge",
   "Death's Dance"
  ],
  "sixth": [
-  "Death's Dance",
   "Endless Hunger",
-  "Overlord's Bloodmail",
-  "The Collector"
+  "Lord Dominik's Regards",
+  "Death's Dance",
+  "Overlord's Bloodmail"
  ],
  "pool": [
-  "Boots",
-  "Phage",
+  "Long Sword",
+  "Guardian's Blade",
   "Stridebreaker",
   "Berserker's Greaves",
   "Phantom Dancer",
-  "Lord Dominik's Regards",
-  "Overlord's Bloodmail",
   "Infinity Edge",
-  "Death's Dance",
+  "Overlord's Bloodmail",
+  "Lord Dominik's Regards",
   "Unending Despair",
-  "Endless Hunger",
-  "The Collector"
+  "Death's Dance",
+  "Endless Hunger"
  ]
 }

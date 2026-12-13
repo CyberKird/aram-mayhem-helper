@@ -16,22 +16,22 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Void Staff",
   "Shadowflame",
-  "Statikk Shiv",
-  "Nashor's Tooth"
+  "Void Staff",
+  "Nashor's Tooth",
+  "Stormsurge"
  ],
  "fifth": [
   "Void Staff",
-  "Guinsoo's Rageblade",
   "Shadowflame",
-  "Nashor's Tooth"
+  "Nashor's Tooth",
+  "Guinsoo's Rageblade"
  ],
  "sixth": [
   "Void Staff",
+  "Shadowflame",
   "Stormsurge",
-  "Nashor's Tooth",
-  "Shadowflame"
+  "Guinsoo's Rageblade"
  ],
  "pool": [
   "Lost Chapter",
@@ -39,11 +39,10 @@
   "Sorcerer's Shoes",
   "Lich Bane",
   "Rabadon's Deathcap",
-  "Void Staff",
   "Shadowflame",
-  "Statikk Shiv",
+  "Void Staff",
   "Nashor's Tooth",
-  "Guinsoo's Rageblade",
-  "Stormsurge"
+  "Stormsurge",
+  "Guinsoo's Rageblade"
  ]
 }

@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Guardian's Blade"
  ],
  "core": [
   "Hubris",
@@ -31,12 +31,12 @@
  "sixth": [
   "Death's Dance",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "Serylda's Grudge"
+  "Maw of Malmortius",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
+  "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
   "Axiom Arc",
@@ -45,6 +45,6 @@
   "Lord Dominik's Regards",
   "Infinity Edge",
   "Voltaic Cyclosword",
-  "Serylda's Grudge"
+  "Maw of Malmortius"
  ]
 }

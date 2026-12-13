@@ -24,14 +24,14 @@
  "fifth": [
   "Lich Bane",
   "Stormsurge",
-  "Void Staff",
+  "Archangel's Staff",
   "Cryptbloom"
  ],
  "sixth": [
   "Lich Bane",
-  "Banshee's Veil",
-  "Void Staff",
-  "Stormsurge"
+  "Horizon Focus",
+  "Stormsurge",
+  "Banshee's Veil"
  ],
  "pool": [
   "Lost Chapter",
@@ -44,6 +44,7 @@
   "Archangel's Staff",
   "Void Staff",
   "Cryptbloom",
+  "Horizon Focus",
   "Banshee's Veil"
  ]
 }

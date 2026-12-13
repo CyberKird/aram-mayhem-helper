@@ -17,20 +17,20 @@
  ],
  "fourth": [
   "Stormsurge",
-  "Rylai's Crystal Scepter",
   "Void Staff",
+  "Rylai's Crystal Scepter",
   "Liandry's Torment"
  ],
  "fifth": [
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Rylai's Crystal Scepter",
   "Zhonya's Hourglass"
  ],
  "sixth": [
   "Stormsurge",
   "Void Staff",
-  "Blackfire Torch",
+  "Banshee's Veil",
   "Zhonya's Hourglass"
  ],
  "pool": [
@@ -40,10 +40,10 @@
   "Rabadon's Deathcap",
   "Shadowflame",
   "Stormsurge",
-  "Rylai's Crystal Scepter",
   "Void Staff",
+  "Rylai's Crystal Scepter",
   "Liandry's Torment",
   "Zhonya's Hourglass",
-  "Blackfire Torch"
+  "Banshee's Veil"
  ]
 }

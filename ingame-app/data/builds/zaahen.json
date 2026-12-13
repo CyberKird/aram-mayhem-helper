@@ -12,21 +12,21 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
   "Overlord's Bloodmail",
-  "Trinity Force",
   "Spear of Shojin",
-  "Sundered Sky"
+  "Lord Dominik's Regards",
+  "Trinity Force"
  ],
  "fifth": [
   "Overlord's Bloodmail",
+  "Lord Dominik's Regards",
   "Spirit Visage",
-  "Sterak's Gage",
-  "Lord Dominik's Regards"
+  "Sterak's Gage"
  ],
  "sixth": [
   "Overlord's Bloodmail",
@@ -38,15 +38,14 @@
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger",
   "Overlord's Bloodmail",
-  "Trinity Force",
   "Spear of Shojin",
-  "Sundered Sky",
+  "Lord Dominik's Regards",
+  "Trinity Force",
   "Spirit Visage",
-  "Sterak's Gage",
-  "Lord Dominik's Regards"
+  "Sterak's Gage"
  ]
 }

@@ -17,22 +17,22 @@
   "Unending Despair"
  ],
  "fourth": [
-  "Winter's Approach",
   "Frozen Heart",
-  "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Winter's Approach",
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
   "Jak'Sho, The Protean",
   "Archangel's Staff",
-  "Frozen Heart",
-  "Shadowflame"
+  "Spirit Visage",
+  "Frozen Heart"
  ],
  "sixth": [
   "Zhonya's Hourglass",
+  "Archangel's Staff",
   "Void Staff",
-  "Stormsurge",
-  "Archangel's Staff"
+  "Frozen Heart"
  ],
  "pool": [
   "Giant's Belt",
@@ -41,14 +41,12 @@
   "Mercury's Treads",
   "Warmog's Armor",
   "Unending Despair",
-  "Winter's Approach",
   "Frozen Heart",
-  "Jak'Sho, The Protean",
+  "Winter's Approach",
   "Spirit Visage",
+  "Jak'Sho, The Protean",
   "Archangel's Staff",
-  "Shadowflame",
   "Zhonya's Hourglass",
-  "Void Staff",
-  "Stormsurge"
+  "Void Staff"
  ]
 }

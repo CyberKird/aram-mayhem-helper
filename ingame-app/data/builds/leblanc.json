@@ -23,15 +23,15 @@
  ],
  "fifth": [
   "Banshee's Veil",
-  "Void Staff",
   "Cryptbloom",
+  "Void Staff",
   "Shadowflame"
  ],
  "sixth": [
-  "Void Staff",
   "Banshee's Veil",
-  "Zhonya's Hourglass",
-  "Malignance"
+  "Cryptbloom",
+  "Void Staff",
+  "Zhonya's Hourglass"
  ],
  "pool": [
   "Refillable Potion",
@@ -44,7 +44,6 @@
   "Void Staff",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom",
-  "Malignance"
+  "Cryptbloom"
  ]
 }

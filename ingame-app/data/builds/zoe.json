@@ -16,21 +16,21 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Shadowflame",
   "Lich Bane",
-  "Zhonya's Hourglass",
+  "Shadowflame",
+  "Horizon Focus",
   "Void Staff"
  ],
  "fifth": [
   "Lich Bane",
+  "Shadowflame",
   "Cryptbloom",
-  "Void Staff",
-  "Shadowflame"
+  "Horizon Focus"
  ],
  "sixth": [
-  "Cryptbloom",
-  "Void Staff",
   "Lich Bane",
+  "Cryptbloom",
+  "Shadowflame",
   "Horizon Focus"
  ],
  "pool": [
@@ -39,11 +39,10 @@
   "Sorcerer's Shoes",
   "Stormsurge",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Lich Bane",
-  "Zhonya's Hourglass",
+  "Shadowflame",
+  "Horizon Focus",
   "Void Staff",
-  "Cryptbloom",
-  "Horizon Focus"
+  "Cryptbloom"
  ]
 }

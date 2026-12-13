@@ -8,10 +8,11 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Caulfield's Warhammer"
  ],
  "core": [
   "Hubris",
+  "Mercury's Treads",
   "Lord Dominik's Regards",
   "Endless Hunger"
  ],
@@ -19,30 +20,33 @@
   "Death's Dance",
   "Infinity Edge",
   "Voltaic Cyclosword",
-  "Serylda's Grudge"
+  "The Collector"
  ],
  "fifth": [
   "Death's Dance",
-  "Serylda's Grudge",
+  "Youmuu's Ghostblade",
   "Infinity Edge",
-  "Youmuu's Ghostblade"
+  "Voltaic Cyclosword"
  ],
  "sixth": [
   "Death's Dance",
   "Youmuu's Ghostblade",
   "Serylda's Grudge",
-  "Infinity Edge"
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
+  "Caulfield's Warhammer",
   "Hubris",
+  "Mercury's Treads",
   "Lord Dominik's Regards",
   "Endless Hunger",
   "Death's Dance",
   "Infinity Edge",
   "Voltaic Cyclosword",
+  "The Collector",
+  "Youmuu's Ghostblade",
   "Serylda's Grudge",
-  "Youmuu's Ghostblade"
+  "Maw of Malmortius"
  ]
 }

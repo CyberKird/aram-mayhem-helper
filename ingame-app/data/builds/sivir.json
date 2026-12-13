@@ -18,8 +18,8 @@
  "fourth": [
   "Navori Flickerblade",
   "Bloodthirster",
-  "Mortal Reminder",
-  "The Collector"
+  "The Collector",
+  "Mortal Reminder"
  ],
  "fifth": [
   "Bloodthirster",
@@ -30,7 +30,7 @@
  "sixth": [
   "Bloodthirster",
   "Phantom Dancer",
-  "Blade of The Ruined King",
+  "Statikk Shiv",
   "Kraken Slayer"
  ],
  "pool": [
@@ -41,10 +41,10 @@
   "Lord Dominik's Regards",
   "Navori Flickerblade",
   "Bloodthirster",
-  "Mortal Reminder",
   "The Collector",
+  "Mortal Reminder",
   "Phantom Dancer",
-  "Blade of The Ruined King",
+  "Statikk Shiv",
   "Kraken Slayer"
  ]
 }

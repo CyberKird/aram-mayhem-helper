@@ -12,42 +12,41 @@
  ],
  "core": [
   "Experimental Hexplate",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
-  "Stridebreaker",
   "Ravenous Hydra",
-  "Spirit Visage",
+  "Stridebreaker",
+  "Sterak's Gage",
   "Blade of The Ruined King"
  ],
  "fifth": [
+  "Maw of Malmortius",
+  "Sterak's Gage",
   "Overlord's Bloodmail",
-  "Sundered Sky",
-  "Spirit Visage",
-  "Sterak's Gage"
+  "Spirit Visage"
  ],
  "sixth": [
-  "Maw of Malmortius",
-  "Overlord's Bloodmail",
   "Sterak's Gage",
+  "Overlord's Bloodmail",
+  "Maw of Malmortius",
   "Spirit Visage"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Experimental Hexplate",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger",
-  "Stridebreaker",
   "Ravenous Hydra",
-  "Spirit Visage",
-  "Blade of The Ruined King",
-  "Overlord's Bloodmail",
-  "Sundered Sky",
+  "Stridebreaker",
   "Sterak's Gage",
-  "Maw of Malmortius"
+  "Blade of The Ruined King",
+  "Maw of Malmortius",
+  "Overlord's Bloodmail",
+  "Spirit Visage"
  ]
 }

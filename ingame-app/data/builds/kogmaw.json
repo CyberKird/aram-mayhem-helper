@@ -7,44 +7,47 @@
   "Ghost"
  ],
  "starting": [
-  "Lost Chapter"
+  "Amplifying Tome",
+  "Amplifying Tome",
+  "Tear of the Goddess"
  ],
  "core": [
-  "Blackfire Torch",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Liandry's Torment",
-  "Malignance"
- ],
- "fourth": [
-  "Rabadon's Deathcap",
-  "Guinsoo's Rageblade",
-  "Runaan's Hurricane",
-  "Terminus"
- ],
- "fifth": [
-  "Rabadon's Deathcap",
-  "Terminus",
-  "Wit's End",
-  "Kraken Slayer"
- ],
- "sixth": [
   "Shadowflame",
-  "Terminus",
-  "Wit's End",
   "Rabadon's Deathcap"
  ],
- "pool": [
-  "Lost Chapter",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
-  "Liandry's Torment",
-  "Malignance",
-  "Rabadon's Deathcap",
+ "fourth": [
   "Guinsoo's Rageblade",
+  "Terminus",
   "Runaan's Hurricane",
+  "Archangel's Staff"
+ ],
+ "fifth": [
+  "Terminus",
+  "Archangel's Staff",
+  "Kraken Slayer",
+  "Void Staff"
+ ],
+ "sixth": [
   "Terminus",
   "Wit's End",
+  "Void Staff",
+  "Archangel's Staff"
+ ],
+ "pool": [
+  "Amplifying Tome",
+  "Tear of the Goddess",
+  "Luden's Echo",
+  "Sorcerer's Shoes",
+  "Shadowflame",
+  "Rabadon's Deathcap",
+  "Guinsoo's Rageblade",
+  "Terminus",
+  "Runaan's Hurricane",
+  "Archangel's Staff",
   "Kraken Slayer",
-  "Shadowflame"
+  "Void Staff",
+  "Wit's End"
  ]
 }

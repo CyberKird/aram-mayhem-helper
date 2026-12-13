@@ -4,11 +4,12 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Ghost"
+  "Heal"
  ],
  "starting": [
+  "Ruby Crystal",
   "Tear of the Goddess",
-  "Bandleglass Mirror"
+  "Forbidden Idol"
  ],
  "core": [
   "Moonstone Renewer",
@@ -17,35 +18,36 @@
   "Ardent Censer"
  ],
  "fourth": [
-  "Staff of Flowing Water",
   "Dawncore",
+  "Staff of Flowing Water",
   "Rabadon's Deathcap",
-  "Redemption"
+  "Archangel's Staff"
  ],
  "fifth": [
   "Dawncore",
   "Staff of Flowing Water",
-  "Shurelya's Battlesong",
-  "Redemption"
+  "Archangel's Staff",
+  "Rabadon's Deathcap"
  ],
  "sixth": [
   "Dawncore",
   "Staff of Flowing Water",
   "Redemption",
-  "Imperial Mandate"
+  "Shurelya's Battlesong"
  ],
  "pool": [
+  "Ruby Crystal",
   "Tear of the Goddess",
-  "Bandleglass Mirror",
+  "Forbidden Idol",
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
   "Ardent Censer",
-  "Staff of Flowing Water",
   "Dawncore",
+  "Staff of Flowing Water",
   "Rabadon's Deathcap",
+  "Archangel's Staff",
   "Redemption",
-  "Shurelya's Battlesong",
-  "Imperial Mandate"
+  "Shurelya's Battlesong"
  ]
 }

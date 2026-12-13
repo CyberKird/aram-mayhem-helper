@@ -7,7 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "Blasting Wand",
+  "Boots",
+  "Recurve Bow",
   "Amplifying Tome"
  ],
  "core": [
@@ -19,23 +20,24 @@
  "fourth": [
   "Shadowflame",
   "Statikk Shiv",
-  "Terminus",
-  "Guinsoo's Rageblade"
+  "Guinsoo's Rageblade",
+  "Terminus"
  ],
  "fifth": [
   "Shadowflame",
   "Void Staff",
-  "Riftmaker",
-  "Statikk Shiv"
- ],
- "sixth": [
-  "Void Staff",
-  "Hextech Gunblade",
   "Statikk Shiv",
   "Riftmaker"
  ],
+ "sixth": [
+  "Void Staff",
+  "Statikk Shiv",
+  "Hextech Gunblade",
+  "Shadowflame"
+ ],
  "pool": [
-  "Blasting Wand",
+  "Boots",
+  "Recurve Bow",
   "Amplifying Tome",
   "Nashor's Tooth",
   "Berserker's Greaves",
@@ -43,8 +45,8 @@
   "Dusk and Dawn",
   "Shadowflame",
   "Statikk Shiv",
-  "Terminus",
   "Guinsoo's Rageblade",
+  "Terminus",
   "Void Staff",
   "Riftmaker",
   "Hextech Gunblade"

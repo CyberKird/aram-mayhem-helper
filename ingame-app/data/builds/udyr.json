@@ -23,15 +23,15 @@
  ],
  "fifth": [
   "Stormsurge",
-  "Infinity Edge",
   "Void Staff",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Infinity Edge"
  ],
  "sixth": [
   "Void Staff",
-  "Dusk and Dawn",
-  "Blackfire Torch",
-  "Stormsurge"
+  "Stormsurge",
+  "Malignance",
+  "Blackfire Torch"
  ],
  "pool": [
   "Needlessly Large Rod",
@@ -43,7 +43,7 @@
   "Void Staff",
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Dusk and Dawn",
+  "Malignance",
   "Blackfire Torch"
  ]
 }

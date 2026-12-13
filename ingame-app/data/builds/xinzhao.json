@@ -8,8 +8,7 @@
  ],
  "starting": [
   "Dagger",
-  "Dagger",
-  "Aether Wisp"
+  "Guardian's Blade"
  ],
  "core": [
   "Statikk Shiv",
@@ -19,33 +18,33 @@
  ],
  "fourth": [
   "Nashor's Tooth",
-  "Spirit Visage",
+  "Rabadon's Deathcap",
   "Riftmaker",
-  "Rabadon's Deathcap"
+  "Spirit Visage"
  ],
  "fifth": [
   "Nashor's Tooth",
   "Rabadon's Deathcap",
-  "Spirit Visage",
-  "Endless Hunger"
+  "Riftmaker",
+  "Spirit Visage"
  ],
  "sixth": [
-  "Nashor's Tooth",
   "Riftmaker",
+  "Nashor's Tooth",
   "Rabadon's Deathcap",
-  "Spirit Visage"
+  "Jak'Sho, The Protean"
  ],
  "pool": [
   "Dagger",
-  "Aether Wisp",
+  "Guardian's Blade",
   "Statikk Shiv",
   "Mercury's Treads",
   "Dusk and Dawn",
   "Death's Dance",
   "Nashor's Tooth",
-  "Spirit Visage",
-  "Riftmaker",
   "Rabadon's Deathcap",
-  "Endless Hunger"
+  "Riftmaker",
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ]
 }

@@ -7,9 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Health Potion",
-  "Health Potion",
-  "Haunting Guise"
+  "Amplifying Tome",
+  "Fated Ashes"
  ],
  "core": [
   "Liandry's Torment",
@@ -27,17 +26,17 @@
   "Stormsurge",
   "Riftmaker",
   "Void Staff",
-  "Malignance"
+  "Bloodletter's Curse"
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Riftmaker",
-  "Bloodletter's Curse"
+  "Void Staff",
+  "Malignance"
  ],
  "pool": [
-  "Health Potion",
-  "Haunting Guise",
+  "Amplifying Tome",
+  "Fated Ashes",
   "Liandry's Torment",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",

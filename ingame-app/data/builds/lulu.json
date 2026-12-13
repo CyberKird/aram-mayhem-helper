@@ -7,48 +7,44 @@
   "Heal"
  ],
  "starting": [
-  "Health Potion",
-  "Health Potion",
   "Tear of the Goddess",
   "Bandleglass Mirror"
  ],
  "core": [
-  "Ardent Censer",
-  "Ionian Boots of Lucidity",
   "Moonstone Renewer",
+  "Ionian Boots of Lucidity",
+  "Ardent Censer",
   "Whispering Circlet"
  ],
  "fourth": [
   "Staff of Flowing Water",
   "Dawncore",
-  "Locket of the Iron Solari",
-  "Redemption"
+  "Sword of Blossoming Dawn",
+  "Locket of the Iron Solari"
  ],
  "fifth": [
-  "Dawncore",
   "Staff of Flowing Water",
+  "Dawncore",
   "Sword of Blossoming Dawn",
-  "Mikael's Blessing"
+  "Redemption"
  ],
  "sixth": [
   "Staff of Flowing Water",
   "Dawncore",
   "Redemption",
-  "Locket of the Iron Solari"
+  "Sword of Blossoming Dawn"
  ],
  "pool": [
-  "Health Potion",
   "Tear of the Goddess",
   "Bandleglass Mirror",
-  "Ardent Censer",
-  "Ionian Boots of Lucidity",
   "Moonstone Renewer",
+  "Ionian Boots of Lucidity",
+  "Ardent Censer",
   "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
-  "Locket of the Iron Solari",
-  "Redemption",
   "Sword of Blossoming Dawn",
-  "Mikael's Blessing"
+  "Locket of the Iron Solari",
+  "Redemption"
  ]
 }

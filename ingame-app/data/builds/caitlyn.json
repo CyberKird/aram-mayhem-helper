@@ -18,12 +18,12 @@
  "fourth": [
   "Axiom Arc",
   "Bloodthirster",
-  "Hexoptics C44",
-  "The Collector"
+  "The Collector",
+  "Hexoptics C44"
  ],
  "fifth": [
-  "Endless Hunger",
   "Hubris",
+  "Endless Hunger",
   "Axiom Arc",
   "Bloodthirster"
  ],
@@ -41,10 +41,10 @@
   "Lord Dominik's Regards",
   "Axiom Arc",
   "Bloodthirster",
-  "Hexoptics C44",
   "The Collector",
-  "Endless Hunger",
+  "Hexoptics C44",
   "Hubris",
+  "Endless Hunger",
   "Voltaic Cyclosword"
  ]
 }

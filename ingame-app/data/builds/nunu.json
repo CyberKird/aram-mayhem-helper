@@ -12,42 +12,41 @@
  ],
  "core": [
   "Stormsurge",
-  "Sorcerer's Shoes",
+  "Boots of Swiftness",
   "Shadowflame",
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Warmog's Armor",
   "Unending Despair",
-  "Banshee's Veil",
-  "Spirit Visage"
+  "Warmog's Armor",
+  "Spirit Visage",
+  "Banshee's Veil"
  ],
  "fifth": [
   "Riftmaker",
-  "Jak'Sho, The Protean",
   "Warmog's Armor",
-  "Unending Despair"
+  "Unending Despair",
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
-  "Riftmaker",
   "Jak'Sho, The Protean",
+  "Riftmaker",
   "Luden's Echo",
-  "Void Staff"
+  "Banshee's Veil"
  ],
  "pool": [
   "Boots",
   "Hextech Alternator",
   "Stormsurge",
-  "Sorcerer's Shoes",
+  "Boots of Swiftness",
   "Shadowflame",
   "Rabadon's Deathcap",
-  "Warmog's Armor",
   "Unending Despair",
-  "Banshee's Veil",
+  "Warmog's Armor",
   "Spirit Visage",
+  "Banshee's Veil",
   "Riftmaker",
   "Jak'Sho, The Protean",
-  "Luden's Echo",
-  "Void Staff"
+  "Luden's Echo"
  ]
 }

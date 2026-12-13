@@ -26,13 +26,13 @@
   "Lord Dominik's Regards",
   "Overlord's Bloodmail",
   "Trinity Force",
-  "Black Cleaver"
+  "Infinity Edge"
  ],
  "sixth": [
   "Lord Dominik's Regards",
   "Sterak's Gage",
-  "Infinity Edge",
-  "Overlord's Bloodmail"
+  "Trinity Force",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
@@ -45,8 +45,7 @@
   "Warmog's Armor",
   "Overlord's Bloodmail",
   "Trinity Force",
-  "Black Cleaver",
-  "Sterak's Gage",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Sterak's Gage"
  ]
 }

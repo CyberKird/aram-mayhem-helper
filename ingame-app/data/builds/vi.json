@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Caulfield's Warhammer"
+  "Guardian's Blade"
  ],
  "core": [
   "Hubris",
@@ -20,23 +20,23 @@
   "Lord Dominik's Regards",
   "Infinity Edge",
   "Axiom Arc",
-  "Eclipse"
+  "Sundered Sky"
  ],
  "fifth": [
-  "Axiom Arc",
   "Lord Dominik's Regards",
+  "Axiom Arc",
   "Infinity Edge",
-  "Mortal Reminder"
+  "Sterak's Gage"
  ],
  "sixth": [
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "Maw of Malmortius",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
-  "Caulfield's Warhammer",
+  "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
   "Endless Hunger",
@@ -44,8 +44,8 @@
   "Lord Dominik's Regards",
   "Infinity Edge",
   "Axiom Arc",
-  "Eclipse",
-  "Mortal Reminder",
+  "Sundered Sky",
+  "Sterak's Gage",
   "Maw of Malmortius"
  ]
 }

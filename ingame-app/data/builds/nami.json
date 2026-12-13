@@ -7,9 +7,8 @@
   "Heal"
  ],
  "starting": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol"
+  "Bandleglass Mirror"
  ],
  "core": [
   "Moonstone Renewer",
@@ -20,34 +19,33 @@
  "fourth": [
   "Staff of Flowing Water",
   "Rabadon's Deathcap",
-  "Redemption",
+  "Archangel's Staff",
   "Ardent Censer"
  ],
  "fifth": [
   "Staff of Flowing Water",
+  "Archangel's Staff",
   "Ardent Censer",
-  "Rabadon's Deathcap",
-  "Imperial Mandate"
+  "Rabadon's Deathcap"
  ],
  "sixth": [
-  "Mikael's Blessing",
   "Staff of Flowing Water",
-  "Ardent Censer",
+  "Mikael's Blessing",
+  "Rabadon's Deathcap",
   "Redemption"
  ],
  "pool": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol",
+  "Bandleglass Mirror",
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
   "Dawncore",
   "Staff of Flowing Water",
   "Rabadon's Deathcap",
-  "Redemption",
+  "Archangel's Staff",
   "Ardent Censer",
-  "Imperial Mandate",
-  "Mikael's Blessing"
+  "Mikael's Blessing",
+  "Redemption"
  ]
 }

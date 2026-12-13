@@ -18,20 +18,20 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Mortal Reminder",
-  "Statikk Shiv"
+  "Bloodthirster",
+  "Mortal Reminder"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Fiendhunter Bolts",
-  "Mortal Reminder"
+  "Statikk Shiv"
  ],
  "sixth": [
   "Bloodthirster",
   "Lord Dominik's Regards",
-  "Fiendhunter Bolts",
-  "Mercurial Scimitar"
+  "Mercurial Scimitar",
+  "Fiendhunter Bolts"
  ],
  "pool": [
   "B. F. Sword",
@@ -41,9 +41,9 @@
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
+  "Bloodthirster",
   "Mortal Reminder",
   "Statikk Shiv",
-  "Bloodthirster",
   "Mercurial Scimitar"
  ]
 }

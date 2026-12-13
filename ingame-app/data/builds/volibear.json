@@ -7,13 +7,12 @@
   "Mark"
  ],
  "starting": [
-  "Dagger",
-  "Dagger",
-  "Aether Wisp"
+  "Amplifying Tome",
+  "Guardian's Blade"
  ],
  "core": [
   "Statikk Shiv",
-  "Mercury's Treads",
+  "Sorcerer's Shoes",
   "Dusk and Dawn",
   "Riftmaker"
  ],
@@ -21,34 +20,32 @@
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Shadowflame"
+  "Navori Flickerblade"
  ],
  "fifth": [
-  "Rabadon's Deathcap",
   "Nashor's Tooth",
+  "Rabadon's Deathcap",
   "Navori Flickerblade",
-  "Spirit Visage"
+  "Hextech Gunblade"
  ],
  "sixth": [
-  "Nashor's Tooth",
   "Overlord's Bloodmail",
   "Rabadon's Deathcap",
-  "Void Staff"
+  "Nashor's Tooth",
+  "Shadowflame"
  ],
  "pool": [
-  "Dagger",
-  "Aether Wisp",
+  "Amplifying Tome",
+  "Guardian's Blade",
   "Statikk Shiv",
-  "Mercury's Treads",
+  "Sorcerer's Shoes",
   "Dusk and Dawn",
   "Riftmaker",
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Navori Flickerblade",
-  "Spirit Visage",
   "Overlord's Bloodmail",
-  "Void Staff"
+  "Shadowflame"
  ]
 }

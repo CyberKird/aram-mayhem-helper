@@ -7,7 +7,6 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -18,33 +17,32 @@
  ],
  "fourth": [
   "Stormsurge",
-  "Zhonya's Hourglass",
+  "Cryptbloom",
   "Void Staff",
-  "Cryptbloom"
+  "Zhonya's Hourglass"
  ],
  "fifth": [
   "Cryptbloom",
-  "Stormsurge",
   "Void Staff",
+  "Stormsurge",
   "Zhonya's Hourglass"
  ],
  "sixth": [
   "Banshee's Veil",
   "Zhonya's Hourglass",
-  "Void Staff",
+  "Stormsurge",
   "Cryptbloom"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Shadowflame",
   "Stormsurge",
-  "Zhonya's Hourglass",
-  "Void Staff",
   "Cryptbloom",
+  "Void Staff",
+  "Zhonya's Hourglass",
   "Banshee's Veil"
  ]
 }

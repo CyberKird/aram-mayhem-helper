@@ -11,7 +11,7 @@
   "Guardian's Blade"
  ],
  "core": [
-  "Kraken Slayer",
+  "Blade of The Ruined King",
   "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger"
@@ -25,19 +25,19 @@
  "fifth": [
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Terminus",
-  "Guinsoo's Rageblade"
+  "Guinsoo's Rageblade",
+  "Terminus"
  ],
  "sixth": [
   "Infinity Edge",
-  "Guinsoo's Rageblade",
   "Terminus",
-  "Wit's End"
+  "Guinsoo's Rageblade",
+  "Spirit Visage"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
-  "Kraken Slayer",
+  "Blade of The Ruined King",
   "Mercury's Treads",
   "Death's Dance",
   "Endless Hunger",
@@ -45,6 +45,6 @@
   "Infinity Edge",
   "Terminus",
   "Guinsoo's Rageblade",
-  "Wit's End"
+  "Spirit Visage"
  ]
 }

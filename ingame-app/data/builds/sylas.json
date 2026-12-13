@@ -13,7 +13,7 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
+  "Spirit Visage",
   "Riftmaker"
  ],
  "fourth": [
@@ -24,13 +24,13 @@
  ],
  "fifth": [
   "Infinity Edge",
-  "Rabadon's Deathcap",
   "Void Staff",
-  "Lich Bane"
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "sixth": [
   "Void Staff",
-  "Lich Bane",
+  "Rabadon's Deathcap",
   "Jak'Sho, The Protean",
   "Stormsurge"
  ],
@@ -39,14 +39,13 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
+  "Spirit Visage",
   "Riftmaker",
   "Death's Dance",
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Lich Bane",
-  "Jak'Sho, The Protean",
-  "Stormsurge"
+  "Stormsurge",
+  "Jak'Sho, The Protean"
  ]
 }

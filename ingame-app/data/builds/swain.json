@@ -13,20 +13,20 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Unending Despair",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Unending Despair"
  ],
  "fourth": [
   "Warmog's Armor",
   "Riftmaker",
-  "Rod of Ages",
-  "Winter's Approach"
+  "Winter's Approach",
+  "Rod of Ages"
  ],
  "fifth": [
   "Warmog's Armor",
   "Riftmaker",
-  "Winter's Approach",
-  "Rylai's Crystal Scepter"
+  "Rabadon's Deathcap",
+  "Winter's Approach"
  ],
  "sixth": [
   "Warmog's Armor",
@@ -39,13 +39,12 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Unending Despair",
   "Spirit Visage",
+  "Unending Despair",
   "Warmog's Armor",
   "Riftmaker",
-  "Rod of Ages",
   "Winter's Approach",
-  "Rylai's Crystal Scepter",
+  "Rod of Ages",
   "Rabadon's Deathcap",
   "Jak'Sho, The Protean"
  ]

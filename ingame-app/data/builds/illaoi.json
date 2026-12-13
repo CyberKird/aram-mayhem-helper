@@ -20,19 +20,19 @@
   "Endless Hunger",
   "Sterak's Gage",
   "Unending Despair",
-  "Spirit Visage"
+  "Death's Dance"
  ],
  "fifth": [
   "Endless Hunger",
   "Unending Despair",
-  "Jak'Sho, The Protean",
-  "Death's Dance"
+  "Sterak's Gage",
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Endless Hunger",
+  "Sterak's Gage",
   "Unending Despair",
-  "Spirit Visage",
-  "Sterak's Gage"
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
@@ -44,8 +44,8 @@
   "Endless Hunger",
   "Sterak's Gage",
   "Unending Despair",
-  "Spirit Visage",
+  "Death's Dance",
   "Jak'Sho, The Protean",
-  "Death's Dance"
+  "Spirit Visage"
  ]
 }

@@ -18,20 +18,20 @@
  "fourth": [
   "Winter's Approach",
   "Blackfire Torch",
-  "Cryptbloom",
-  "Cosmic Drive"
+  "Cosmic Drive",
+  "Cryptbloom"
  ],
  "fifth": [
   "Winter's Approach",
   "Rod of Ages",
   "Blackfire Torch",
-  "Cryptbloom"
+  "Cosmic Drive"
  ],
  "sixth": [
-  "Winter's Approach",
   "Rod of Ages",
+  "Winter's Approach",
   "Blackfire Torch",
-  "Malignance"
+  "Cosmic Drive"
  ],
  "pool": [
   "Lost Chapter",
@@ -41,9 +41,8 @@
   "Rabadon's Deathcap",
   "Winter's Approach",
   "Blackfire Torch",
-  "Cryptbloom",
   "Cosmic Drive",
-  "Rod of Ages",
-  "Malignance"
+  "Cryptbloom",
+  "Rod of Ages"
  ]
 }

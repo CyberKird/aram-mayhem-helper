@@ -7,13 +7,13 @@
   "Mark"
  ],
  "starting": [
-  "Blasting Wand",
-  "Ruby Crystal"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
-  "Dusk and Dawn",
-  "Sorcerer's Shoes",
   "Shadowflame",
+  "Sorcerer's Shoes",
+  "Dusk and Dawn",
   "Rabadon's Deathcap"
  ],
  "fourth": [
@@ -33,11 +33,11 @@
   "Luden's Echo"
  ],
  "pool": [
-  "Blasting Wand",
-  "Ruby Crystal",
-  "Dusk and Dawn",
-  "Sorcerer's Shoes",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Shadowflame",
+  "Sorcerer's Shoes",
+  "Dusk and Dawn",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Void Staff",

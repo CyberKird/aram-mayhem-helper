@@ -7,9 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Boots",
   "Blasting Wand",
-  "Dagger"
+  "Amplifying Tome"
  ],
  "core": [
   "Nashor's Tooth",
@@ -19,8 +18,8 @@
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Riftmaker",
   "Void Staff",
+  "Riftmaker",
   "Spirit Visage"
  ],
  "fifth": [
@@ -30,22 +29,22 @@
   "Spirit Visage"
  ],
  "sixth": [
-  "Rabadon's Deathcap",
-  "Riftmaker",
   "Void Staff",
-  "Spirit Visage"
+  "Riftmaker",
+  "Rabadon's Deathcap",
+  "Cosmic Drive"
  ],
  "pool": [
-  "Boots",
   "Blasting Wand",
-  "Dagger",
+  "Amplifying Tome",
   "Nashor's Tooth",
   "Mercury's Treads",
   "Dusk and Dawn",
   "Shadowflame",
   "Rabadon's Deathcap",
-  "Riftmaker",
   "Void Staff",
-  "Spirit Visage"
+  "Riftmaker",
+  "Spirit Visage",
+  "Cosmic Drive"
  ]
 }

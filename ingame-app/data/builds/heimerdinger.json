@@ -17,21 +17,21 @@
  ],
  "fourth": [
   "Shadowflame",
-  "Rylai's Crystal Scepter",
   "Archangel's Staff",
-  "Void Staff"
+  "Void Staff",
+  "Rylai's Crystal Scepter"
  ],
  "fifth": [
   "Shadowflame",
   "Archangel's Staff",
-  "Void Staff",
-  "Bloodletter's Curse"
+  "Bloodletter's Curse",
+  "Rylai's Crystal Scepter"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Bloodletter's Curse",
+  "Void Staff",
   "Shadowflame",
-  "Void Staff"
+  "Archangel's Staff"
  ],
  "pool": [
   "Lost Chapter",
@@ -40,9 +40,9 @@
   "Liandry's Torment",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Rylai's Crystal Scepter",
   "Archangel's Staff",
   "Void Staff",
+  "Rylai's Crystal Scepter",
   "Bloodletter's Curse",
   "Banshee's Veil"
  ]

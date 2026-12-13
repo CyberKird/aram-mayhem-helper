@@ -7,7 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Ruby Crystal",
+  "Dagger",
+  "Glowing Mote",
   "Sheen"
  ],
  "core": [
@@ -18,33 +19,33 @@
  ],
  "fourth": [
   "Endless Hunger",
-  "Riftmaker",
   "Spear of Shojin",
+  "Riftmaker",
   "Hextech Gunblade"
  ],
  "fifth": [
   "Endless Hunger",
   "Spear of Shojin",
-  "Hextech Gunblade",
-  "Sterak's Gage"
+  "Riftmaker",
+  "Hextech Gunblade"
  ],
  "sixth": [
   "Endless Hunger",
+  "Spear of Shojin",
   "Riftmaker",
-  "Sterak's Gage",
-  "Spear of Shojin"
+  "Hextech Gunblade"
  ],
  "pool": [
-  "Ruby Crystal",
+  "Dagger",
+  "Glowing Mote",
   "Sheen",
   "Dusk and Dawn",
   "Mercury's Treads",
   "Blade of The Ruined King",
   "Death's Dance",
   "Endless Hunger",
-  "Riftmaker",
   "Spear of Shojin",
-  "Hextech Gunblade",
-  "Sterak's Gage"
+  "Riftmaker",
+  "Hextech Gunblade"
  ]
 }

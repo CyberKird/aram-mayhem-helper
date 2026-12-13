@@ -7,12 +7,12 @@
   "Ghost"
  ],
  "starting": [
-  "Sheen",
-  "Tear of the Goddess"
+  "Tear of the Goddess",
+  "Guardian's Blade"
  ],
  "core": [
   "Trinity Force",
-  "Ionian Boots of Lucidity",
+  "Mercury's Treads",
   "Manamune",
   "Endless Hunger"
  ],
@@ -23,22 +23,22 @@
   "Serylda's Grudge"
  ],
  "fifth": [
+  "Serylda's Grudge",
   "Spear of Shojin",
   "Archangel's Staff",
-  "Serylda's Grudge",
   "Lord Dominik's Regards"
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Archangel's Staff",
+  "Axiom Arc",
   "Serylda's Grudge"
  ],
  "pool": [
-  "Sheen",
   "Tear of the Goddess",
+  "Guardian's Blade",
   "Trinity Force",
-  "Ionian Boots of Lucidity",
+  "Mercury's Treads",
   "Manamune",
   "Endless Hunger",
   "Spear of Shojin",
@@ -46,6 +46,6 @@
   "Lord Dominik's Regards",
   "Serylda's Grudge",
   "Stormsurge",
-  "Void Staff"
+  "Axiom Arc"
  ]
 }

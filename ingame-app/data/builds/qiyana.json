@@ -7,45 +7,44 @@
   "Mark"
  ],
  "starting": [
-  "Tear of the Goddess",
-  "Serrated Dirk"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "Hubris",
   "Mercury's Treads",
   "Endless Hunger",
-  "Manamune"
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Death's Dance",
+  "Manamune",
   "Voltaic Cyclosword",
-  "Serylda's Grudge",
-  "Lord Dominik's Regards"
+  "Serylda's Grudge"
  ],
  "fifth": [
   "Death's Dance",
+  "Manamune",
   "Serylda's Grudge",
-  "Lord Dominik's Regards",
-  "Axiom Arc"
+  "Voltaic Cyclosword"
  ],
  "sixth": [
   "Death's Dance",
   "Maw of Malmortius",
-  "Voltaic Cyclosword",
+  "Manamune",
   "Serylda's Grudge"
  ],
  "pool": [
-  "Tear of the Goddess",
-  "Serrated Dirk",
+  "Long Sword",
+  "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
   "Endless Hunger",
-  "Manamune",
+  "Lord Dominik's Regards",
   "Death's Dance",
+  "Manamune",
   "Voltaic Cyclosword",
   "Serylda's Grudge",
-  "Lord Dominik's Regards",
-  "Axiom Arc",
   "Maw of Malmortius"
  ]
 }

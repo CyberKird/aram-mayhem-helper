@@ -7,45 +7,46 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
-  "Serrated Dirk"
+  "Long Sword",
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Yun Tal Wildarrows",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Bloodthirster",
-  "Lord Dominik's Regards",
-  "Blade of The Ruined King",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Yun Tal Wildarrows",
+  "Blade of The Ruined King"
  ],
  "fifth": [
-  "Bloodthirster",
-  "Kraken Slayer",
   "Edge of Night",
-  "Lord Dominik's Regards"
+  "Bloodthirster",
+  "Voltaic Cyclosword",
+  "Kraken Slayer"
  ],
  "sixth": [
   "Edge of Night",
   "Bloodthirster",
-  "Kraken Slayer",
+  "Phantom Dancer",
   "Voltaic Cyclosword"
  ],
  "pool": [
-  "Boots",
-  "Serrated Dirk",
+  "Long Sword",
+  "Pickaxe",
   "The Collector",
   "Berserker's Greaves",
-  "Yun Tal Wildarrows",
   "Infinity Edge",
-  "Bloodthirster",
   "Lord Dominik's Regards",
-  "Blade of The Ruined King",
+  "Bloodthirster",
   "Voltaic Cyclosword",
+  "Yun Tal Wildarrows",
+  "Blade of The Ruined King",
+  "Edge of Night",
   "Kraken Slayer",
-  "Edge of Night"
+  "Phantom Dancer"
  ]
 }

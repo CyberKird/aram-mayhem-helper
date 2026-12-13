@@ -12,39 +12,40 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
-  "Spirit Visage",
+  "Plated Steelcaps",
+  "Unending Despair",
   "Warmog's Armor"
  ],
  "fourth": [
   "Riftmaker",
-  "Unending Despair",
-  "Jak'Sho, The Protean",
-  "Hollow Radiance"
+  "Spirit Visage",
+  "Hollow Radiance",
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
-  "Jak'Sho, The Protean",
   "Riftmaker",
   "Hollow Radiance",
-  "Unending Despair"
+  "Jak'Sho, The Protean",
+  "Sunfire Aegis"
  ],
  "sixth": [
   "Riftmaker",
-  "Jak'Sho, The Protean",
   "Hollow Radiance",
-  "Liandry's Torment"
+  "Jak'Sho, The Protean",
+  "Kaenic Rookern"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
-  "Spirit Visage",
+  "Plated Steelcaps",
+  "Unending Despair",
   "Warmog's Armor",
   "Riftmaker",
-  "Unending Despair",
-  "Jak'Sho, The Protean",
+  "Spirit Visage",
   "Hollow Radiance",
-  "Liandry's Torment"
+  "Jak'Sho, The Protean",
+  "Sunfire Aegis",
+  "Kaenic Rookern"
  ]
 }

@@ -24,15 +24,15 @@
  ],
  "fifth": [
   "Endless Hunger",
-  "Bloodthirster",
   "Spear of Shojin",
+  "Bloodthirster",
   "Manamune"
  ],
  "sixth": [
   "Endless Hunger",
   "Spear of Shojin",
   "Edge of Night",
-  "Liandry's Torment"
+  "Manamune"
  ],
  "pool": [
   "Long Sword",
@@ -45,7 +45,6 @@
   "Manamune",
   "Bloodthirster",
   "Spear of Shojin",
-  "Edge of Night",
-  "Liandry's Torment"
+  "Edge of Night"
  ]
 }

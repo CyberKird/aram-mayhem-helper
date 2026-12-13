@@ -7,7 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Serrated Dirk"
+  "Long Sword",
+  "Pickaxe"
  ],
  "core": [
   "The Collector",
@@ -29,12 +30,13 @@
  ],
  "sixth": [
   "Endless Hunger",
-  "Axiom Arc",
   "Death's Dance",
+  "Axiom Arc",
   "Lord Dominik's Regards"
  ],
  "pool": [
-  "Serrated Dirk",
+  "Long Sword",
+  "Pickaxe",
   "The Collector",
   "Berserker's Greaves",
   "Infinity Edge",

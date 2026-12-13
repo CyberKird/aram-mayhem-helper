@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Pickaxe"
+  "Guardian's Blade"
  ],
  "core": [
   "The Collector",
@@ -24,19 +24,19 @@
  ],
  "fifth": [
   "Death's Dance",
-  "Hexoptics C44",
   "Bloodthirster",
-  "Runaan's Hurricane"
+  "Hexoptics C44",
+  "Immortal Shieldbow"
  ],
  "sixth": [
   "Death's Dance",
   "Endless Hunger",
   "Bloodthirster",
-  "Phantom Dancer"
+  "Hexoptics C44"
  ],
  "pool": [
   "Long Sword",
-  "Pickaxe",
+  "Guardian's Blade",
   "The Collector",
   "Berserker's Greaves",
   "Infinity Edge",
@@ -46,7 +46,7 @@
   "Runaan's Hurricane",
   "Mortal Reminder",
   "Death's Dance",
-  "Endless Hunger",
-  "Phantom Dancer"
+  "Immortal Shieldbow",
+  "Endless Hunger"
  ]
 }

@@ -7,40 +7,40 @@
   "Ghost"
  ],
  "starting": [
-  "Lost Chapter"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
-  "Luden's Echo",
+  "Shadowflame",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Stormsurge",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Void Staff",
-  "Stormsurge",
   "Cryptbloom",
   "Zhonya's Hourglass"
  ],
  "fifth": [
-  "Stormsurge",
-  "Void Staff",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Void Staff",
+  "Cryptbloom",
+  "Zhonya's Hourglass"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Cryptbloom",
+  "Void Staff",
   "Archangel's Staff",
-  "Void Staff"
+  "Cryptbloom"
  ],
  "pool": [
-  "Lost Chapter",
-  "Luden's Echo",
-  "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Shadowflame",
-  "Void Staff",
+  "Sorcerer's Shoes",
   "Stormsurge",
+  "Rabadon's Deathcap",
+  "Void Staff",
   "Cryptbloom",
   "Zhonya's Hourglass",
   "Banshee's Veil",

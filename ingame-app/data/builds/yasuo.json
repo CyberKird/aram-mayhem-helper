@@ -7,19 +7,21 @@
   "Mark"
  ],
  "starting": [
-  "B. F. Sword"
+  "Cloak of Agility",
+  "Amplifying Tome",
+  "Amplifying Tome"
  ],
  "core": [
-  "Yun Tal Wildarrows",
-  "Berserker's Greaves",
   "Rite of Ruin",
+  "Berserker's Greaves",
+  "Yun Tal Wildarrows",
   "Death's Dance"
  ],
  "fourth": [
   "Spirit Visage",
   "Infinity Edge",
-  "Blade of The Ruined King",
-  "Phantom Dancer"
+  "Phantom Dancer",
+  "Blade of The Ruined King"
  ],
  "fifth": [
   "Spirit Visage",
@@ -31,18 +33,19 @@
   "Spirit Visage",
   "Endless Hunger",
   "Jak'Sho, The Protean",
-  "Infinity Edge"
+  "Phantom Dancer"
  ],
  "pool": [
-  "B. F. Sword",
-  "Yun Tal Wildarrows",
-  "Berserker's Greaves",
+  "Cloak of Agility",
+  "Amplifying Tome",
   "Rite of Ruin",
+  "Berserker's Greaves",
+  "Yun Tal Wildarrows",
   "Death's Dance",
   "Spirit Visage",
   "Infinity Edge",
-  "Blade of The Ruined King",
   "Phantom Dancer",
+  "Blade of The Ruined King",
   "Endless Hunger",
   "Bloodthirster",
   "Jak'Sho, The Protean"

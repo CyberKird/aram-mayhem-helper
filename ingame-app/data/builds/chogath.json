@@ -25,14 +25,14 @@
  "fifth": [
   "Riftmaker",
   "Overlord's Bloodmail",
-  "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Riftmaker",
-  "Hollow Radiance",
-  "Spirit Visage",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Force of Nature",
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
@@ -45,6 +45,7 @@
   "Hollow Radiance",
   "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Force of Nature"
  ]
 }

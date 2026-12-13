@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Ravenous Hydra",
+  "Trinity Force",
   "Spirit Visage",
-  "Sundered Sky",
-  "Trinity Force"
+  "Wit's End"
  ],
  "fifth": [
   "Terminus",
   "Ravenous Hydra",
   "Spirit Visage",
-  "Sterak's Gage"
+  "Overlord's Bloodmail"
  ],
  "sixth": [
-  "Ravenous Hydra",
   "Spirit Visage",
-  "Sterak's Gage",
-  "Overlord's Bloodmail"
+  "Ravenous Hydra",
+  "Overlord's Bloodmail",
+  "Sterak's Gage"
  ],
  "pool": [
   "Long Sword",
@@ -42,11 +42,11 @@
   "Death's Dance",
   "Endless Hunger",
   "Ravenous Hydra",
-  "Spirit Visage",
-  "Sundered Sky",
   "Trinity Force",
+  "Spirit Visage",
+  "Wit's End",
   "Terminus",
-  "Sterak's Gage",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Sterak's Gage"
  ]
 }

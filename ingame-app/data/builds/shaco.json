@@ -4,14 +4,14 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Mark"
+  "Ghost"
  ],
  "starting": [
   "Lost Chapter"
  ],
  "core": [
   "Blackfire Torch",
-  "Ionian Boots of Lucidity",
+  "Sorcerer's Shoes",
   "Liandry's Torment",
   "Imperial Mandate"
  ],
@@ -30,13 +30,13 @@
  "sixth": [
   "Endless Hunger",
   "Void Staff",
-  "Essence Reaver",
-  "Youmuu's Ghostblade"
+  "Youmuu's Ghostblade",
+  "Edge of Night"
  ],
  "pool": [
   "Lost Chapter",
   "Blackfire Torch",
-  "Ionian Boots of Lucidity",
+  "Sorcerer's Shoes",
   "Liandry's Torment",
   "Imperial Mandate",
   "Rabadon's Deathcap",
@@ -45,7 +45,7 @@
   "Lord Dominik's Regards",
   "Cryptbloom",
   "Endless Hunger",
-  "Essence Reaver",
-  "Youmuu's Ghostblade"
+  "Youmuu's Ghostblade",
+  "Edge of Night"
  ]
 }

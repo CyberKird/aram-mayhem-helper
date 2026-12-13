@@ -13,39 +13,38 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Titanic Hydra",
-  "Blade of The Ruined King"
+  "Blade of The Ruined King",
+  "Overlord's Bloodmail"
  ],
  "fourth": [
-  "Overlord's Bloodmail",
+  "Endless Hunger",
   "Unending Despair",
-  "Jak'Sho, The Protean",
-  "Death's Dance"
+  "Death's Dance",
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
   "Unending Despair",
-  "Overlord's Bloodmail",
   "Death's Dance",
-  "Spirit Visage"
+  "Jak'Sho, The Protean",
+  "Endless Hunger"
  ],
  "sixth": [
-  "Overlord's Bloodmail",
-  "Sundered Sky",
   "Death's Dance",
-  "Spirit Visage"
+  "Unending Despair",
+  "Endless Hunger",
+  "Void Staff"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Titanic Hydra",
   "Blade of The Ruined King",
   "Overlord's Bloodmail",
+  "Endless Hunger",
   "Unending Despair",
-  "Jak'Sho, The Protean",
   "Death's Dance",
-  "Spirit Visage",
-  "Sundered Sky"
+  "Jak'Sho, The Protean",
+  "Void Staff"
  ]
 }
