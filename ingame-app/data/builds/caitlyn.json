@@ -7,10 +7,11 @@
   "Ghost"
  ],
  "starting": [
-  "B. F. Sword"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Yun Tal Wildarrows",
+  "The Collector",
   "Berserker's Greaves",
   "Infinity Edge",
   "Lord Dominik's Regards"
@@ -18,8 +19,8 @@
  "fourth": [
   "Axiom Arc",
   "Bloodthirster",
-  "The Collector",
-  "Hexoptics C44"
+  "Hexoptics C44",
+  "Yun Tal Wildarrows"
  ],
  "fifth": [
   "Hubris",
@@ -34,15 +35,16 @@
   "Axiom Arc"
  ],
  "pool": [
-  "B. F. Sword",
-  "Yun Tal Wildarrows",
+  "Long Sword",
+  "Guardian's Blade",
+  "The Collector",
   "Berserker's Greaves",
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Axiom Arc",
   "Bloodthirster",
-  "The Collector",
   "Hexoptics C44",
+  "Yun Tal Wildarrows",
   "Hubris",
   "Endless Hunger",
   "Voltaic Cyclosword"

@@ -8,42 +8,43 @@
  ],
  "starting": [
   "Long Sword",
-  "Pickaxe"
+  "Guardian's Blade"
  ],
  "core": [
+  "Hubris",
+  "Mercury's Treads",
   "The Collector",
-  "Berserker's Greaves",
-  "Infinity Edge",
-  "Hubris"
+  "Death's Dance"
  ],
  "fourth": [
-  "Death's Dance",
   "Axiom Arc",
   "Lord Dominik's Regards",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Infinity Edge"
  ],
  "fifth": [
-  "Death's Dance",
   "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Infinity Edge"
  ],
  "sixth": [
   "Endless Hunger",
-  "Death's Dance",
   "Axiom Arc",
-  "Lord Dominik's Regards"
+  "Lord Dominik's Regards",
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
-  "Pickaxe",
-  "The Collector",
-  "Berserker's Greaves",
-  "Infinity Edge",
+  "Guardian's Blade",
   "Hubris",
+  "Mercury's Treads",
+  "The Collector",
   "Death's Dance",
   "Axiom Arc",
   "Lord Dominik's Regards",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Infinity Edge",
+  "Maw of Malmortius"
  ]
 }

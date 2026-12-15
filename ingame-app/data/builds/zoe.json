@@ -18,8 +18,8 @@
  "fourth": [
   "Lich Bane",
   "Shadowflame",
-  "Horizon Focus",
-  "Void Staff"
+  "Void Staff",
+  "Horizon Focus"
  ],
  "fifth": [
   "Lich Bane",
@@ -29,8 +29,8 @@
  ],
  "sixth": [
   "Lich Bane",
-  "Cryptbloom",
   "Shadowflame",
+  "Cryptbloom",
   "Horizon Focus"
  ],
  "pool": [
@@ -41,8 +41,8 @@
   "Rabadon's Deathcap",
   "Lich Bane",
   "Shadowflame",
-  "Horizon Focus",
   "Void Staff",
+  "Horizon Focus",
   "Cryptbloom"
  ]
 }

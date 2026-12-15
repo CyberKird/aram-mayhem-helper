@@ -7,47 +7,44 @@
   "Ghost"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Amplifying Tome",
-  "Tear of the Goddess"
+  "Dagger",
+  "Berserker's Greaves"
  ],
  "core": [
-  "Luden's Echo",
-  "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Blade of The Ruined King",
+  "Berserker's Greaves",
+  "Guinsoo's Rageblade",
+  "Runaan's Hurricane"
  ],
  "fourth": [
-  "Guinsoo's Rageblade",
-  "Terminus",
-  "Runaan's Hurricane",
-  "Archangel's Staff"
+  "Rabadon's Deathcap",
+  "Archangel's Staff",
+  "Shadowflame",
+  "Terminus"
  ],
  "fifth": [
   "Terminus",
-  "Archangel's Staff",
-  "Kraken Slayer",
-  "Void Staff"
+  "Rabadon's Deathcap",
+  "Shadowflame",
+  "Archangel's Staff"
  ],
  "sixth": [
   "Terminus",
   "Wit's End",
   "Void Staff",
-  "Archangel's Staff"
+  "Shadowflame"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Tear of the Goddess",
-  "Luden's Echo",
-  "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap",
+  "Dagger",
+  "Berserker's Greaves",
+  "Blade of The Ruined King",
   "Guinsoo's Rageblade",
-  "Terminus",
   "Runaan's Hurricane",
+  "Rabadon's Deathcap",
   "Archangel's Staff",
-  "Kraken Slayer",
-  "Void Staff",
-  "Wit's End"
+  "Shadowflame",
+  "Terminus",
+  "Wit's End",
+  "Void Staff"
  ]
 }

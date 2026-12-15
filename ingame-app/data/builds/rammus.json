@@ -13,13 +13,13 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Force of Nature",
-  "Jak'Sho, The Protean",
   "Randuin's Omen",
+  "Jak'Sho, The Protean",
   "Sunfire Aegis"
  ],
  "fifth": [
@@ -30,22 +30,22 @@
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Frozen Heart",
   "Force of Nature",
-  "Thornmail"
+  "Hollow Radiance",
+  "Frozen Heart"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Warmog's Armor",
   "Unending Despair",
+  "Warmog's Armor",
   "Force of Nature",
-  "Jak'Sho, The Protean",
   "Randuin's Omen",
+  "Jak'Sho, The Protean",
   "Sunfire Aegis",
   "Frozen Heart",
-  "Thornmail"
+  "Hollow Radiance"
  ]
 }

@@ -14,25 +14,25 @@
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
-  "Dawncore"
+  "Staff of Flowing Water"
  ],
  "fourth": [
-  "Staff of Flowing Water",
+  "Dawncore",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
-  "Ardent Censer"
+  "Ardent Censer",
+  "Archangel's Staff"
  ],
  "fifth": [
-  "Staff of Flowing Water",
+  "Dawncore",
   "Archangel's Staff",
   "Ardent Censer",
   "Rabadon's Deathcap"
  ],
  "sixth": [
-  "Staff of Flowing Water",
   "Mikael's Blessing",
+  "Dawncore",
   "Rabadon's Deathcap",
-  "Redemption"
+  "Ardent Censer"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -40,12 +40,11 @@
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
-  "Dawncore",
   "Staff of Flowing Water",
+  "Dawncore",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
   "Ardent Censer",
-  "Mikael's Blessing",
-  "Redemption"
+  "Archangel's Staff",
+  "Mikael's Blessing"
  ]
 }

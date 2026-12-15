@@ -18,9 +18,9 @@
  ],
  "fourth": [
   "Unending Despair",
-  "Kaenic Rookern",
+  "Jak'Sho, The Protean",
   "Sterak's Gage",
-  "Jak'Sho, The Protean"
+  "Kaenic Rookern"
  ],
  "fifth": [
   "Unending Despair",
@@ -30,8 +30,8 @@
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Death's Dance",
   "Force of Nature",
+  "Death's Dance",
   "Sterak's Gage"
  ],
  "pool": [
@@ -42,10 +42,10 @@
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Unending Despair",
-  "Kaenic Rookern",
-  "Sterak's Gage",
   "Jak'Sho, The Protean",
-  "Death's Dance",
-  "Force of Nature"
+  "Sterak's Gage",
+  "Kaenic Rookern",
+  "Force of Nature",
+  "Death's Dance"
  ]
 }

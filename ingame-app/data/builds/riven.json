@@ -20,13 +20,13 @@
   "Lord Dominik's Regards",
   "Spear of Shojin",
   "Infinity Edge",
-  "Mortal Reminder"
+  "Ravenous Hydra"
  ],
  "fifth": [
-  "Infinity Edge",
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
-  "Spear of Shojin"
+  "Infinity Edge",
+  "Spirit Visage",
+  "Maw of Malmortius"
  ],
  "sixth": [
   "Axiom Arc",
@@ -44,9 +44,9 @@
   "Lord Dominik's Regards",
   "Spear of Shojin",
   "Infinity Edge",
-  "Mortal Reminder",
+  "Ravenous Hydra",
+  "Spirit Visage",
   "Maw of Malmortius",
-  "Axiom Arc",
-  "Spirit Visage"
+  "Axiom Arc"
  ]
 }

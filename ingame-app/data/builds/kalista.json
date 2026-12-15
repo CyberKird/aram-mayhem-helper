@@ -21,13 +21,13 @@
   "Runaan's Hurricane",
   "Wit's End",
   "Blade of The Ruined King",
-  "The Collector"
+  "Infinity Edge"
  ],
  "fifth": [
   "Jak'Sho, The Protean",
   "Wit's End",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
+  "Bloodthirster",
+  "Lord Dominik's Regards"
  ],
  "sixth": [
   "Jak'Sho, The Protean",
@@ -45,11 +45,10 @@
   "Runaan's Hurricane",
   "Wit's End",
   "Blade of The Ruined King",
-  "The Collector",
-  "Jak'Sho, The Protean",
-  "Lord Dominik's Regards",
   "Infinity Edge",
+  "Jak'Sho, The Protean",
   "Bloodthirster",
+  "Lord Dominik's Regards",
   "Kraken Slayer"
  ]
 }

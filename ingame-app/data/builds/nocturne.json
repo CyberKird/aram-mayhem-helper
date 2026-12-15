@@ -7,6 +7,7 @@
   "Mark"
  ],
  "starting": [
+  "Refillable Potion",
   "Tiamat"
  ],
  "core": [
@@ -29,11 +30,12 @@
  ],
  "sixth": [
   "Death's Dance",
-  "Lord Dominik's Regards",
   "Endless Hunger",
+  "Lord Dominik's Regards",
   "Voltaic Cyclosword"
  ],
  "pool": [
+  "Refillable Potion",
   "Tiamat",
   "Stridebreaker",
   "Mercury's Treads",

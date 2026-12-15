@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Mark"
+  "Ghost"
  ],
  "starting": [
   "Giant's Belt",
@@ -19,20 +19,20 @@
  "fourth": [
   "Overlord's Bloodmail",
   "Sundered Sky",
-  "Spear of Shojin",
-  "Iceborn Gauntlet"
+  "Spirit Visage",
+  "Spear of Shojin"
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Spirit Visage",
   "Iceborn Gauntlet",
+  "Spirit Visage",
   "Serylda's Grudge"
  ],
  "sixth": [
   "Overlord's Bloodmail",
-  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Spear of Shojin"
+  "Spirit Visage",
+  "Sundered Sky"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,9 +43,9 @@
   "Unending Despair",
   "Overlord's Bloodmail",
   "Sundered Sky",
+  "Spirit Visage",
   "Spear of Shojin",
   "Iceborn Gauntlet",
-  "Spirit Visage",
   "Serylda's Grudge",
   "Jak'Sho, The Protean"
  ]

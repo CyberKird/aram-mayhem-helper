@@ -12,7 +12,7 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
+  "Ionian Boots of Lucidity",
   "Endless Hunger",
   "Lord Dominik's Regards"
  ],
@@ -26,7 +26,7 @@
   "Death's Dance",
   "Manamune",
   "Serylda's Grudge",
-  "Voltaic Cyclosword"
+  "Axiom Arc"
  ],
  "sixth": [
   "Death's Dance",
@@ -38,13 +38,14 @@
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Mercury's Treads",
+  "Ionian Boots of Lucidity",
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Death's Dance",
   "Manamune",
   "Voltaic Cyclosword",
   "Serylda's Grudge",
+  "Axiom Arc",
   "Maw of Malmortius"
  ]
 }

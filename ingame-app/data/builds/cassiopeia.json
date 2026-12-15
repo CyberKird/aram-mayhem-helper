@@ -18,13 +18,13 @@
  "fourth": [
   "Rabadon's Deathcap",
   "Archangel's Staff",
-  "Riftmaker",
-  "Bloodletter's Curse"
+  "Shadowflame",
+  "Riftmaker"
  ],
  "fifth": [
   "Archangel's Staff",
-  "Shadowflame",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Riftmaker"
  ],
  "sixth": [
@@ -41,8 +41,8 @@
   "Rylai's Crystal Scepter",
   "Rabadon's Deathcap",
   "Archangel's Staff",
+  "Shadowflame",
   "Riftmaker",
-  "Bloodletter's Curse",
-  "Shadowflame"
+  "Bloodletter's Curse"
  ]
 }

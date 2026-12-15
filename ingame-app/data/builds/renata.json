@@ -7,9 +7,8 @@
   "Heal"
  ],
  "starting": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol"
+  "Bandleglass Mirror"
  ],
  "core": [
   "Moonstone Renewer",
@@ -21,24 +20,23 @@
   "Dawncore",
   "Staff of Flowing Water",
   "Rabadon's Deathcap",
-  "Archangel's Staff"
+  "Redemption"
  ],
  "fifth": [
   "Dawncore",
   "Staff of Flowing Water",
-  "Archangel's Staff",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Redemption"
  ],
  "sixth": [
-  "Dawncore",
   "Staff of Flowing Water",
+  "Dawncore",
   "Redemption",
   "Shurelya's Battlesong"
  ],
  "pool": [
-  "Ruby Crystal",
   "Tear of the Goddess",
-  "Forbidden Idol",
+  "Bandleglass Mirror",
   "Moonstone Renewer",
   "Ionian Boots of Lucidity",
   "Whispering Circlet",
@@ -46,7 +44,6 @@
   "Dawncore",
   "Staff of Flowing Water",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
   "Redemption",
   "Shurelya's Battlesong"
  ]

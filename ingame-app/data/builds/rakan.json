@@ -7,43 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Lost Chapter"
+  "Null-Magic Mantle",
+  "Kindlegem"
  ],
  "core": [
-  "Malignance",
-  "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Zeke's Convergence",
+  "Mercury's Treads",
+  "Locket of the Iron Solari",
+  "Knight's Vow"
  ],
  "fourth": [
-  "Knight's Vow",
-  "Locket of the Iron Solari",
   "Warmog's Armor",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Winter's Approach",
+  "Spirit Visage"
  ],
  "fifth": [
   "Warmog's Armor",
   "Spirit Visage",
-  "Knight's Vow",
-  "Zeke's Convergence"
+  "Jak'Sho, The Protean",
+  "Unending Despair"
  ],
  "sixth": [
+  "Riftmaker",
   "Warmog's Armor",
-  "Spirit Visage",
   "Jak'Sho, The Protean",
-  "Knight's Vow"
+  "Spirit Visage"
  ],
  "pool": [
-  "Lost Chapter",
-  "Malignance",
-  "Sorcerer's Shoes",
-  "Shadowflame",
-  "Rabadon's Deathcap",
-  "Knight's Vow",
+  "Null-Magic Mantle",
+  "Kindlegem",
+  "Zeke's Convergence",
+  "Mercury's Treads",
   "Locket of the Iron Solari",
+  "Knight's Vow",
   "Warmog's Armor",
   "Jak'Sho, The Protean",
+  "Winter's Approach",
   "Spirit Visage",
-  "Zeke's Convergence"
+  "Unending Despair",
+  "Riftmaker"
  ]
 }

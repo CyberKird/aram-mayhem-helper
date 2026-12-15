@@ -23,15 +23,15 @@
  ],
  "fifth": [
   "Void Staff",
-  "Rabadon's Deathcap",
   "Shadowflame",
+  "Rabadon's Deathcap",
   "Cryptbloom"
  ],
  "sixth": [
   "Endless Hunger",
   "Void Staff",
   "Youmuu's Ghostblade",
-  "Edge of Night"
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
@@ -45,7 +45,6 @@
   "Lord Dominik's Regards",
   "Cryptbloom",
   "Endless Hunger",
-  "Youmuu's Ghostblade",
-  "Edge of Night"
+  "Youmuu's Ghostblade"
  ]
 }

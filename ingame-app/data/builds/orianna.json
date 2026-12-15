@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -25,17 +24,16 @@
  "fifth": [
   "Archangel's Staff",
   "Stormsurge",
-  "Void Staff",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Void Staff"
  ],
  "sixth": [
   "Stormsurge",
-  "Archangel's Staff",
+  "Cryptbloom",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Archangel's Staff"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Luden's Echo",
   "Ionian Boots of Lucidity",

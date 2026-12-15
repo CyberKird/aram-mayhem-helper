@@ -14,25 +14,25 @@
   "Hubris",
   "Mercury's Treads",
   "Endless Hunger",
-  "Lord Dominik's Regards"
+  "Death's Dance"
  ],
  "fourth": [
   "Axiom Arc",
+  "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Death's Dance",
   "Infinity Edge"
  ],
  "fifth": [
   "Axiom Arc",
-  "Death's Dance",
+  "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Spear of Shojin"
+  "Voltaic Cyclosword"
  ],
  "sixth": [
-  "Death's Dance",
-  "Serylda's Grudge",
-  "Voltaic Cyclosword",
-  "Maw of Malmortius"
+  "Lord Dominik's Regards",
+  "Maw of Malmortius",
+  "Infinity Edge",
+  "Voltaic Cyclosword"
  ],
  "pool": [
   "Long Sword",
@@ -40,12 +40,11 @@
   "Hubris",
   "Mercury's Treads",
   "Endless Hunger",
-  "Lord Dominik's Regards",
-  "Axiom Arc",
-  "Serylda's Grudge",
   "Death's Dance",
+  "Axiom Arc",
+  "Lord Dominik's Regards",
+  "Serylda's Grudge",
   "Infinity Edge",
-  "Spear of Shojin",
   "Voltaic Cyclosword",
   "Maw of Malmortius"
  ]

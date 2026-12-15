@@ -11,41 +11,40 @@
   "Guardian's Blade"
  ],
  "core": [
-  "Hubris",
-  "Mercury's Treads",
-  "Endless Hunger",
+  "The Collector",
+  "Ionian Boots of Lucidity",
+  "Axiom Arc",
   "Lord Dominik's Regards"
  ],
  "fourth": [
   "Death's Dance",
+  "Endless Hunger",
   "Infinity Edge",
-  "Voltaic Cyclosword",
-  "Axiom Arc"
+  "Voltaic Cyclosword"
  ],
  "fifth": [
   "Death's Dance",
+  "Endless Hunger",
   "Youmuu's Ghostblade",
-  "Infinity Edge",
-  "Serylda's Grudge"
+  "Infinity Edge"
  ],
  "sixth": [
   "Death's Dance",
   "Youmuu's Ghostblade",
-  "Axiom Arc",
+  "Endless Hunger",
   "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
-  "Hubris",
-  "Mercury's Treads",
-  "Endless Hunger",
+  "The Collector",
+  "Ionian Boots of Lucidity",
+  "Axiom Arc",
   "Lord Dominik's Regards",
   "Death's Dance",
+  "Endless Hunger",
   "Infinity Edge",
   "Voltaic Cyclosword",
-  "Axiom Arc",
-  "Youmuu's Ghostblade",
-  "Serylda's Grudge"
+  "Youmuu's Ghostblade"
  ]
 }

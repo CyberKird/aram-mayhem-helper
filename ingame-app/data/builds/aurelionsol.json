@@ -7,20 +7,19 @@
   "Barrier"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Rylai's Crystal Scepter",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
   "Liandry's Torment"
  ],
  "fourth": [
   "Bloodletter's Curse",
-  "Warmog's Armor",
   "Rabadon's Deathcap",
-  "Archangel's Staff"
+  "Warmog's Armor",
+  "Shadowflame"
  ],
  "fifth": [
   "Warmog's Armor",
@@ -35,17 +34,15 @@
   "Shadowflame"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Rylai's Crystal Scepter",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
   "Liandry's Torment",
   "Bloodletter's Curse",
-  "Warmog's Armor",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
-  "Riftmaker",
-  "Shadowflame"
+  "Warmog's Armor",
+  "Shadowflame",
+  "Riftmaker"
  ]
 }

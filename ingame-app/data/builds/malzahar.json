@@ -7,6 +7,7 @@
   "Ghost"
  ],
  "starting": [
+  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -17,15 +18,15 @@
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Bloodletter's Curse",
   "Archangel's Staff",
+  "Bloodletter's Curse",
   "Shadowflame"
  ],
  "fifth": [
   "Bloodletter's Curse",
+  "Shadowflame",
   "Rabadon's Deathcap",
-  "Archangel's Staff",
-  "Shadowflame"
+  "Archangel's Staff"
  ],
  "sixth": [
   "Archangel's Staff",
@@ -34,14 +35,15 @@
   "Zhonya's Hourglass"
  ],
  "pool": [
+  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
   "Rylai's Crystal Scepter",
   "Liandry's Torment",
   "Rabadon's Deathcap",
-  "Bloodletter's Curse",
   "Archangel's Staff",
+  "Bloodletter's Curse",
   "Shadowflame",
   "Zhonya's Hourglass"
  ]

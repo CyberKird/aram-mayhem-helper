@@ -22,16 +22,16 @@
   "Void Staff"
  ],
  "fifth": [
-  "Archangel's Staff",
   "Horizon Focus",
   "Stormsurge",
-  "Void Staff"
+  "Archangel's Staff",
+  "Cryptbloom"
  ],
  "sixth": [
   "Banshee's Veil",
-  "Cryptbloom",
+  "Horizon Focus",
   "Stormsurge",
-  "Horizon Focus"
+  "Cryptbloom"
  ],
  "pool": [
   "Lost Chapter",
@@ -44,7 +44,7 @@
   "Malignance",
   "Void Staff",
   "Horizon Focus",
-  "Banshee's Veil",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Banshee's Veil"
  ]
 }

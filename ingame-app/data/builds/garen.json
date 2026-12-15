@@ -20,7 +20,7 @@
   "Overlord's Bloodmail",
   "Lord Dominik's Regards",
   "Unending Despair",
-  "Death's Dance"
+  "Jak'Sho, The Protean"
  ],
  "fifth": [
   "Endless Hunger",
@@ -30,8 +30,8 @@
  ],
  "sixth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Death's Dance",
+  "Lord Dominik's Regards",
   "Overlord's Bloodmail"
  ],
  "pool": [
@@ -44,7 +44,8 @@
   "Overlord's Bloodmail",
   "Lord Dominik's Regards",
   "Unending Despair",
-  "Death's Dance",
-  "Endless Hunger"
+  "Jak'Sho, The Protean",
+  "Endless Hunger",
+  "Death's Dance"
  ]
 }

@@ -7,46 +7,44 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Lost Chapter"
  ],
  "core": [
-  "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Malignance",
+  "Ionian Boots of Lucidity",
+  "Shadowflame",
+  "Luden's Echo"
  ],
  "fourth": [
   "Frozen Heart",
+  "Warmog's Armor",
   "Winter's Approach",
-  "Spirit Visage",
   "Jak'Sho, The Protean"
  ],
  "fifth": [
+  "Warmog's Armor",
   "Jak'Sho, The Protean",
   "Archangel's Staff",
-  "Spirit Visage",
-  "Frozen Heart"
+  "Spirit Visage"
  ],
  "sixth": [
-  "Zhonya's Hourglass",
+  "Warmog's Armor",
   "Archangel's Staff",
   "Void Staff",
   "Frozen Heart"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair",
+  "Lost Chapter",
+  "Malignance",
+  "Ionian Boots of Lucidity",
+  "Shadowflame",
+  "Luden's Echo",
   "Frozen Heart",
+  "Warmog's Armor",
   "Winter's Approach",
-  "Spirit Visage",
   "Jak'Sho, The Protean",
   "Archangel's Staff",
-  "Zhonya's Hourglass",
+  "Spirit Visage",
   "Void Staff"
  ]
 }

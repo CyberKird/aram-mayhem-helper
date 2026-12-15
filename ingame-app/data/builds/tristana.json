@@ -18,8 +18,8 @@
  "fourth": [
   "Bloodthirster",
   "Navori Flickerblade",
-  "The Collector",
-  "Runaan's Hurricane"
+  "Runaan's Hurricane",
+  "The Collector"
  ],
  "fifth": [
   "Bloodthirster",
@@ -30,8 +30,8 @@
  "sixth": [
   "Bloodthirster",
   "Kraken Slayer",
-  "Blade of The Ruined King",
-  "Phantom Dancer"
+  "Phantom Dancer",
+  "Navori Flickerblade"
  ],
  "pool": [
   "B. F. Sword",
@@ -41,10 +41,9 @@
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Navori Flickerblade",
-  "The Collector",
   "Runaan's Hurricane",
+  "The Collector",
   "Kraken Slayer",
-  "Phantom Dancer",
-  "Blade of The Ruined King"
+  "Phantom Dancer"
  ]
 }

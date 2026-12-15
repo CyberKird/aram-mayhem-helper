@@ -7,44 +7,43 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Refillable Potion",
+  "Tiamat"
  ],
  "core": [
-  "Heartsteel",
+  "Titanic Hydra",
   "Mercury's Treads",
   "Blade of The Ruined King",
-  "Overlord's Bloodmail"
+  "Spirit Visage"
  ],
  "fourth": [
   "Endless Hunger",
-  "Unending Despair",
+  "Overlord's Bloodmail",
   "Death's Dance",
-  "Jak'Sho, The Protean"
+  "Unending Despair"
  ],
  "fifth": [
+  "Overlord's Bloodmail",
   "Unending Despair",
   "Death's Dance",
-  "Jak'Sho, The Protean",
   "Endless Hunger"
  ],
  "sixth": [
-  "Death's Dance",
+  "Overlord's Bloodmail",
   "Unending Despair",
   "Endless Hunger",
-  "Void Staff"
+  "Death's Dance"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
+  "Refillable Potion",
+  "Tiamat",
+  "Titanic Hydra",
   "Mercury's Treads",
   "Blade of The Ruined King",
-  "Overlord's Bloodmail",
+  "Spirit Visage",
   "Endless Hunger",
-  "Unending Despair",
+  "Overlord's Bloodmail",
   "Death's Dance",
-  "Jak'Sho, The Protean",
-  "Void Staff"
+  "Unending Despair"
  ]
 }

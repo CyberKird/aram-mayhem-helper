@@ -12,8 +12,8 @@
  "core": [
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Shadowflame",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Warmog's Armor",
@@ -28,8 +28,8 @@
   "Malignance"
  ],
  "sixth": [
-  "Stormsurge",
   "Lich Bane",
+  "Stormsurge",
   "Void Staff",
   "Malignance"
  ],
@@ -37,8 +37,8 @@
   "Lost Chapter",
   "Luden's Echo",
   "Sorcerer's Shoes",
-  "Rabadon's Deathcap",
   "Shadowflame",
+  "Rabadon's Deathcap",
   "Warmog's Armor",
   "Lich Bane",
   "Void Staff",

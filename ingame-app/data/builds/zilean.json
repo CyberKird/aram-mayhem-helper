@@ -10,9 +10,9 @@
   "Lost Chapter"
  ],
  "core": [
-  "Luden's Echo",
-  "Ionian Boots of Lucidity",
   "Archangel's Staff",
+  "Ionian Boots of Lucidity",
+  "Luden's Echo",
   "Rabadon's Deathcap"
  ],
  "fourth": [
@@ -25,24 +25,26 @@
   "Winter's Approach",
   "Rod of Ages",
   "Blackfire Torch",
-  "Cosmic Drive"
+  "Malignance"
  ],
  "sixth": [
   "Rod of Ages",
   "Winter's Approach",
   "Blackfire Torch",
-  "Cosmic Drive"
+  "Banshee's Veil"
  ],
  "pool": [
   "Lost Chapter",
-  "Luden's Echo",
-  "Ionian Boots of Lucidity",
   "Archangel's Staff",
+  "Ionian Boots of Lucidity",
+  "Luden's Echo",
   "Rabadon's Deathcap",
   "Winter's Approach",
   "Blackfire Torch",
   "Cosmic Drive",
   "Cryptbloom",
-  "Rod of Ages"
+  "Rod of Ages",
+  "Malignance",
+  "Banshee's Veil"
  ]
 }

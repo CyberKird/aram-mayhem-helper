@@ -7,13 +7,14 @@
   "Mark"
  ],
  "starting": [
-  "Hextech Alternator"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
-  "Stormsurge",
-  "Sorcerer's Shoes",
   "Shadowflame",
-  "Rabadon's Deathcap"
+  "Sorcerer's Shoes",
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "fourth": [
   "Void Staff",
@@ -29,15 +30,16 @@
  "sixth": [
   "Banshee's Veil",
   "Void Staff",
-  "Hextech Rocketbelt",
-  "Zhonya's Hourglass"
+  "Cryptbloom",
+  "Hextech Rocketbelt"
  ],
  "pool": [
-  "Hextech Alternator",
-  "Stormsurge",
-  "Sorcerer's Shoes",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Shadowflame",
+  "Sorcerer's Shoes",
   "Rabadon's Deathcap",
+  "Stormsurge",
   "Void Staff",
   "Malignance",
   "Zhonya's Hourglass",

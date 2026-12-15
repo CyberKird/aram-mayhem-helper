@@ -8,23 +8,23 @@
  ],
  "starting": [
   "Long Sword",
-  "Guardian's Blade"
+  "Caulfield's Warhammer"
  ],
  "core": [
-  "The Collector",
+  "Hubris",
   "Berserker's Greaves",
-  "Axiom Arc",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Bloodthirster"
  ],
  "fourth": [
-  "Hubris",
+  "Axiom Arc",
   "Lord Dominik's Regards",
   "Essence Reaver",
-  "Bloodthirster"
+  "Mortal Reminder"
  ],
  "fifth": [
   "Endless Hunger",
-  "Hubris",
+  "Axiom Arc",
   "Lord Dominik's Regards",
   "Hexoptics C44"
  ],
@@ -32,19 +32,19 @@
   "Voltaic Cyclosword",
   "Endless Hunger",
   "Death's Dance",
-  "Hubris"
+  "Axiom Arc"
  ],
  "pool": [
   "Long Sword",
-  "Guardian's Blade",
-  "The Collector",
-  "Berserker's Greaves",
-  "Axiom Arc",
-  "Infinity Edge",
+  "Caulfield's Warhammer",
   "Hubris",
+  "Berserker's Greaves",
+  "Infinity Edge",
+  "Bloodthirster",
+  "Axiom Arc",
   "Lord Dominik's Regards",
   "Essence Reaver",
-  "Bloodthirster",
+  "Mortal Reminder",
   "Endless Hunger",
   "Hexoptics C44",
   "Voltaic Cyclosword",

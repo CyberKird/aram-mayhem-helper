@@ -12,9 +12,9 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
-  "Endless Hunger",
-  "Death's Dance"
+  "Plated Steelcaps",
+  "Death's Dance",
+  "Endless Hunger"
  ],
  "fourth": [
   "Overlord's Bloodmail",
@@ -24,27 +24,28 @@
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Voltaic Cyclosword",
   "Lord Dominik's Regards",
+  "Voltaic Cyclosword",
   "Spear of Shojin"
  ],
  "sixth": [
   "Lord Dominik's Regards",
   "Voltaic Cyclosword",
-  "Spear of Shojin",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Infinity Edge"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Mercury's Treads",
-  "Endless Hunger",
+  "Plated Steelcaps",
   "Death's Dance",
+  "Endless Hunger",
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Voltaic Cyclosword",
   "Lord Dominik's Regards",
-  "Spear of Shojin"
+  "Spear of Shojin",
+  "Infinity Edge"
  ]
 }

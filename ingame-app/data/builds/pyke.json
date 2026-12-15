@@ -12,9 +12,9 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
-  "Voltaic Cyclosword",
-  "Axiom Arc"
+  "Boots of Swiftness",
+  "Axiom Arc",
+  "Voltaic Cyclosword"
  ],
  "fourth": [
   "Endless Hunger",
@@ -26,7 +26,7 @@
   "Endless Hunger",
   "Death's Dance",
   "Profane Hydra",
-  "Youmuu's Ghostblade"
+  "Maw of Malmortius"
  ],
  "sixth": [
   "Endless Hunger",
@@ -38,13 +38,14 @@
   "Long Sword",
   "Serrated Dirk",
   "Hubris",
-  "Mercury's Treads",
-  "Voltaic Cyclosword",
+  "Boots of Swiftness",
   "Axiom Arc",
+  "Voltaic Cyclosword",
   "Endless Hunger",
   "Death's Dance",
   "Profane Hydra",
   "Youmuu's Ghostblade",
+  "Maw of Malmortius",
   "Edge of Night"
  ]
 }

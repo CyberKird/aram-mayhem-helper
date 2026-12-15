@@ -7,8 +7,8 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
-  "Lost Chapter"
+  "Blasting Wand",
+  "Amplifying Tome"
  ],
  "core": [
   "Malignance",
@@ -17,8 +17,8 @@
   "Rabadon's Deathcap"
  ],
  "fourth": [
-  "Randuin's Omen",
   "Jak'Sho, The Protean",
+  "Randuin's Omen",
   "Unending Despair",
   "Warmog's Armor"
  ],
@@ -35,14 +35,14 @@
   "Warmog's Armor"
  ],
  "pool": [
-  "Refillable Potion",
-  "Lost Chapter",
+  "Blasting Wand",
+  "Amplifying Tome",
   "Malignance",
   "Sorcerer's Shoes",
   "Stormsurge",
   "Rabadon's Deathcap",
-  "Randuin's Omen",
   "Jak'Sho, The Protean",
+  "Randuin's Omen",
   "Unending Despair",
   "Warmog's Armor"
  ]

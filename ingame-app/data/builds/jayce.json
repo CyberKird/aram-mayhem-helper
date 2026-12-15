@@ -11,43 +11,42 @@
   "Guardian's Blade"
  ],
  "core": [
-  "Hubris",
+  "Voltaic Cyclosword",
   "Ionian Boots of Lucidity",
-  "Endless Hunger",
-  "Manamune"
+  "Manamune",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
-  "Lord Dominik's Regards",
-  "Death's Dance",
+  "Endless Hunger",
   "Infinity Edge",
-  "Voltaic Cyclosword"
+  "Serylda's Grudge",
+  "The Collector"
  ],
  "fifth": [
+  "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
   "The Collector",
   "Edge of Night"
  ],
  "sixth": [
+  "Endless Hunger",
   "Death's Dance",
   "Youmuu's Ghostblade",
-  "Lord Dominik's Regards",
   "Serylda's Grudge"
  ],
  "pool": [
   "Tear of the Goddess",
   "Guardian's Blade",
-  "Hubris",
+  "Voltaic Cyclosword",
   "Ionian Boots of Lucidity",
-  "Endless Hunger",
   "Manamune",
   "Lord Dominik's Regards",
-  "Death's Dance",
+  "Endless Hunger",
   "Infinity Edge",
-  "Voltaic Cyclosword",
+  "Serylda's Grudge",
   "The Collector",
+  "Death's Dance",
   "Edge of Night",
-  "Youmuu's Ghostblade",
-  "Serylda's Grudge"
+  "Youmuu's Ghostblade"
  ]
 }

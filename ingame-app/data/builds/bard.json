@@ -18,19 +18,19 @@
  "fourth": [
   "Shadowflame",
   "Void Staff",
-  "Nashor's Tooth",
-  "Stormsurge"
+  "Stormsurge",
+  "Nashor's Tooth"
  ],
  "fifth": [
   "Void Staff",
   "Shadowflame",
   "Nashor's Tooth",
-  "Guinsoo's Rageblade"
+  "Stormsurge"
  ],
  "sixth": [
   "Void Staff",
-  "Shadowflame",
   "Stormsurge",
+  "Shadowflame",
   "Guinsoo's Rageblade"
  ],
  "pool": [
@@ -41,8 +41,8 @@
   "Rabadon's Deathcap",
   "Shadowflame",
   "Void Staff",
-  "Nashor's Tooth",
   "Stormsurge",
+  "Nashor's Tooth",
   "Guinsoo's Rageblade"
  ]
 }

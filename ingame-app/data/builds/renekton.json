@@ -12,15 +12,15 @@
  ],
  "core": [
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger"
  ],
  "fourth": [
   "Spear of Shojin",
   "Sterak's Gage",
-  "Black Cleaver",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Black Cleaver"
  ],
  "fifth": [
   "Overlord's Bloodmail",
@@ -38,13 +38,13 @@
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Mercury's Treads",
+  "Plated Steelcaps",
   "Death's Dance",
   "Endless Hunger",
   "Spear of Shojin",
   "Sterak's Gage",
-  "Black Cleaver",
   "Overlord's Bloodmail",
+  "Black Cleaver",
   "Maw of Malmortius"
  ]
 }

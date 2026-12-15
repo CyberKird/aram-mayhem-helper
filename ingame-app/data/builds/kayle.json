@@ -7,15 +7,15 @@
   "Ghost"
  ],
  "starting": [
-  "Boots",
   "Recurve Bow",
-  "Amplifying Tome"
+  "Amplifying Tome",
+  "Glowing Mote"
  ],
  "core": [
   "Nashor's Tooth",
   "Berserker's Greaves",
-  "Rabadon's Deathcap",
-  "Dusk and Dawn"
+  "Dusk and Dawn",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Shadowflame",
@@ -36,13 +36,13 @@
   "Shadowflame"
  ],
  "pool": [
-  "Boots",
   "Recurve Bow",
   "Amplifying Tome",
+  "Glowing Mote",
   "Nashor's Tooth",
   "Berserker's Greaves",
-  "Rabadon's Deathcap",
   "Dusk and Dawn",
+  "Rabadon's Deathcap",
   "Shadowflame",
   "Statikk Shiv",
   "Guinsoo's Rageblade",

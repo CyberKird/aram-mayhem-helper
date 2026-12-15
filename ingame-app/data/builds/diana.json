@@ -13,13 +13,13 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
-  "Unending Despair"
+  "Unending Despair",
+  "Spirit Visage"
  ],
  "fourth": [
   "Warmog's Armor",
-  "Riftmaker",
   "Jak'Sho, The Protean",
+  "Riftmaker",
   "Hollow Radiance"
  ],
  "fifth": [
@@ -39,11 +39,11 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
   "Unending Despair",
+  "Spirit Visage",
   "Warmog's Armor",
-  "Riftmaker",
   "Jak'Sho, The Protean",
+  "Riftmaker",
   "Hollow Radiance",
   "Dusk and Dawn"
  ]

@@ -19,12 +19,12 @@
  "fourth": [
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
-  "Axiom Arc"
+  "Axiom Arc",
+  "Maw of Malmortius"
  ],
  "fifth": [
-  "Voltaic Cyclosword",
   "Axiom Arc",
+  "Voltaic Cyclosword",
   "Lord Dominik's Regards",
   "Infinity Edge"
  ],
@@ -43,8 +43,8 @@
   "Endless Hunger",
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
   "Axiom Arc",
+  "Maw of Malmortius",
   "Voltaic Cyclosword"
  ]
 }

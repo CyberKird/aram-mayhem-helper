@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Mark"
+  "Ghost"
  ],
  "starting": [
   "Lost Chapter"
@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Banshee's Veil",
+  "Shadowflame",
   "Horizon Focus",
-  "Archangel's Staff",
-  "Void Staff"
+  "Archangel's Staff"
  ],
  "pool": [
   "Lost Chapter",

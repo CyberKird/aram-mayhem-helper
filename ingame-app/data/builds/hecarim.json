@@ -7,14 +7,14 @@
   "Mark"
  ],
  "starting": [
-  "Tear of the Goddess",
-  "Guardian's Blade"
+  "Long Sword",
+  "Pickaxe"
  ],
  "core": [
-  "Spear of Shojin",
+  "Endless Hunger",
   "Mercury's Treads",
-  "Manamune",
-  "Endless Hunger"
+  "Spear of Shojin",
+  "Manamune"
  ],
  "fourth": [
   "Death's Dance",
@@ -27,22 +27,21 @@
   "Eclipse"
  ],
  "sixth": [
-  "Black Cleaver",
   "Death's Dance",
+  "Black Cleaver",
   "Spirit Visage",
-  "Jak'Sho, The Protean"
+  "Eclipse"
  ],
  "pool": [
-  "Tear of the Goddess",
-  "Guardian's Blade",
-  "Spear of Shojin",
-  "Mercury's Treads",
-  "Manamune",
+  "Long Sword",
+  "Pickaxe",
   "Endless Hunger",
+  "Mercury's Treads",
+  "Spear of Shojin",
+  "Manamune",
   "Death's Dance",
   "Spirit Visage",
   "Black Cleaver",
-  "Eclipse",
-  "Jak'Sho, The Protean"
+  "Eclipse"
  ]
 }

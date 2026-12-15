@@ -12,7 +12,7 @@
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Unending Despair",
   "Warmog's Armor"
  ],
@@ -26,25 +26,26 @@
   "Riftmaker",
   "Hollow Radiance",
   "Winter's Approach",
-  "Spirit Visage"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Riftmaker",
   "Hollow Radiance",
   "Spirit Visage",
-  "Jak'Sho, The Protean"
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Unending Despair",
   "Warmog's Armor",
   "Hollow Radiance",
   "Winter's Approach",
   "Riftmaker",
   "Spirit Visage",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Force of Nature"
  ]
 }

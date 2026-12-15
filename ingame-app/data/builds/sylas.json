@@ -13,8 +13,8 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
-  "Riftmaker"
+  "Riftmaker",
+  "Spirit Visage"
  ],
  "fourth": [
   "Death's Dance",
@@ -25,13 +25,13 @@
  "fifth": [
   "Infinity Edge",
   "Void Staff",
-  "Rabadon's Deathcap",
-  "Stormsurge"
+  "Stormsurge",
+  "Rabadon's Deathcap"
  ],
  "sixth": [
   "Void Staff",
-  "Rabadon's Deathcap",
   "Jak'Sho, The Protean",
+  "Rabadon's Deathcap",
   "Stormsurge"
  ],
  "pool": [
@@ -39,8 +39,8 @@
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Spirit Visage",
   "Riftmaker",
+  "Spirit Visage",
   "Death's Dance",
   "Infinity Edge",
   "Rabadon's Deathcap",

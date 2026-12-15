@@ -12,40 +12,40 @@
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Axiom Arc",
-  "Infinity Edge"
+  "Blade of The Ruined King",
+  "Statikk Shiv"
  ],
  "fourth": [
-  "Lord Dominik's Regards",
+  "Axiom Arc",
   "Bloodthirster",
-  "Kraken Slayer",
-  "Blade of The Ruined King"
+  "Lord Dominik's Regards",
+  "Infinity Edge"
  ],
  "fifth": [
   "Endless Hunger",
+  "Axiom Arc",
   "Lord Dominik's Regards",
-  "Bloodthirster",
   "Yun Tal Wildarrows"
  ],
  "sixth": [
-  "Fiendhunter Bolts",
+  "Axiom Arc",
   "Edge of Night",
-  "Endless Hunger",
-  "Bloodthirster"
+  "Fiendhunter Bolts",
+  "Endless Hunger"
  ],
  "pool": [
   "Serrated Dirk",
   "The Collector",
   "Berserker's Greaves",
-  "Axiom Arc",
-  "Infinity Edge",
-  "Lord Dominik's Regards",
-  "Bloodthirster",
-  "Kraken Slayer",
   "Blade of The Ruined King",
+  "Statikk Shiv",
+  "Axiom Arc",
+  "Bloodthirster",
+  "Lord Dominik's Regards",
+  "Infinity Edge",
   "Endless Hunger",
   "Yun Tal Wildarrows",
-  "Fiendhunter Bolts",
-  "Edge of Night"
+  "Edge of Night",
+  "Fiendhunter Bolts"
  ]
 }

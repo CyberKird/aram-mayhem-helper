@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -24,18 +23,17 @@
  ],
  "fifth": [
   "Archangel's Staff",
-  "Rabadon's Deathcap",
+  "Rylai's Crystal Scepter",
   "Stormsurge",
-  "Rylai's Crystal Scepter"
+  "Rabadon's Deathcap"
  ],
  "sixth": [
   "Cryptbloom",
   "Stormsurge",
   "Zhonya's Hourglass",
-  "Void Staff"
+  "Archangel's Staff"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",

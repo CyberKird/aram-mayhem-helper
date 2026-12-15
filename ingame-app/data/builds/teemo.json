@@ -18,19 +18,19 @@
  "fourth": [
   "Statikk Shiv",
   "Rabadon's Deathcap",
-  "Lich Bane",
-  "Nashor's Tooth"
+  "Nashor's Tooth",
+  "Lich Bane"
  ],
  "fifth": [
   "Statikk Shiv",
   "Shadowflame",
   "Rabadon's Deathcap",
-  "Nashor's Tooth"
+  "Void Staff"
  ],
  "sixth": [
   "Stormsurge",
-  "Void Staff",
   "Shadowflame",
+  "Void Staff",
   "Rabadon's Deathcap"
  ],
  "pool": [
@@ -41,10 +41,10 @@
   "Liandry's Torment",
   "Statikk Shiv",
   "Rabadon's Deathcap",
-  "Lich Bane",
   "Nashor's Tooth",
+  "Lich Bane",
   "Shadowflame",
-  "Stormsurge",
-  "Void Staff"
+  "Void Staff",
+  "Stormsurge"
  ]
 }
