@@ -8,13 +8,13 @@
  ],
  "starting": [
   "Tear of the Goddess",
-  "Guardian's Blade"
+  "Serrated Dirk"
  ],
  "core": [
   "Hubris",
   "Ionian Boots of Lucidity",
-  "Manamune",
-  "Endless Hunger"
+  "The Collector",
+  "Manamune"
  ],
  "fourth": [
   "Terminus",
@@ -23,28 +23,29 @@
   "Edge of Night"
  ],
  "fifth": [
+  "Endless Hunger",
   "Terminus",
   "Voltaic Cyclosword",
-  "Edge of Night",
-  "Lord Dominik's Regards"
+  "Edge of Night"
  ],
  "sixth": [
+  "Endless Hunger",
   "Youmuu's Ghostblade",
   "Voltaic Cyclosword",
-  "Edge of Night",
-  "Terminus"
+  "Edge of Night"
  ],
  "pool": [
   "Tear of the Goddess",
-  "Guardian's Blade",
+  "Serrated Dirk",
   "Hubris",
   "Ionian Boots of Lucidity",
+  "The Collector",
   "Manamune",
-  "Endless Hunger",
   "Terminus",
   "Lord Dominik's Regards",
   "Voltaic Cyclosword",
   "Edge of Night",
+  "Endless Hunger",
   "Youmuu's Ghostblade"
  ]
 }

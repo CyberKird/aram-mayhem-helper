@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Warmog's Armor",
-  "Riftmaker",
   "Bloodletter's Curse",
-  "Shadowflame"
+  "Riftmaker",
+  "Void Staff"
  ],
  "pool": [
   "Lost Chapter",
@@ -43,6 +43,7 @@
   "Rabadon's Deathcap",
   "Warmog's Armor",
   "Shadowflame",
-  "Riftmaker"
+  "Riftmaker",
+  "Void Staff"
  ]
 }

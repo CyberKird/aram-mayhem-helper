@@ -7,45 +7,46 @@
   "Ghost"
  ],
  "starting": [
-  "Serrated Dirk"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
   "The Collector",
   "Berserker's Greaves",
-  "Blade of The Ruined King",
-  "Statikk Shiv"
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
   "Axiom Arc",
   "Bloodthirster",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
+  "Kraken Slayer",
+  "Blade of The Ruined King"
  ],
  "fifth": [
   "Endless Hunger",
   "Axiom Arc",
-  "Lord Dominik's Regards",
-  "Yun Tal Wildarrows"
+  "Bloodthirster",
+  "Fiendhunter Bolts"
  ],
  "sixth": [
   "Axiom Arc",
   "Edge of Night",
-  "Fiendhunter Bolts",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Fiendhunter Bolts"
  ],
  "pool": [
-  "Serrated Dirk",
+  "Long Sword",
+  "Guardian's Blade",
   "The Collector",
   "Berserker's Greaves",
-  "Blade of The Ruined King",
-  "Statikk Shiv",
+  "Infinity Edge",
+  "Lord Dominik's Regards",
   "Axiom Arc",
   "Bloodthirster",
-  "Lord Dominik's Regards",
-  "Infinity Edge",
+  "Kraken Slayer",
+  "Blade of The Ruined King",
   "Endless Hunger",
-  "Yun Tal Wildarrows",
-  "Edge of Night",
-  "Fiendhunter Bolts"
+  "Fiendhunter Bolts",
+  "Edge of Night"
  ]
 }

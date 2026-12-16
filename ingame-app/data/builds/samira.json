@@ -8,44 +8,44 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Guardian's Blade"
  ],
  "core": [
-  "Hubris",
-  "Mercury's Treads",
   "The Collector",
-  "Death's Dance"
+  "Mercury's Treads",
+  "Infinity Edge",
+  "Lord Dominik's Regards"
  ],
  "fourth": [
-  "Lord Dominik's Regards",
+  "Death's Dance",
   "Endless Hunger",
-  "Infinity Edge",
-  "Bloodthirster"
+  "Bloodthirster",
+  "Immortal Shieldbow"
  ],
  "fifth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
+  "Death's Dance",
   "Bloodthirster",
   "Immortal Shieldbow"
  ],
  "sixth": [
   "Endless Hunger",
-  "Maw of Malmortius",
-  "Lord Dominik's Regards",
-  "Bloodthirster"
+  "Death's Dance",
+  "Hubris",
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
-  "Hubris",
-  "Mercury's Treads",
+  "Guardian's Blade",
   "The Collector",
-  "Death's Dance",
-  "Lord Dominik's Regards",
-  "Endless Hunger",
+  "Mercury's Treads",
   "Infinity Edge",
+  "Lord Dominik's Regards",
+  "Death's Dance",
+  "Endless Hunger",
   "Bloodthirster",
   "Immortal Shieldbow",
+  "Hubris",
   "Maw of Malmortius"
  ]
 }

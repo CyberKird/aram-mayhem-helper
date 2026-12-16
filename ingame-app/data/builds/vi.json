@@ -13,39 +13,37 @@
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Death's Dance"
+  "The Collector",
+  "Infinity Edge"
  ],
  "fourth": [
+  "Endless Hunger",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "Axiom Arc",
-  "Sundered Sky"
+  "Death's Dance",
+  "Axiom Arc"
  ],
  "fifth": [
+  "Endless Hunger",
   "Lord Dominik's Regards",
   "Axiom Arc",
-  "Infinity Edge",
-  "Sterak's Gage"
+  "Death's Dance"
  ],
  "sixth": [
+  "Death's Dance",
+  "Endless Hunger",
   "Lord Dominik's Regards",
-  "Infinity Edge",
-  "Axiom Arc",
-  "Voltaic Cyclosword"
+  "Axiom Arc"
  ],
  "pool": [
   "Long Sword",
   "Caulfield's Warhammer",
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Death's Dance",
-  "Lord Dominik's Regards",
+  "The Collector",
   "Infinity Edge",
-  "Axiom Arc",
-  "Sundered Sky",
-  "Sterak's Gage",
-  "Voltaic Cyclosword"
+  "Endless Hunger",
+  "Lord Dominik's Regards",
+  "Death's Dance",
+  "Axiom Arc"
  ]
 }

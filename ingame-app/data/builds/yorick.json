@@ -4,7 +4,7 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Ghost"
+  "Mark"
  ],
  "starting": [
   "Giant's Belt",
@@ -12,20 +12,20 @@
  ],
  "core": [
   "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
-  "Unending Despair"
+  "Plated Steelcaps",
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Overlord's Bloodmail",
   "Sundered Sky",
-  "Spirit Visage",
-  "Spear of Shojin"
+  "Spear of Shojin",
+  "Iceborn Gauntlet"
  ],
  "fifth": [
   "Overlord's Bloodmail",
-  "Iceborn Gauntlet",
   "Spirit Visage",
+  "Iceborn Gauntlet",
   "Serylda's Grudge"
  ],
  "sixth": [
@@ -38,14 +38,14 @@
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
+  "Plated Steelcaps",
   "Unending Despair",
+  "Warmog's Armor",
   "Overlord's Bloodmail",
   "Sundered Sky",
-  "Spirit Visage",
   "Spear of Shojin",
   "Iceborn Gauntlet",
+  "Spirit Visage",
   "Serylda's Grudge",
   "Jak'Sho, The Protean"
  ]

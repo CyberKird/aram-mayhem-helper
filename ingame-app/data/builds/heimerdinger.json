@@ -10,39 +10,39 @@
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Liandry's Torment",
-  "Rabadon's Deathcap"
- ],
- "fourth": [
-  "Archangel's Staff",
-  "Shadowflame",
-  "Void Staff",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
   "Rylai's Crystal Scepter"
  ],
+ "fourth": [
+  "Rabadon's Deathcap",
+  "Archangel's Staff",
+  "Shadowflame",
+  "Void Staff"
+ ],
  "fifth": [
+  "Rabadon's Deathcap",
   "Shadowflame",
   "Archangel's Staff",
-  "Bloodletter's Curse",
-  "Void Staff"
+  "Bloodletter's Curse"
  ],
  "sixth": [
   "Banshee's Veil",
   "Shadowflame",
   "Void Staff",
-  "Archangel's Staff"
+  "Rabadon's Deathcap"
  ],
  "pool": [
   "Lost Chapter",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Liandry's Torment",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
+  "Rylai's Crystal Scepter",
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
   "Void Staff",
-  "Rylai's Crystal Scepter",
   "Bloodletter's Curse",
   "Banshee's Veil"
  ]

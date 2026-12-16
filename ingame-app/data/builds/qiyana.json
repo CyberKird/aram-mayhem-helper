@@ -12,40 +12,39 @@
  ],
  "core": [
   "Hubris",
-  "Ionian Boots of Lucidity",
-  "Endless Hunger",
-  "Lord Dominik's Regards"
+  "Mercury's Treads",
+  "Death's Dance",
+  "Endless Hunger"
  ],
  "fourth": [
-  "Death's Dance",
   "Manamune",
+  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
   "Serylda's Grudge"
  ],
  "fifth": [
-  "Death's Dance",
   "Manamune",
+  "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Axiom Arc"
+  "Voltaic Cyclosword"
  ],
  "sixth": [
-  "Death's Dance",
   "Maw of Malmortius",
   "Manamune",
+  "Lord Dominik's Regards",
   "Serylda's Grudge"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
-  "Ionian Boots of Lucidity",
-  "Endless Hunger",
-  "Lord Dominik's Regards",
+  "Mercury's Treads",
   "Death's Dance",
+  "Endless Hunger",
   "Manamune",
+  "Lord Dominik's Regards",
   "Voltaic Cyclosword",
   "Serylda's Grudge",
-  "Axiom Arc",
   "Maw of Malmortius"
  ]
 }

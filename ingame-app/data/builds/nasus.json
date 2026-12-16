@@ -12,38 +12,40 @@
  ],
  "core": [
   "Trinity Force",
-  "Ionian Boots of Lucidity",
-  "Frozen Heart",
-  "Spirit Visage"
+  "Mercury's Treads",
+  "Death's Dance",
+  "Endless Hunger"
  ],
  "fourth": [
-  "Endless Hunger",
   "Jak'Sho, The Protean",
   "Lord Dominik's Regards",
-  "Death's Dance"
+  "Frozen Heart",
+  "Force of Nature"
  ],
  "fifth": [
-  "Endless Hunger",
   "Lord Dominik's Regards",
-  "Death's Dance",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Unending Despair",
+  "Infinity Edge"
  ],
  "sixth": [
-  "Death's Dance",
-  "Endless Hunger",
   "Lord Dominik's Regards",
-  "Jak'Sho, The Protean"
+  "Jak'Sho, The Protean",
+  "Unending Despair",
+  "Force of Nature"
  ],
  "pool": [
   "Long Sword",
   "Sheen",
   "Trinity Force",
-  "Ionian Boots of Lucidity",
-  "Frozen Heart",
-  "Spirit Visage",
+  "Mercury's Treads",
+  "Death's Dance",
   "Endless Hunger",
   "Jak'Sho, The Protean",
   "Lord Dominik's Regards",
-  "Death's Dance"
+  "Frozen Heart",
+  "Force of Nature",
+  "Unending Despair",
+  "Infinity Edge"
  ]
 }

@@ -12,7 +12,7 @@
  ],
  "core": [
   "Statikk Shiv",
-  "Sorcerer's Shoes",
+  "Mercury's Treads",
   "Dusk and Dawn",
   "Riftmaker"
  ],
@@ -20,12 +20,12 @@
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Navori Flickerblade"
+  "Shadowflame"
  ],
  "fifth": [
   "Nashor's Tooth",
   "Rabadon's Deathcap",
-  "Hextech Gunblade",
+  "Shadowflame",
   "Navori Flickerblade"
  ],
  "sixth": [
@@ -38,14 +38,14 @@
   "Amplifying Tome",
   "Guardian's Blade",
   "Statikk Shiv",
-  "Sorcerer's Shoes",
+  "Mercury's Treads",
   "Dusk and Dawn",
   "Riftmaker",
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
+  "Shadowflame",
   "Navori Flickerblade",
-  "Overlord's Bloodmail",
-  "Shadowflame"
+  "Overlord's Bloodmail"
  ]
 }

@@ -23,8 +23,8 @@
   "Thornmail"
  ],
  "fifth": [
-  "Jak'Sho, The Protean",
   "Frozen Heart",
+  "Jak'Sho, The Protean",
   "Spirit Visage",
   "Overlord's Bloodmail"
  ],
@@ -32,7 +32,7 @@
   "Sunfire Aegis",
   "Frozen Heart",
   "Jak'Sho, The Protean",
-  "Overlord's Bloodmail"
+  "Force of Nature"
  ],
  "pool": [
   "Giant's Belt",
@@ -47,6 +47,7 @@
   "Thornmail",
   "Frozen Heart",
   "Spirit Visage",
-  "Sunfire Aegis"
+  "Sunfire Aegis",
+  "Force of Nature"
  ]
 }

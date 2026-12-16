@@ -10,7 +10,7 @@
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
+  "Luden's Echo",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Shadowflame"
@@ -18,13 +18,13 @@
  "fourth": [
   "Archangel's Staff",
   "Stormsurge",
-  "Horizon Focus",
+  "Void Staff",
   "Liandry's Torment"
  ],
  "fifth": [
-  "Archangel's Staff",
   "Stormsurge",
   "Horizon Focus",
+  "Archangel's Staff",
   "Cryptbloom"
  ],
  "sixth": [
@@ -35,14 +35,15 @@
  ],
  "pool": [
   "Lost Chapter",
-  "Blackfire Torch",
+  "Luden's Echo",
   "Sorcerer's Shoes",
   "Rabadon's Deathcap",
   "Shadowflame",
   "Archangel's Staff",
   "Stormsurge",
-  "Horizon Focus",
+  "Void Staff",
   "Liandry's Torment",
+  "Horizon Focus",
   "Cryptbloom",
   "Banshee's Veil"
  ]

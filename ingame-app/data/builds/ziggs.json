@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Horizon Focus",
-  "Cryptbloom",
   "Stormsurge",
-  "Void Staff"
+  "Cryptbloom",
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
@@ -43,7 +43,6 @@
   "Shadowflame",
   "Horizon Focus",
   "Archangel's Staff",
-  "Cryptbloom",
-  "Void Staff"
+  "Cryptbloom"
  ]
 }

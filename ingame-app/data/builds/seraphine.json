@@ -19,7 +19,7 @@
   "Archangel's Staff",
   "Rabadon's Deathcap",
   "Malignance",
-  "Stormsurge"
+  "Cryptbloom"
  ],
  "fifth": [
   "Archangel's Staff",
@@ -31,7 +31,7 @@
   "Archangel's Staff",
   "Stormsurge",
   "Cryptbloom",
-  "Rabadon's Deathcap"
+  "Shadowflame"
  ],
  "pool": [
   "Lost Chapter",
@@ -42,7 +42,8 @@
   "Archangel's Staff",
   "Rabadon's Deathcap",
   "Malignance",
+  "Cryptbloom",
   "Stormsurge",
-  "Cryptbloom"
+  "Shadowflame"
  ]
 }

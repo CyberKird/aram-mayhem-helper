@@ -7,46 +7,45 @@
   "Ghost"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Health Potion",
+  "Health Potion",
+  "Haunting Guise"
  ],
  "core": [
-  "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
-  "Riftmaker"
+  "Riftmaker",
+  "Sorcerer's Shoes",
+  "Rabadon's Deathcap",
+  "Shadowflame"
  ],
  "fourth": [
   "Overlord's Bloodmail",
   "Void Staff",
   "Stormsurge",
-  "Rabadon's Deathcap"
+  "Warmog's Armor"
  ],
  "fifth": [
   "Overlord's Bloodmail",
   "Stormsurge",
-  "Void Staff",
-  "Shadowflame"
+  "Warmog's Armor",
+  "Void Staff"
  ],
  "sixth": [
+  "Warmog's Armor",
   "Stormsurge",
   "Cosmic Drive",
-  "Spirit Visage",
-  "Shadowflame"
+  "Void Staff"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
-  "Mercury's Treads",
-  "Warmog's Armor",
+  "Health Potion",
+  "Haunting Guise",
   "Riftmaker",
+  "Sorcerer's Shoes",
+  "Rabadon's Deathcap",
+  "Shadowflame",
   "Overlord's Bloodmail",
   "Void Staff",
   "Stormsurge",
-  "Rabadon's Deathcap",
-  "Shadowflame",
-  "Cosmic Drive",
-  "Spirit Visage"
+  "Warmog's Armor",
+  "Cosmic Drive"
  ]
 }

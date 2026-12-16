@@ -19,8 +19,8 @@
  "fourth": [
   "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Spirit Visage",
-  "Sunfire Aegis"
+  "Sunfire Aegis",
+  "Spirit Visage"
  ],
  "fifth": [
   "Overlord's Bloodmail",
@@ -29,10 +29,10 @@
   "Spirit Visage"
  ],
  "sixth": [
-  "Hollow Radiance",
   "Overlord's Bloodmail",
+  "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Spirit Visage"
+  "Sunfire Aegis"
  ],
  "pool": [
   "Giant's Belt",
@@ -43,8 +43,8 @@
   "Warmog's Armor",
   "Hollow Radiance",
   "Jak'Sho, The Protean",
-  "Spirit Visage",
   "Sunfire Aegis",
+  "Spirit Visage",
   "Overlord's Bloodmail"
  ]
 }

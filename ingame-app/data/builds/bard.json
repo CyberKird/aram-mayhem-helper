@@ -7,42 +7,45 @@
   "Ghost"
  ],
  "starting": [
-  "Lost Chapter"
+  "Dagger",
+  "Dagger",
+  "Aether Wisp"
  ],
  "core": [
-  "Luden's Echo",
-  "Sorcerer's Shoes",
-  "Lich Bane",
-  "Rabadon's Deathcap"
+  "Statikk Shiv",
+  "Berserker's Greaves",
+  "Sword of Blossoming Dawn",
+  "Ardent Censer"
  ],
  "fourth": [
-  "Shadowflame",
+  "Rabadon's Deathcap",
   "Void Staff",
-  "Stormsurge",
-  "Nashor's Tooth"
+  "Shadowflame",
+  "Lich Bane"
  ],
  "fifth": [
   "Void Staff",
+  "Rabadon's Deathcap",
   "Shadowflame",
-  "Nashor's Tooth",
   "Stormsurge"
  ],
  "sixth": [
   "Void Staff",
   "Stormsurge",
   "Shadowflame",
-  "Guinsoo's Rageblade"
+  "Rabadon's Deathcap"
  ],
  "pool": [
-  "Lost Chapter",
-  "Luden's Echo",
-  "Sorcerer's Shoes",
-  "Lich Bane",
+  "Dagger",
+  "Aether Wisp",
+  "Statikk Shiv",
+  "Berserker's Greaves",
+  "Sword of Blossoming Dawn",
+  "Ardent Censer",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Void Staff",
-  "Stormsurge",
-  "Nashor's Tooth",
-  "Guinsoo's Rageblade"
+  "Shadowflame",
+  "Lich Bane",
+  "Stormsurge"
  ]
 }

@@ -7,45 +7,44 @@
   "Ghost"
  ],
  "starting": [
-  "Dagger",
-  "Dagger",
-  "Aether Wisp"
+  "Refillable Potion",
+  "Lost Chapter"
  ],
  "core": [
-  "Statikk Shiv",
+  "Luden's Echo",
   "Sorcerer's Shoes",
-  "Shadowflame",
-  "Manamune"
+  "Horizon Focus",
+  "Rabadon's Deathcap"
  ],
  "fourth": [
   "Dusk and Dawn",
-  "Rabadon's Deathcap",
   "Stormsurge",
-  "Horizon Focus"
+  "Shadowflame",
+  "Manamune"
  ],
  "fifth": [
   "Stormsurge",
   "Dusk and Dawn",
-  "Horizon Focus",
-  "Rabadon's Deathcap"
+  "Shadowflame",
+  "Void Staff"
  ],
  "sixth": [
   "Stormsurge",
-  "Horizon Focus",
   "Void Staff",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Shadowflame"
  ],
  "pool": [
-  "Dagger",
-  "Aether Wisp",
-  "Statikk Shiv",
+  "Refillable Potion",
+  "Lost Chapter",
+  "Luden's Echo",
   "Sorcerer's Shoes",
+  "Horizon Focus",
+  "Rabadon's Deathcap",
+  "Dusk and Dawn",
+  "Stormsurge",
   "Shadowflame",
   "Manamune",
-  "Dusk and Dawn",
-  "Rabadon's Deathcap",
-  "Stormsurge",
-  "Horizon Focus",
   "Void Staff",
   "Cryptbloom"
  ]

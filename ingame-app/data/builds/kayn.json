@@ -13,37 +13,37 @@
  "core": [
   "Hubris",
   "Mercury's Treads",
-  "Endless Hunger",
-  "Death's Dance"
+  "Axiom Arc",
+  "Endless Hunger"
  ],
  "fourth": [
   "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Axiom Arc",
+  "Death's Dance",
   "Spear of Shojin"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Serylda's Grudge",
   "Spear of Shojin",
-  "Axiom Arc"
+  "Death's Dance"
  ],
  "sixth": [
   "Lord Dominik's Regards",
+  "Death's Dance",
   "Spear of Shojin",
-  "Serylda's Grudge",
-  "Axiom Arc"
+  "Serylda's Grudge"
  ],
  "pool": [
   "Long Sword",
   "Guardian's Blade",
   "Hubris",
   "Mercury's Treads",
+  "Axiom Arc",
   "Endless Hunger",
-  "Death's Dance",
   "Lord Dominik's Regards",
   "Serylda's Grudge",
-  "Axiom Arc",
+  "Death's Dance",
   "Spear of Shojin"
  ]
 }

@@ -7,46 +7,41 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Haunting Guise"
  ],
  "core": [
-  "Heartsteel",
-  "Mercury's Treads",
   "Riftmaker",
-  "Unending Despair"
+  "Mercury's Treads",
+  "Liandry's Torment",
+  "Rylai's Crystal Scepter"
  ],
  "fourth": [
   "Warmog's Armor",
   "Dusk and Dawn",
-  "Spirit Visage",
-  "Liandry's Torment"
+  "Unending Despair",
+  "Spirit Visage"
  ],
  "fifth": [
   "Warmog's Armor",
   "Dusk and Dawn",
-  "Spirit Visage",
-  "Rylai's Crystal Scepter"
+  "Unending Despair",
+  "Spirit Visage"
  ],
  "sixth": [
   "Dusk and Dawn",
-  "Warmog's Armor",
-  "Rabadon's Deathcap",
-  "Jak'Sho, The Protean"
- ],
- "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
-  "Mercury's Treads",
-  "Riftmaker",
   "Unending Despair",
   "Warmog's Armor",
-  "Dusk and Dawn",
-  "Spirit Visage",
+  "Spirit Visage"
+ ],
+ "pool": [
+  "Haunting Guise",
+  "Riftmaker",
+  "Mercury's Treads",
   "Liandry's Torment",
   "Rylai's Crystal Scepter",
-  "Rabadon's Deathcap",
-  "Jak'Sho, The Protean"
+  "Warmog's Armor",
+  "Dusk and Dawn",
+  "Unending Despair",
+  "Spirit Visage"
  ]
 }

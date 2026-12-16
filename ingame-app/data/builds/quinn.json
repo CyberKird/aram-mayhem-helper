@@ -23,8 +23,8 @@
   "Blade of The Ruined King"
  ],
  "fifth": [
-  "Edge of Night",
   "Bloodthirster",
+  "Edge of Night",
   "Voltaic Cyclosword",
   "Kraken Slayer"
  ],
@@ -32,7 +32,7 @@
   "Edge of Night",
   "Phantom Dancer",
   "Bloodthirster",
-  "Statikk Shiv"
+  "Voltaic Cyclosword"
  ],
  "pool": [
   "Long Sword",
@@ -47,7 +47,6 @@
   "Blade of The Ruined King",
   "Edge of Night",
   "Kraken Slayer",
-  "Phantom Dancer",
-  "Statikk Shiv"
+  "Phantom Dancer"
  ]
 }

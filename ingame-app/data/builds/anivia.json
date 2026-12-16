@@ -13,40 +13,40 @@
  "core": [
   "Rod of Ages",
   "Sorcerer's Shoes",
-  "Archangel's Staff",
-  "Malignance"
+  "Liandry's Torment",
+  "Archangel's Staff"
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Liandry's Torment",
   "Shadowflame",
-  "Void Staff"
+  "Void Staff",
+  "Blackfire Torch"
  ],
  "fifth": [
   "Bloodletter's Curse",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Blackfire Torch"
+  "Malignance"
  ],
  "sixth": [
   "Bloodletter's Curse",
   "Zhonya's Hourglass",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Shadowflame",
+  "Rabadon's Deathcap"
  ],
  "pool": [
   "Blasting Wand",
   "Tear of the Goddess",
   "Rod of Ages",
   "Sorcerer's Shoes",
-  "Archangel's Staff",
-  "Malignance",
-  "Rabadon's Deathcap",
   "Liandry's Torment",
+  "Archangel's Staff",
+  "Rabadon's Deathcap",
   "Shadowflame",
   "Void Staff",
-  "Bloodletter's Curse",
   "Blackfire Torch",
+  "Bloodletter's Curse",
+  "Malignance",
   "Zhonya's Hourglass"
  ]
 }

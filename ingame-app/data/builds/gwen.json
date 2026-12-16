@@ -7,43 +7,43 @@
   "Mark"
  ],
  "starting": [
-  "Blasting Wand",
-  "Amplifying Tome"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
   "Nashor's Tooth",
   "Sorcerer's Shoes",
   "Dusk and Dawn",
-  "Shadowflame"
+  "Riftmaker"
  ],
  "fourth": [
   "Rabadon's Deathcap",
   "Void Staff",
-  "Riftmaker",
+  "Shadowflame",
   "Spirit Visage"
  ],
  "fifth": [
   "Rabadon's Deathcap",
   "Void Staff",
-  "Riftmaker",
+  "Shadowflame",
   "Spirit Visage"
  ],
  "sixth": [
   "Void Staff",
   "Rabadon's Deathcap",
-  "Riftmaker",
+  "Shadowflame",
   "Cosmic Drive"
  ],
  "pool": [
-  "Blasting Wand",
   "Amplifying Tome",
+  "Guardian's Orb",
   "Nashor's Tooth",
   "Sorcerer's Shoes",
   "Dusk and Dawn",
-  "Shadowflame",
+  "Riftmaker",
   "Rabadon's Deathcap",
   "Void Staff",
-  "Riftmaker",
+  "Shadowflame",
   "Spirit Visage",
   "Cosmic Drive"
  ]

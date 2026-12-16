@@ -7,43 +7,46 @@
   "Mark"
  ],
  "starting": [
-  "Blasting Wand",
-  "Amplifying Tome"
+  "Giant's Belt",
+  "Ruby Crystal"
  ],
  "core": [
-  "Malignance",
-  "Sorcerer's Shoes",
-  "Stormsurge",
-  "Rabadon's Deathcap"
+  "Heartsteel",
+  "Plated Steelcaps",
+  "Unending Despair",
+  "Warmog's Armor"
  ],
  "fourth": [
   "Jak'Sho, The Protean",
   "Randuin's Omen",
-  "Unending Despair",
-  "Warmog's Armor"
+  "Thornmail",
+  "Rabadon's Deathcap"
  ],
  "fifth": [
   "Randuin's Omen",
   "Jak'Sho, The Protean",
-  "Unending Despair",
-  "Warmog's Armor"
+  "Thornmail",
+  "Zhonya's Hourglass"
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Unending Despair",
   "Randuin's Omen",
-  "Warmog's Armor"
+  "Banshee's Veil",
+  "Cryptbloom"
  ],
  "pool": [
-  "Blasting Wand",
-  "Amplifying Tome",
-  "Malignance",
-  "Sorcerer's Shoes",
-  "Stormsurge",
-  "Rabadon's Deathcap",
+  "Giant's Belt",
+  "Ruby Crystal",
+  "Heartsteel",
+  "Plated Steelcaps",
+  "Unending Despair",
+  "Warmog's Armor",
   "Jak'Sho, The Protean",
   "Randuin's Omen",
-  "Unending Despair",
-  "Warmog's Armor"
+  "Thornmail",
+  "Rabadon's Deathcap",
+  "Zhonya's Hourglass",
+  "Banshee's Veil",
+  "Cryptbloom"
  ]
 }

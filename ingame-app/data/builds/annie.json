@@ -12,39 +12,38 @@
  "core": [
   "Malignance",
   "Sorcerer's Shoes",
-  "Liandry's Torment",
-  "Shadowflame"
+  "Rylai's Crystal Scepter",
+  "Liandry's Torment"
  ],
  "fourth": [
   "Rabadon's Deathcap",
-  "Rylai's Crystal Scepter",
   "Stormsurge",
+  "Shadowflame",
   "Void Staff"
  ],
  "fifth": [
   "Archangel's Staff",
-  "Rylai's Crystal Scepter",
-  "Stormsurge",
-  "Rabadon's Deathcap"
+  "Shadowflame",
+  "Rabadon's Deathcap",
+  "Stormsurge"
  ],
  "sixth": [
   "Cryptbloom",
+  "Shadowflame",
   "Stormsurge",
-  "Zhonya's Hourglass",
   "Archangel's Staff"
  ],
  "pool": [
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
-  "Liandry's Torment",
-  "Shadowflame",
-  "Rabadon's Deathcap",
   "Rylai's Crystal Scepter",
+  "Liandry's Torment",
+  "Rabadon's Deathcap",
   "Stormsurge",
+  "Shadowflame",
   "Void Staff",
   "Archangel's Staff",
-  "Cryptbloom",
-  "Zhonya's Hourglass"
+  "Cryptbloom"
  ]
 }

@@ -26,12 +26,12 @@
   "Manamune",
   "Winter's Approach",
   "Rabadon's Deathcap",
-  "Riftmaker"
+  "Shadowflame"
  ],
  "sixth": [
   "Winter's Approach",
+  "Manamune",
   "Lich Bane",
-  "Riftmaker",
   "Rabadon's Deathcap"
  ],
  "pool": [
@@ -45,7 +45,6 @@
   "Rabadon's Deathcap",
   "Winter's Approach",
   "Shadowflame",
-  "Riftmaker",
   "Lich Bane"
  ]
 }

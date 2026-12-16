@@ -26,13 +26,13 @@
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
   "Bloodthirster",
-  "Experimental Hexplate"
+  "Phantom Dancer"
  ],
  "sixth": [
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Kaenic Rookern",
-  "Experimental Hexplate"
+  "Mercurial Scimitar"
  ],
  "pool": [
   "Long Sword",
@@ -46,6 +46,8 @@
   "Infinity Edge",
   "Experimental Hexplate",
   "Bloodthirster",
-  "Kaenic Rookern"
+  "Phantom Dancer",
+  "Kaenic Rookern",
+  "Mercurial Scimitar"
  ]
 }

@@ -7,20 +7,19 @@
   "Ghost"
  ],
  "starting": [
-  "Fated Ashes",
-  "Tear of the Goddess"
+  "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
   "Liandry's Torment",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
   "Rabadon's Deathcap"
  ],
  "fourth": [
   "Archangel's Staff",
   "Shadowflame",
-  "Cryptbloom",
-  "Void Staff"
+  "Void Staff",
+  "Cryptbloom"
  ],
  "fifth": [
   "Shadowflame",
@@ -30,21 +29,20 @@
  ],
  "sixth": [
   "Banshee's Veil",
-  "Void Staff",
+  "Stormsurge",
   "Cryptbloom",
-  "Archangel's Staff"
+  "Void Staff"
  ],
  "pool": [
-  "Fated Ashes",
-  "Tear of the Goddess",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
+  "Lost Chapter",
   "Liandry's Torment",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
-  "Cryptbloom",
   "Void Staff",
+  "Cryptbloom",
   "Stormsurge",
   "Banshee's Veil"
  ]

@@ -7,45 +7,44 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Heartsteel",
+  "Trinity Force",
   "Mercury's Treads",
   "Blade of The Ruined King",
-  "Titanic Hydra"
+  "Death's Dance"
  ],
  "fourth": [
-  "Death's Dance",
   "Overlord's Bloodmail",
-  "Trinity Force",
-  "Warmog's Armor"
+  "Titanic Hydra",
+  "Warmog's Armor",
+  "Spirit Visage"
  ],
  "fifth": [
   "Endless Hunger",
   "Overlord's Bloodmail",
-  "Death's Dance",
+  "Titanic Hydra",
   "Warmog's Armor"
  ],
  "sixth": [
   "Endless Hunger",
-  "Death's Dance",
   "Overlord's Bloodmail",
+  "Titanic Hydra",
   "Spirit Visage"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
+  "Long Sword",
+  "Guardian's Blade",
+  "Trinity Force",
   "Mercury's Treads",
   "Blade of The Ruined King",
-  "Titanic Hydra",
   "Death's Dance",
   "Overlord's Bloodmail",
-  "Trinity Force",
+  "Titanic Hydra",
   "Warmog's Armor",
-  "Endless Hunger",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Endless Hunger"
  ]
 }

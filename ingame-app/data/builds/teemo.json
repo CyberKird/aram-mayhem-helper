@@ -12,39 +12,39 @@
  "core": [
   "Malignance",
   "Sorcerer's Shoes",
-  "Blackfire Torch",
+  "Statikk Shiv",
   "Liandry's Torment"
  ],
  "fourth": [
-  "Statikk Shiv",
   "Rabadon's Deathcap",
   "Nashor's Tooth",
-  "Lich Bane"
+  "Lich Bane",
+  "Shadowflame"
  ],
  "fifth": [
-  "Statikk Shiv",
   "Shadowflame",
   "Rabadon's Deathcap",
-  "Void Staff"
+  "Void Staff",
+  "Nashor's Tooth"
  ],
  "sixth": [
   "Stormsurge",
   "Shadowflame",
   "Void Staff",
-  "Rabadon's Deathcap"
+  "Blackfire Torch"
  ],
  "pool": [
   "Lost Chapter",
   "Malignance",
   "Sorcerer's Shoes",
-  "Blackfire Torch",
-  "Liandry's Torment",
   "Statikk Shiv",
+  "Liandry's Torment",
   "Rabadon's Deathcap",
   "Nashor's Tooth",
   "Lich Bane",
   "Shadowflame",
   "Void Staff",
-  "Stormsurge"
+  "Stormsurge",
+  "Blackfire Torch"
  ]
 }

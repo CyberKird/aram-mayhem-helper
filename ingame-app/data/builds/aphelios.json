@@ -20,7 +20,7 @@
   "Hexoptics C44",
   "Bloodthirster",
   "Runaan's Hurricane",
-  "Blade of The Ruined King"
+  "Mortal Reminder"
  ],
  "fifth": [
   "Death's Dance",
@@ -32,7 +32,7 @@
   "Death's Dance",
   "Endless Hunger",
   "Bloodthirster",
-  "Hexoptics C44"
+  "Phantom Dancer"
  ],
  "pool": [
   "Long Sword",
@@ -44,9 +44,10 @@
   "Hexoptics C44",
   "Bloodthirster",
   "Runaan's Hurricane",
-  "Blade of The Ruined King",
+  "Mortal Reminder",
   "Death's Dance",
   "Immortal Shieldbow",
-  "Endless Hunger"
+  "Endless Hunger",
+  "Phantom Dancer"
  ]
 }

@@ -7,20 +7,20 @@
   "Mark"
  ],
  "starting": [
-  "Refillable Potion",
-  "Tiamat"
+  "Long Sword",
+  "Serrated Dirk"
  ],
  "core": [
-  "Stridebreaker",
+  "Hubris",
   "Mercury's Treads",
-  "Experimental Hexplate",
-  "Axiom Arc"
+  "Axiom Arc",
+  "The Collector"
  ],
  "fourth": [
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Endless Hunger",
@@ -35,15 +35,15 @@
   "Voltaic Cyclosword"
  ],
  "pool": [
-  "Refillable Potion",
-  "Tiamat",
-  "Stridebreaker",
+  "Long Sword",
+  "Serrated Dirk",
+  "Hubris",
   "Mercury's Treads",
-  "Experimental Hexplate",
   "Axiom Arc",
+  "The Collector",
   "Endless Hunger",
   "Death's Dance",
-  "Lord Dominik's Regards",
-  "Voltaic Cyclosword"
+  "Voltaic Cyclosword",
+  "Lord Dominik's Regards"
  ]
 }

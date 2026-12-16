@@ -21,7 +21,7 @@
   "Winter's Approach",
   "Riftmaker",
   "Actualizer",
-  "Void Staff"
+  "Shadowflame"
  ],
  "fifth": [
   "Riftmaker",
@@ -30,8 +30,8 @@
   "Shadowflame"
  ],
  "sixth": [
-  "Riftmaker",
   "Actualizer",
+  "Riftmaker",
   "Winter's Approach",
   "Shadowflame"
  ],
@@ -46,7 +46,6 @@
   "Winter's Approach",
   "Riftmaker",
   "Actualizer",
-  "Void Staff",
   "Shadowflame"
  ]
 }

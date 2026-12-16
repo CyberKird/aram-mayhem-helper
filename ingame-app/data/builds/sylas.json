@@ -7,20 +7,20 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Long Sword",
+  "Guardian's Blade"
  ],
  "core": [
-  "Heartsteel",
+  "Essence Reaver",
   "Mercury's Treads",
-  "Riftmaker",
-  "Spirit Visage"
+  "Rite of Ruin",
+  "Death's Dance"
  ],
  "fourth": [
-  "Death's Dance",
   "Infinity Edge",
   "Rabadon's Deathcap",
-  "Void Staff"
+  "Void Staff",
+  "Lich Bane"
  ],
  "fifth": [
   "Infinity Edge",
@@ -31,20 +31,20 @@
  "sixth": [
   "Void Staff",
   "Jak'Sho, The Protean",
-  "Rabadon's Deathcap",
-  "Stormsurge"
+  "Stormsurge",
+  "Lich Bane"
  ],
  "pool": [
-  "Giant's Belt",
-  "Ruby Crystal",
-  "Heartsteel",
+  "Long Sword",
+  "Guardian's Blade",
+  "Essence Reaver",
   "Mercury's Treads",
-  "Riftmaker",
-  "Spirit Visage",
+  "Rite of Ruin",
   "Death's Dance",
   "Infinity Edge",
   "Rabadon's Deathcap",
   "Void Staff",
+  "Lich Bane",
   "Stormsurge",
   "Jak'Sho, The Protean"
  ]

@@ -7,42 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Lost Chapter"
+  "Amplifying Tome",
+  "Sheen"
  ],
  "core": [
-  "Luden's Echo",
+  "Lich Bane",
   "Sorcerer's Shoes",
   "Shadowflame",
   "Rabadon's Deathcap"
  ],
  "fourth": [
   "Warmog's Armor",
-  "Lich Bane",
   "Void Staff",
-  "Stormsurge"
+  "Stormsurge",
+  "Unending Despair"
  ],
  "fifth": [
-  "Lich Bane",
   "Stormsurge",
   "Void Staff",
+  "Warmog's Armor",
   "Malignance"
  ],
  "sixth": [
-  "Lich Bane",
-  "Stormsurge",
   "Void Staff",
+  "Stormsurge",
+  "Cryptbloom",
   "Malignance"
  ],
  "pool": [
-  "Lost Chapter",
-  "Luden's Echo",
+  "Amplifying Tome",
+  "Sheen",
+  "Lich Bane",
   "Sorcerer's Shoes",
   "Shadowflame",
   "Rabadon's Deathcap",
   "Warmog's Armor",
-  "Lich Bane",
   "Void Staff",
   "Stormsurge",
-  "Malignance"
+  "Unending Despair",
+  "Malignance",
+  "Cryptbloom"
  ]
 }

@@ -18,20 +18,20 @@
  "fourth": [
   "Lich Bane",
   "Shadowflame",
-  "Void Staff",
-  "Horizon Focus"
+  "Horizon Focus",
+  "Void Staff"
  ],
  "fifth": [
   "Lich Bane",
   "Shadowflame",
-  "Cryptbloom",
+  "Banshee's Veil",
   "Horizon Focus"
  ],
  "sixth": [
   "Lich Bane",
-  "Shadowflame",
   "Cryptbloom",
-  "Horizon Focus"
+  "Shadowflame",
+  "Banshee's Veil"
  ],
  "pool": [
   "Lost Chapter",
@@ -41,8 +41,9 @@
   "Rabadon's Deathcap",
   "Lich Bane",
   "Shadowflame",
-  "Void Staff",
   "Horizon Focus",
+  "Void Staff",
+  "Banshee's Veil",
   "Cryptbloom"
  ]
 }

@@ -19,20 +19,20 @@
  "fourth": [
   "Staff of Flowing Water",
   "Dawncore",
-  "Redemption",
-  "Echoes of Helia"
+  "Echoes of Helia",
+  "Redemption"
  ],
  "fifth": [
-  "Staff of Flowing Water",
   "Dawncore",
+  "Staff of Flowing Water",
   "Echoes of Helia",
   "Redemption"
  ],
  "sixth": [
   "Staff of Flowing Water",
+  "Sword of Blossoming Dawn",
   "Dawncore",
-  "Echoes of Helia",
-  "Redemption"
+  "Echoes of Helia"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -43,7 +43,8 @@
   "Whispering Circlet",
   "Staff of Flowing Water",
   "Dawncore",
+  "Echoes of Helia",
   "Redemption",
-  "Echoes of Helia"
+  "Sword of Blossoming Dawn"
  ]
 }

@@ -8,44 +8,44 @@
  ],
  "starting": [
   "Long Sword",
-  "Serrated Dirk"
+  "Guardian's Blade"
  ],
  "core": [
   "Hubris",
   "Boots of Swiftness",
   "Axiom Arc",
-  "Voltaic Cyclosword"
+  "Death's Dance"
  ],
  "fourth": [
   "Endless Hunger",
-  "Death's Dance",
+  "Voltaic Cyclosword",
   "Profane Hydra",
   "Youmuu's Ghostblade"
  ],
  "fifth": [
   "Endless Hunger",
-  "Death's Dance",
   "Profane Hydra",
-  "Maw of Malmortius"
+  "Voltaic Cyclosword",
+  "Youmuu's Ghostblade"
  ],
  "sixth": [
   "Endless Hunger",
   "Youmuu's Ghostblade",
-  "Death's Dance",
-  "Edge of Night"
+  "Edge of Night",
+  "Maw of Malmortius"
  ],
  "pool": [
   "Long Sword",
-  "Serrated Dirk",
+  "Guardian's Blade",
   "Hubris",
   "Boots of Swiftness",
   "Axiom Arc",
-  "Voltaic Cyclosword",
-  "Endless Hunger",
   "Death's Dance",
+  "Endless Hunger",
+  "Voltaic Cyclosword",
   "Profane Hydra",
   "Youmuu's Ghostblade",
-  "Maw of Malmortius",
-  "Edge of Night"
+  "Edge of Night",
+  "Maw of Malmortius"
  ]
 }

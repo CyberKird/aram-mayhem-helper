@@ -8,25 +8,26 @@
  ],
  "starting": [
   "Dagger",
-  "Berserker's Greaves"
+  "Dagger",
+  "Vampiric Scepter"
  ],
  "core": [
   "Blade of The Ruined King",
   "Berserker's Greaves",
-  "Guinsoo's Rageblade",
-  "Runaan's Hurricane"
+  "Runaan's Hurricane",
+  "Guinsoo's Rageblade"
  ],
  "fourth": [
   "Rabadon's Deathcap",
   "Archangel's Staff",
-  "Shadowflame",
-  "Terminus"
+  "Terminus",
+  "Shadowflame"
  ],
  "fifth": [
   "Terminus",
   "Rabadon's Deathcap",
-  "Shadowflame",
-  "Archangel's Staff"
+  "Archangel's Staff",
+  "Kraken Slayer"
  ],
  "sixth": [
   "Terminus",
@@ -36,14 +37,16 @@
  ],
  "pool": [
   "Dagger",
-  "Berserker's Greaves",
+  "Vampiric Scepter",
   "Blade of The Ruined King",
-  "Guinsoo's Rageblade",
+  "Berserker's Greaves",
   "Runaan's Hurricane",
+  "Guinsoo's Rageblade",
   "Rabadon's Deathcap",
   "Archangel's Staff",
-  "Shadowflame",
   "Terminus",
+  "Shadowflame",
+  "Kraken Slayer",
   "Wit's End",
   "Void Staff"
  ]

@@ -7,44 +7,47 @@
   "Ghost"
  ],
  "starting": [
-  "Zeal"
+  "Dagger",
+  "Guardian's Blade"
  ],
  "core": [
-  "Runaan's Hurricane",
-  "Berserker's Greaves",
   "Statikk Shiv",
-  "Blade of The Ruined King"
+  "Boots of Swiftness",
+  "Sword of Blossoming Dawn",
+  "Echoes of Helia"
  ],
  "fourth": [
   "Dawncore",
   "Moonstone Renewer",
-  "Hexoptics C44",
-  "Manamune"
+  "Runaan's Hurricane",
+  "Hexoptics C44"
  ],
  "fifth": [
   "Ardent Censer",
   "Dawncore",
   "Hexoptics C44",
-  "Manamune"
+  "Runaan's Hurricane"
  ],
  "sixth": [
   "Hexoptics C44",
-  "Manamune",
   "Bloodthirster",
+  "Manamune",
   "Lord Dominik's Regards"
  ],
  "pool": [
-  "Zeal",
-  "Runaan's Hurricane",
-  "Berserker's Greaves",
+  "Dagger",
+  "Guardian's Blade",
   "Statikk Shiv",
-  "Blade of The Ruined King",
+  "Boots of Swiftness",
+  "Sword of Blossoming Dawn",
+  "Echoes of Helia",
   "Dawncore",
   "Moonstone Renewer",
+  "Runaan's Hurricane",
   "Hexoptics C44",
-  "Manamune",
   "Ardent Censer",
   "Bloodthirster",
+  "Manamune",
   "Lord Dominik's Regards"
  ]
 }

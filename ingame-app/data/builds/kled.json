@@ -24,15 +24,15 @@
  ],
  "fifth": [
   "Warmog's Armor",
-  "Jak'Sho, The Protean",
+  "Unending Despair",
   "Sundered Sky",
-  "Endless Hunger"
+  "Jak'Sho, The Protean"
  ],
  "sixth": [
   "Warmog's Armor",
-  "Jak'Sho, The Protean",
   "Sterak's Gage",
-  "Endless Hunger"
+  "Jak'Sho, The Protean",
+  "Black Cleaver"
  ],
  "pool": [
   "Giant's Belt",
@@ -45,7 +45,9 @@
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Sundered Sky",
+  "Unending Despair",
   "Jak'Sho, The Protean",
-  "Sterak's Gage"
+  "Sterak's Gage",
+  "Black Cleaver"
  ]
 }

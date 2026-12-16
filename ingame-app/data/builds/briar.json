@@ -14,25 +14,25 @@
   "The Collector",
   "Mercury's Treads",
   "Death's Dance",
-  "Endless Hunger"
+  "Lord Dominik's Regards"
  ],
  "fourth": [
-  "Lord Dominik's Regards",
+  "Endless Hunger",
   "Infinity Edge",
-  "Spirit Visage",
-  "Mortal Reminder"
+  "Mortal Reminder",
+  "Spirit Visage"
  ],
  "fifth": [
-  "Lord Dominik's Regards",
+  "Endless Hunger",
   "Infinity Edge",
   "Spirit Visage",
-  "Sundered Sky"
+  "Blade of The Ruined King"
  ],
  "sixth": [
-  "Lord Dominik's Regards",
+  "Endless Hunger",
   "Infinity Edge",
-  "Sterak's Gage",
-  "Spirit Visage"
+  "Spirit Visage",
+  "Sterak's Gage"
  ],
  "pool": [
   "Long Sword",
@@ -40,12 +40,12 @@
   "The Collector",
   "Mercury's Treads",
   "Death's Dance",
-  "Endless Hunger",
   "Lord Dominik's Regards",
+  "Endless Hunger",
   "Infinity Edge",
-  "Spirit Visage",
   "Mortal Reminder",
-  "Sundered Sky",
+  "Spirit Visage",
+  "Blade of The Ruined King",
   "Sterak's Gage"
  ]
 }
