@@ -18,21 +18,21 @@
  ],
  "fourth": [
   "Spear of Shojin",
-  "Archangel's Staff",
   "Lord Dominik's Regards",
+  "Archangel's Staff",
   "Serylda's Grudge"
  ],
  "fifth": [
   "Serylda's Grudge",
   "Spear of Shojin",
   "Archangel's Staff",
-  "Axiom Arc"
+  "Lord Dominik's Regards"
  ],
  "sixth": [
   "Stormsurge",
   "Archangel's Staff",
   "Axiom Arc",
-  "Serylda's Grudge"
+  "Horizon Focus"
  ],
  "pool": [
   "Tear of the Goddess",
@@ -42,10 +42,11 @@
   "Manamune",
   "Endless Hunger",
   "Spear of Shojin",
-  "Archangel's Staff",
   "Lord Dominik's Regards",
+  "Archangel's Staff",
   "Serylda's Grudge",
+  "Stormsurge",
   "Axiom Arc",
-  "Stormsurge"
+  "Horizon Focus"
  ]
 }

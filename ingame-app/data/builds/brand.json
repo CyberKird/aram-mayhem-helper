@@ -10,10 +10,10 @@
   "Lost Chapter"
  ],
  "core": [
-  "Blackfire Torch",
+  "Liandry's Torment",
   "Sorcerer's Shoes",
-  "Rylai's Crystal Scepter",
-  "Liandry's Torment"
+  "Blackfire Torch",
+  "Rylai's Crystal Scepter"
  ],
  "fourth": [
   "Bloodletter's Curse",
@@ -35,10 +35,10 @@
  ],
  "pool": [
   "Lost Chapter",
-  "Blackfire Torch",
-  "Sorcerer's Shoes",
-  "Rylai's Crystal Scepter",
   "Liandry's Torment",
+  "Sorcerer's Shoes",
+  "Blackfire Torch",
+  "Rylai's Crystal Scepter",
   "Bloodletter's Curse",
   "Archangel's Staff",
   "Rabadon's Deathcap",

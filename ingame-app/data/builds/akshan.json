@@ -23,10 +23,10 @@
   "Blade of The Ruined King"
  ],
  "fifth": [
-  "Endless Hunger",
   "Axiom Arc",
+  "Endless Hunger",
   "Bloodthirster",
-  "Fiendhunter Bolts"
+  "Yun Tal Wildarrows"
  ],
  "sixth": [
   "Axiom Arc",
@@ -46,7 +46,8 @@
   "Kraken Slayer",
   "Blade of The Ruined King",
   "Endless Hunger",
-  "Fiendhunter Bolts",
-  "Edge of Night"
+  "Yun Tal Wildarrows",
+  "Edge of Night",
+  "Fiendhunter Bolts"
  ]
 }

@@ -7,45 +7,46 @@
   "Mark"
  ],
  "starting": [
-  "Amplifying Tome",
-  "Guardian's Blade"
+  "Giant's Belt",
+  "Ruby Crystal"
  ],
  "core": [
-  "Statikk Shiv",
+  "Heartsteel",
   "Mercury's Treads",
-  "Dusk and Dawn",
-  "Riftmaker"
+  "Statikk Shiv",
+  "Dusk and Dawn"
  ],
  "fourth": [
+  "Riftmaker",
   "Nashor's Tooth",
   "Hextech Gunblade",
-  "Rabadon's Deathcap",
-  "Shadowflame"
+  "Rabadon's Deathcap"
  ],
  "fifth": [
+  "Riftmaker",
   "Nashor's Tooth",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Navori Flickerblade"
  ],
  "sixth": [
   "Overlord's Bloodmail",
+  "Riftmaker",
   "Rabadon's Deathcap",
-  "Nashor's Tooth",
   "Shadowflame"
  ],
  "pool": [
-  "Amplifying Tome",
-  "Guardian's Blade",
-  "Statikk Shiv",
+  "Giant's Belt",
+  "Ruby Crystal",
+  "Heartsteel",
   "Mercury's Treads",
+  "Statikk Shiv",
   "Dusk and Dawn",
   "Riftmaker",
   "Nashor's Tooth",
   "Hextech Gunblade",
   "Rabadon's Deathcap",
-  "Shadowflame",
   "Navori Flickerblade",
-  "Overlord's Bloodmail"
+  "Overlord's Bloodmail",
+  "Shadowflame"
  ]
 }

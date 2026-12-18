@@ -19,18 +19,18 @@
   "Archangel's Staff",
   "Stormsurge",
   "Void Staff",
-  "Liandry's Torment"
+  "Zhonya's Hourglass"
  ],
  "fifth": [
   "Stormsurge",
-  "Archangel's Staff",
   "Cryptbloom",
+  "Archangel's Staff",
   "Void Staff"
  ],
  "sixth": [
   "Cryptbloom",
-  "Stormsurge",
   "Banshee's Veil",
+  "Stormsurge",
   "Zhonya's Hourglass"
  ],
  "pool": [
@@ -42,9 +42,8 @@
   "Archangel's Staff",
   "Stormsurge",
   "Void Staff",
-  "Liandry's Torment",
+  "Zhonya's Hourglass",
   "Cryptbloom",
-  "Banshee's Veil",
-  "Zhonya's Hourglass"
+  "Banshee's Veil"
  ]
 }

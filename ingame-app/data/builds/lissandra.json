@@ -7,12 +7,12 @@
   "Mark"
  ],
  "starting": [
-  "Lost Chapter"
+  "Needlessly Large Rod"
  ],
  "core": [
-  "Malignance",
-  "Sorcerer's Shoes",
   "Shadowflame",
+  "Ionian Boots of Lucidity",
+  "Malignance",
   "Rabadon's Deathcap"
  ],
  "fourth": [
@@ -23,9 +23,9 @@
  ],
  "fifth": [
   "Stormsurge",
-  "Void Staff",
   "Cryptbloom",
-  "Zhonya's Hourglass"
+  "Zhonya's Hourglass",
+  "Void Staff"
  ],
  "sixth": [
   "Banshee's Veil",
@@ -34,10 +34,10 @@
   "Zhonya's Hourglass"
  ],
  "pool": [
-  "Lost Chapter",
-  "Malignance",
-  "Sorcerer's Shoes",
+  "Needlessly Large Rod",
   "Shadowflame",
+  "Ionian Boots of Lucidity",
+  "Malignance",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Void Staff",

@@ -8,7 +8,9 @@
  ],
  "starting": [
   "Giant's Belt",
-  "Ruby Crystal"
+  "Ruby Crystal",
+  "Health Potion",
+  "Health Potion"
  ],
  "core": [
   "Heartsteel",
@@ -18,8 +20,8 @@
  ],
  "fourth": [
   "Unending Despair",
-  "Jak'Sho, The Protean",
   "Sterak's Gage",
+  "Jak'Sho, The Protean",
   "Kaenic Rookern"
  ],
  "fifth": [
@@ -30,20 +32,21 @@
  ],
  "sixth": [
   "Force of Nature",
-  "Jak'Sho, The Protean",
   "Sterak's Gage",
+  "Jak'Sho, The Protean",
   "Death's Dance"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
+  "Health Potion",
   "Heartsteel",
   "Mercury's Treads",
   "Overlord's Bloodmail",
   "Warmog's Armor",
   "Unending Despair",
-  "Jak'Sho, The Protean",
   "Sterak's Gage",
+  "Jak'Sho, The Protean",
   "Kaenic Rookern",
   "Force of Nature",
   "Death's Dance"

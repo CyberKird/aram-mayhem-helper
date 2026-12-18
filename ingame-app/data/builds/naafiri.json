@@ -18,9 +18,9 @@
  ],
  "fourth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Death's Dance",
-  "Serylda's Grudge"
+  "Serylda's Grudge",
+  "Lord Dominik's Regards"
  ],
  "fifth": [
   "Endless Hunger",
@@ -29,10 +29,10 @@
   "Serylda's Grudge"
  ],
  "sixth": [
-  "Death's Dance",
   "Lord Dominik's Regards",
-  "Maw of Malmortius",
-  "Endless Hunger"
+  "Death's Dance",
+  "Endless Hunger",
+  "Serylda's Grudge"
  ],
  "pool": [
   "Long Sword",
@@ -42,9 +42,8 @@
   "Axiom Arc",
   "Voltaic Cyclosword",
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Death's Dance",
   "Serylda's Grudge",
-  "Maw of Malmortius"
+  "Lord Dominik's Regards"
  ]
 }

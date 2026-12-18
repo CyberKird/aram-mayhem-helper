@@ -11,40 +11,41 @@
   "Bandleglass Mirror"
  ],
  "core": [
-  "Moonstone Renewer",
   "Whispering Circlet",
-  "Staff of Flowing Water"
+  "Ionian Boots of Lucidity",
+  "Moonstone Renewer",
+  "Ardent Censer"
  ],
  "fourth": [
+  "Staff of Flowing Water",
   "Dawncore",
-  "Ardent Censer",
   "Knight's Vow",
   "Mikael's Blessing"
  ],
  "fifth": [
+  "Staff of Flowing Water",
   "Dawncore",
-  "Ardent Censer",
   "Shurelya's Battlesong",
-  "Rabadon's Deathcap"
+  "Mikael's Blessing"
  ],
  "sixth": [
+  "Staff of Flowing Water",
   "Mikael's Blessing",
-  "Redemption",
   "Dawncore",
-  "Ardent Censer"
+  "Redemption"
  ],
  "pool": [
   "Tear of the Goddess",
   "Bandleglass Mirror",
-  "Moonstone Renewer",
   "Whispering Circlet",
+  "Ionian Boots of Lucidity",
+  "Moonstone Renewer",
+  "Ardent Censer",
   "Staff of Flowing Water",
   "Dawncore",
-  "Ardent Censer",
   "Knight's Vow",
   "Mikael's Blessing",
   "Shurelya's Battlesong",
-  "Rabadon's Deathcap",
   "Redemption"
  ]
 }

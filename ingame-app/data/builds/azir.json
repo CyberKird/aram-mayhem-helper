@@ -7,9 +7,8 @@
   "Ghost"
  ],
  "starting": [
-  "Blasting Wand",
-  "Dagger",
-  "Glowing Mote"
+  "Amplifying Tome",
+  "Guardian's Orb"
  ],
  "core": [
   "Nashor's Tooth",
@@ -21,7 +20,7 @@
   "Void Staff",
   "Dusk and Dawn",
   "Zhonya's Hourglass",
-  "Rylai's Crystal Scepter"
+  "Liandry's Torment"
  ],
  "fifth": [
   "Void Staff",
@@ -36,9 +35,8 @@
   "Dusk and Dawn"
  ],
  "pool": [
-  "Blasting Wand",
-  "Dagger",
-  "Glowing Mote",
+  "Amplifying Tome",
+  "Guardian's Orb",
   "Nashor's Tooth",
   "Sorcerer's Shoes",
   "Shadowflame",
@@ -46,7 +44,7 @@
   "Void Staff",
   "Dusk and Dawn",
   "Zhonya's Hourglass",
-  "Rylai's Crystal Scepter",
+  "Liandry's Torment",
   "Riftmaker",
   "Banshee's Veil"
  ]

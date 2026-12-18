@@ -18,8 +18,8 @@
  "fourth": [
   "Archangel's Staff",
   "Stormsurge",
-  "Void Staff",
-  "Liandry's Torment"
+  "Liandry's Torment",
+  "Horizon Focus"
  ],
  "fifth": [
   "Stormsurge",
@@ -29,8 +29,8 @@
  ],
  "sixth": [
   "Banshee's Veil",
-  "Stormsurge",
   "Horizon Focus",
+  "Stormsurge",
   "Cryptbloom"
  ],
  "pool": [
@@ -41,7 +41,6 @@
   "Shadowflame",
   "Archangel's Staff",
   "Stormsurge",
-  "Void Staff",
   "Liandry's Torment",
   "Horizon Focus",
   "Cryptbloom",

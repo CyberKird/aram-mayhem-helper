@@ -4,17 +4,17 @@
  "mode": "ARAM Mayhem",
  "summoners": [
   "Flash",
-  "Mark"
+  "Ghost"
  ],
  "starting": [
-  "Long Sword",
+  "Ruby Crystal",
   "Sheen"
  ],
  "core": [
   "Trinity Force",
-  "Mercury's Treads",
-  "Death's Dance",
-  "Endless Hunger"
+  "Ionian Boots of Lucidity",
+  "Endless Hunger",
+  "Death's Dance"
  ],
  "fourth": [
   "Jak'Sho, The Protean",
@@ -35,12 +35,12 @@
   "Force of Nature"
  ],
  "pool": [
-  "Long Sword",
+  "Ruby Crystal",
   "Sheen",
   "Trinity Force",
-  "Mercury's Treads",
-  "Death's Dance",
+  "Ionian Boots of Lucidity",
   "Endless Hunger",
+  "Death's Dance",
   "Jak'Sho, The Protean",
   "Lord Dominik's Regards",
   "Frozen Heart",

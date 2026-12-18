@@ -7,12 +7,12 @@
   "Mark"
  ],
  "starting": [
-  "Giant's Belt",
-  "Ruby Crystal"
+  "Ruby Crystal",
+  "Bramble Vest"
  ],
  "core": [
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Thornmail",
   "Warmog's Armor"
  ],
@@ -30,22 +30,21 @@
  ],
  "sixth": [
   "Jak'Sho, The Protean",
-  "Force of Nature",
   "Unending Despair",
-  "Hollow Radiance"
+  "Force of Nature",
+  "Frozen Heart"
  ],
  "pool": [
-  "Giant's Belt",
   "Ruby Crystal",
+  "Bramble Vest",
   "Heartsteel",
-  "Plated Steelcaps",
+  "Mercury's Treads",
   "Thornmail",
   "Warmog's Armor",
   "Unending Despair",
   "Force of Nature",
   "Randuin's Omen",
   "Jak'Sho, The Protean",
-  "Frozen Heart",
-  "Hollow Radiance"
+  "Frozen Heart"
  ]
 }

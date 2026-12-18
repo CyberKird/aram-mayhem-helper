@@ -7,43 +7,45 @@
   "Mark"
  ],
  "starting": [
-  "Needlessly Large Rod"
+  "Refillable Potion",
+  "Lost Chapter"
  ],
  "core": [
-  "Shadowflame",
+  "Malignance",
   "Sorcerer's Shoes",
   "Liandry's Torment",
-  "Rabadon's Deathcap"
+  "Shadowflame"
  ],
  "fourth": [
+  "Rabadon's Deathcap",
+  "Stormsurge",
+  "Void Staff",
+  "Infinity Edge"
+ ],
+ "fifth": [
   "Stormsurge",
   "Void Staff",
   "Infinity Edge",
   "Lord Dominik's Regards"
  ],
- "fifth": [
-  "Stormsurge",
-  "Void Staff",
-  "Lord Dominik's Regards",
-  "Infinity Edge"
- ],
  "sixth": [
   "Void Staff",
   "Stormsurge",
-  "Malignance",
-  "Blackfire Torch"
+  "Blackfire Torch",
+  "Rabadon's Deathcap"
  ],
  "pool": [
-  "Needlessly Large Rod",
-  "Shadowflame",
+  "Refillable Potion",
+  "Lost Chapter",
+  "Malignance",
   "Sorcerer's Shoes",
   "Liandry's Torment",
+  "Shadowflame",
   "Rabadon's Deathcap",
   "Stormsurge",
   "Void Staff",
   "Infinity Edge",
   "Lord Dominik's Regards",
-  "Malignance",
   "Blackfire Torch"
  ]
 }

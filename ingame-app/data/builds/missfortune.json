@@ -7,7 +7,6 @@
   "Ghost"
  ],
  "starting": [
-  "Refillable Potion",
   "Lost Chapter"
  ],
  "core": [
@@ -29,13 +28,12 @@
   "Lord Dominik's Regards"
  ],
  "sixth": [
-  "Edge of Night",
   "Banshee's Veil",
+  "Edge of Night",
   "Horizon Focus",
-  "Shadowflame"
+  "Cryptbloom"
  ],
  "pool": [
-  "Refillable Potion",
   "Lost Chapter",
   "Blackfire Torch",
   "Sorcerer's Shoes",
@@ -45,7 +43,8 @@
   "Archangel's Staff",
   "Horizon Focus",
   "Lord Dominik's Regards",
+  "Banshee's Veil",
   "Edge of Night",
-  "Banshee's Veil"
+  "Cryptbloom"
  ]
 }

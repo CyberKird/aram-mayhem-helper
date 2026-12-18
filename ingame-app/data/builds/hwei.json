@@ -18,8 +18,8 @@
  "fourth": [
   "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Void Staff"
  ],
  "fifth": [
   "Shadowflame",
@@ -29,8 +29,8 @@
  ],
  "sixth": [
   "Banshee's Veil",
-  "Stormsurge",
   "Cryptbloom",
+  "Archangel's Staff",
   "Void Staff"
  ],
  "pool": [
@@ -41,8 +41,8 @@
   "Rabadon's Deathcap",
   "Archangel's Staff",
   "Shadowflame",
-  "Void Staff",
   "Cryptbloom",
+  "Void Staff",
   "Stormsurge",
   "Banshee's Veil"
  ]

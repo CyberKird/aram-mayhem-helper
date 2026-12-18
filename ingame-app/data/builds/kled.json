@@ -13,41 +13,40 @@
  "core": [
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
-  "Titanic Hydra"
+  "Titanic Hydra",
+  "Warmog's Armor"
  ],
  "fourth": [
-  "Warmog's Armor",
+  "Overlord's Bloodmail",
+  "Unending Despair",
   "Endless Hunger",
-  "Lord Dominik's Regards",
-  "Sundered Sky"
+  "Lord Dominik's Regards"
  ],
  "fifth": [
-  "Warmog's Armor",
   "Unending Despair",
-  "Sundered Sky",
-  "Jak'Sho, The Protean"
+  "Overlord's Bloodmail",
+  "Jak'Sho, The Protean",
+  "Endless Hunger"
  ],
  "sixth": [
-  "Warmog's Armor",
-  "Sterak's Gage",
   "Jak'Sho, The Protean",
-  "Black Cleaver"
+  "Endless Hunger",
+  "Sterak's Gage",
+  "Spirit Visage"
  ],
  "pool": [
   "Giant's Belt",
   "Ruby Crystal",
   "Heartsteel",
   "Mercury's Treads",
-  "Overlord's Bloodmail",
   "Titanic Hydra",
   "Warmog's Armor",
+  "Overlord's Bloodmail",
+  "Unending Despair",
   "Endless Hunger",
   "Lord Dominik's Regards",
-  "Sundered Sky",
-  "Unending Despair",
   "Jak'Sho, The Protean",
   "Sterak's Gage",
-  "Black Cleaver"
+  "Spirit Visage"
  ]
 }

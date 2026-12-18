@@ -8,42 +8,42 @@
  ],
  "starting": [
   "Amplifying Tome",
-  "Sheen"
+  "Guardian's Orb"
  ],
  "core": [
-  "Lich Bane",
-  "Sorcerer's Shoes",
   "Shadowflame",
+  "Sorcerer's Shoes",
+  "Lich Bane",
   "Rabadon's Deathcap"
  ],
  "fourth": [
   "Warmog's Armor",
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Unending Despair"
  ],
  "fifth": [
   "Stormsurge",
   "Void Staff",
-  "Warmog's Armor",
-  "Malignance"
+  "Malignance",
+  "Warmog's Armor"
  ],
  "sixth": [
   "Void Staff",
+  "Malignance",
   "Stormsurge",
-  "Cryptbloom",
-  "Malignance"
+  "Cryptbloom"
  ],
  "pool": [
   "Amplifying Tome",
-  "Sheen",
-  "Lich Bane",
-  "Sorcerer's Shoes",
+  "Guardian's Orb",
   "Shadowflame",
+  "Sorcerer's Shoes",
+  "Lich Bane",
   "Rabadon's Deathcap",
   "Warmog's Armor",
-  "Void Staff",
   "Stormsurge",
+  "Void Staff",
   "Unending Despair",
   "Malignance",
   "Cryptbloom"

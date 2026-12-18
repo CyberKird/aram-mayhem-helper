@@ -19,20 +19,20 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "The Collector",
-  "Phantom Dancer"
+  "Phantom Dancer",
+  "The Collector"
  ],
  "fifth": [
   "Endless Hunger",
-  "Lord Dominik's Regards",
   "Death's Dance",
+  "Lord Dominik's Regards",
   "Bloodthirster"
  ],
  "sixth": [
   "Endless Hunger",
   "Death's Dance",
   "Lord Dominik's Regards",
-  "Experimental Hexplate"
+  "Bloodthirster"
  ],
  "pool": [
   "Long Sword",
@@ -43,11 +43,10 @@
   "Fiendhunter Bolts",
   "Lord Dominik's Regards",
   "Infinity Edge",
-  "The Collector",
   "Phantom Dancer",
+  "The Collector",
   "Endless Hunger",
   "Death's Dance",
-  "Bloodthirster",
-  "Experimental Hexplate"
+  "Bloodthirster"
  ]
 }

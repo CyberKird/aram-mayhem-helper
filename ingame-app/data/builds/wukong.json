@@ -19,20 +19,20 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Overlord's Bloodmail",
-  "Trinity Force",
-  "Warmog's Armor"
+  "Warmog's Armor",
+  "Trinity Force"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Trinity Force",
-  "Overlord's Bloodmail",
-  "Infinity Edge"
+  "Infinity Edge",
+  "Overlord's Bloodmail"
  ],
  "sixth": [
   "Lord Dominik's Regards",
+  "Infinity Edge",
   "Sterak's Gage",
-  "Trinity Force",
-  "Infinity Edge"
+  "Trinity Force"
  ],
  "pool": [
   "Long Sword",
@@ -43,8 +43,8 @@
   "Endless Hunger",
   "Lord Dominik's Regards",
   "Overlord's Bloodmail",
-  "Trinity Force",
   "Warmog's Armor",
+  "Trinity Force",
   "Infinity Edge",
   "Sterak's Gage"
  ]

@@ -7,8 +7,9 @@
   "Ghost"
  ],
  "starting": [
+  "Pickaxe",
   "Dagger",
-  "Guardian's Blade"
+  "Dagger"
  ],
  "core": [
   "Statikk Shiv",
@@ -19,8 +20,8 @@
  "fourth": [
   "Dawncore",
   "Moonstone Renewer",
-  "Runaan's Hurricane",
-  "Hexoptics C44"
+  "Whispering Circlet",
+  "Runaan's Hurricane"
  ],
  "fifth": [
   "Ardent Censer",
@@ -29,25 +30,25 @@
   "Runaan's Hurricane"
  ],
  "sixth": [
+  "Dawncore",
   "Hexoptics C44",
-  "Bloodthirster",
   "Manamune",
-  "Lord Dominik's Regards"
+  "Bloodthirster"
  ],
  "pool": [
+  "Pickaxe",
   "Dagger",
-  "Guardian's Blade",
   "Statikk Shiv",
   "Boots of Swiftness",
   "Sword of Blossoming Dawn",
   "Echoes of Helia",
   "Dawncore",
   "Moonstone Renewer",
+  "Whispering Circlet",
   "Runaan's Hurricane",
-  "Hexoptics C44",
   "Ardent Censer",
-  "Bloodthirster",
+  "Hexoptics C44",
   "Manamune",
-  "Lord Dominik's Regards"
+  "Bloodthirster"
  ]
 }

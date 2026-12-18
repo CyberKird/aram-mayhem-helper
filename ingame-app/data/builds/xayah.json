@@ -22,16 +22,16 @@
   "Runaan's Hurricane"
  ],
  "fifth": [
-  "Bloodthirster",
   "Navori Flickerblade",
+  "Bloodthirster",
   "Kraken Slayer",
   "Blade of The Ruined King"
  ],
  "sixth": [
+  "Endless Hunger",
   "Bloodthirster",
   "Phantom Dancer",
-  "Mercurial Scimitar",
-  "Navori Flickerblade"
+  "Mercurial Scimitar"
  ],
  "pool": [
   "B. F. Sword",
@@ -45,6 +45,7 @@
   "Runaan's Hurricane",
   "Kraken Slayer",
   "Blade of The Ruined King",
+  "Endless Hunger",
   "Phantom Dancer",
   "Mercurial Scimitar"
  ]

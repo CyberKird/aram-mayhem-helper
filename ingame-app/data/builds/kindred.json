@@ -19,18 +19,18 @@
  "fourth": [
   "Lord Dominik's Regards",
   "Bloodthirster",
-  "Blade of The Ruined King",
-  "Yun Tal Wildarrows"
+  "Yun Tal Wildarrows",
+  "Blade of The Ruined King"
  ],
  "fifth": [
   "Lord Dominik's Regards",
   "Bloodthirster",
   "Blade of The Ruined King",
-  "Yun Tal Wildarrows"
+  "Kraken Slayer"
  ],
  "sixth": [
-  "Bloodthirster",
   "Hexoptics C44",
+  "Bloodthirster",
   "Lord Dominik's Regards",
   "Blade of The Ruined King"
  ],
@@ -43,8 +43,9 @@
   "Infinity Edge",
   "Lord Dominik's Regards",
   "Bloodthirster",
-  "Blade of The Ruined King",
   "Yun Tal Wildarrows",
+  "Blade of The Ruined King",
+  "Kraken Slayer",
   "Hexoptics C44"
  ]
 }

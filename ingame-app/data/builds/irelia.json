@@ -19,19 +19,19 @@
  "fourth": [
   "Ravenous Hydra",
   "Trinity Force",
-  "Spirit Visage",
-  "Wit's End"
+  "Titanic Hydra",
+  "Spirit Visage"
  ],
  "fifth": [
+  "Spear of Shojin",
   "Terminus",
   "Ravenous Hydra",
-  "Spirit Visage",
-  "Titanic Hydra"
+  "Spirit Visage"
  ],
  "sixth": [
   "Spirit Visage",
-  "Ravenous Hydra",
   "Overlord's Bloodmail",
+  "Ravenous Hydra",
   "Terminus"
  ],
  "pool": [
@@ -43,10 +43,10 @@
   "Endless Hunger",
   "Ravenous Hydra",
   "Trinity Force",
-  "Spirit Visage",
-  "Wit's End",
-  "Terminus",
   "Titanic Hydra",
+  "Spirit Visage",
+  "Spear of Shojin",
+  "Terminus",
   "Overlord's Bloodmail"
  ]
 }

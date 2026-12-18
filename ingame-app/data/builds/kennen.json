@@ -29,9 +29,9 @@
  ],
  "sixth": [
   "Banshee's Veil",
-  "Void Staff",
   "Cryptbloom",
-  "Zhonya's Hourglass"
+  "Void Staff",
+  "Hextech Rocketbelt"
  ],
  "pool": [
   "Amplifying Tome",
@@ -44,6 +44,7 @@
   "Malignance",
   "Zhonya's Hourglass",
   "Banshee's Veil",
-  "Cryptbloom"
+  "Cryptbloom",
+  "Hextech Rocketbelt"
  ]
 }

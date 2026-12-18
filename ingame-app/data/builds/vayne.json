@@ -8,7 +8,7 @@
  ],
  "starting": [
   "Long Sword",
-  "Recurve Bow"
+  "Pickaxe"
  ],
  "core": [
   "Blade of The Ruined King",
@@ -25,18 +25,18 @@
  "fifth": [
   "Lord Dominik's Regards",
   "Fiendhunter Bolts",
-  "Bloodthirster",
-  "Phantom Dancer"
+  "Experimental Hexplate",
+  "Kraken Slayer"
  ],
  "sixth": [
   "Lord Dominik's Regards",
-  "Bloodthirster",
   "Kaenic Rookern",
-  "Mercurial Scimitar"
+  "Bloodthirster",
+  "Phantom Dancer"
  ],
  "pool": [
   "Long Sword",
-  "Recurve Bow",
+  "Pickaxe",
   "Blade of The Ruined King",
   "Berserker's Greaves",
   "Guinsoo's Rageblade",
@@ -45,9 +45,9 @@
   "Fiendhunter Bolts",
   "Infinity Edge",
   "Experimental Hexplate",
-  "Bloodthirster",
-  "Phantom Dancer",
+  "Kraken Slayer",
   "Kaenic Rookern",
-  "Mercurial Scimitar"
+  "Bloodthirster",
+  "Phantom Dancer"
  ]
 }

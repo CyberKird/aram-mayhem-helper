@@ -19,20 +19,20 @@
  "fourth": [
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Void Staff",
-  "Blackfire Torch"
+  "Blackfire Torch",
+  "Malignance"
  ],
  "fifth": [
   "Bloodletter's Curse",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Malignance"
+  "Blackfire Torch"
  ],
  "sixth": [
   "Bloodletter's Curse",
   "Zhonya's Hourglass",
-  "Shadowflame",
-  "Rabadon's Deathcap"
+  "Rabadon's Deathcap",
+  "Malignance"
  ],
  "pool": [
   "Blasting Wand",
@@ -43,10 +43,9 @@
   "Archangel's Staff",
   "Rabadon's Deathcap",
   "Shadowflame",
-  "Void Staff",
   "Blackfire Torch",
-  "Bloodletter's Curse",
   "Malignance",
+  "Bloodletter's Curse",
   "Zhonya's Hourglass"
  ]
 }

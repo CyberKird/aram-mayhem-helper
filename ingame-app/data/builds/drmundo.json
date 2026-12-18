@@ -25,14 +25,14 @@
  "fifth": [
   "Unending Despair",
   "Overlord's Bloodmail",
-  "Titanic Hydra",
-  "Hollow Radiance"
+  "Hollow Radiance",
+  "Titanic Hydra"
  ],
  "sixth": [
   "Endless Hunger",
   "Hollow Radiance",
   "Titanic Hydra",
-  "Overlord's Bloodmail"
+  "Unending Despair"
  ],
  "pool": [
   "Giant's Belt",
@@ -45,8 +45,8 @@
   "Overlord's Bloodmail",
   "Jak'Sho, The Protean",
   "Kaenic Rookern",
-  "Titanic Hydra",
   "Hollow Radiance",
+  "Titanic Hydra",
   "Endless Hunger"
  ]
 }
